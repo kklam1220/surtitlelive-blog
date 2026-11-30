@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Ta aktualizacja usprawnia sterowanie aktualizacjami napisów, obsługę importowanych skryptów i wskazówki dotyczące planowania.",
+          "new": [],
+          "improved": [
+            "Uściślono przewodniki planowania dotyczące dostępu publiczności, tłumaczenia, napisów i obowiązków produkcji.",
+            "Analiza skryptów lepiej odróżnia starsze kapitaliki od niepowiązanych symboli w importowanych dokumentach Word."
+          ],
+          "fixed": [
+            "Naprawiono przypadki, w których opóźniony wynik sprawdzania aktualizacji napisów lub odpowiedź na anulowanie mogły wpływać na Operator Cockpit po zmianie spektaklu.",
+            "Zamknięty wynik aktualizacji napisów nie otwiera się już nieoczekiwanie po powrocie do Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

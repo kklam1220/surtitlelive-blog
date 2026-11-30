@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme altyazı güncelleme kontrollerini, içe aktarılan metinlerin işlenmesini ve planlama rehberlerini iyileştiriyor.",
+          "new": [],
+          "improved": [
+            "Planlama rehberleri; izleyici erişimi, çeviri, altyazılama ve prodüksiyon sorumlulukları hakkında daha açık bilgilerle güncellendi.",
+            "Metin analizi, içe aktarılan Word belgelerindeki eski biçimli küçük büyük harfleri ilgisiz sembollerden daha iyi ayırt eder."
+          ],
+          "fixed": [
+            "Gösteri değiştirildikten sonra geciken altyazı güncellemesi kontrolünün veya iptal yanıtının Operator Cockpit’i etkileyebildiği durumlar düzeltildi.",
+            "Kapatılmış bir altyazı güncelleme sonucu, Operator Cockpit’e dönüldüğünde artık beklenmedik şekilde yeniden açılmaz."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

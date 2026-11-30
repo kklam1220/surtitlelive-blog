@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Esta atualização melhora os controles de atualização de legendas, o processamento de roteiros importados e as orientações de planejamento.",
+          "new": [],
+          "improved": [
+            "As orientações de planejamento ficaram mais claras sobre acesso do público, tradução, legendagem e responsabilidades da produção.",
+            "A análise de roteiros distingue melhor versaletes de formatos antigos de símbolos sem relação em documentos Word importados."
+          ],
+          "fixed": [
+            "Corrigimos casos em que uma verificação de atualização de legendas ou resposta de cancelamento atrasada podia afetar o Operator Cockpit após a troca de espetáculo.",
+            "Um resultado de atualização de legendas dispensado não é mais reaberto inesperadamente ao retornar ao Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

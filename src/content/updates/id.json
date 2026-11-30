@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini meningkatkan kontrol pembaruan subtitel, penanganan impor naskah, dan panduan perencanaan.",
+          "new": [],
+          "improved": [
+            "Panduan perencanaan diperjelas untuk akses penonton, terjemahan, takarir, dan tanggung jawab produksi.",
+            "Analisis naskah lebih baik dalam membedakan teks kapital kecil lama dari simbol lain dalam dokumen Word yang diimpor."
+          ],
+          "fixed": [
+            "Memperbaiki kasus ketika hasil pemeriksaan pembaruan subtitel atau respons pembatalan yang terlambat dapat memengaruhi Operator Cockpit setelah berpindah pertunjukan.",
+            "Hasil pembaruan subtitel yang sudah ditutup tidak lagi terbuka kembali secara tak terduga saat kembali ke Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

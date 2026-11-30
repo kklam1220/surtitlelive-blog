@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Cette mise à jour améliore les commandes de mise à jour des surtitres, le traitement des scripts importés et les conseils de planification.",
+          "new": [],
+          "improved": [
+            "Les guides de planification offrent des conseils plus clairs sur l’accès du public, la traduction, le sous-titrage et les responsabilités de la production.",
+            "L’analyse des scripts distingue mieux les anciennes petites capitales des symboles sans rapport dans les documents Word importés."
+          ],
+          "fixed": [
+            "Correction de cas où une vérification de mise à jour des surtitres ou une réponse d’annulation tardive pouvait affecter l’Operator Cockpit après un changement de spectacle.",
+            "Un résultat de mise à jour des surtitres fermé ne se rouvre plus de manière inattendue au retour dans l’Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

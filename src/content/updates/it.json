@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Questo aggiornamento migliora i controlli di aggiornamento dei sottotitoli, la gestione dei copioni importati e le guide di pianificazione.",
+          "new": [],
+          "improved": [
+            "Le guide di pianificazione offrono indicazioni più chiare su accesso del pubblico, traduzione, sottotitolazione e responsabilità della produzione.",
+            "L’analisi dei copioni distingue meglio il testo in maiuscoletto di vecchio tipo dai simboli non correlati nei documenti Word importati."
+          ],
+          "fixed": [
+            "Risolti i casi in cui una verifica dell’aggiornamento dei sottotitoli o una risposta di annullamento in ritardo poteva influire sull’Operator Cockpit dopo il passaggio a un altro spettacolo.",
+            "Un risultato di aggiornamento dei sottotitoli chiuso non si riapre più inaspettatamente al ritorno nell’Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

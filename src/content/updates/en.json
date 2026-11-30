@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "This update improves subtitle-update controls, script import handling, and planning guidance.",
+          "new": [],
+          "improved": [
+            "Refined the planning guides with clearer guidance on audience access, translation, captioning, and production responsibilities.",
+            "Script analysis better distinguishes legacy small-capital text from unrelated symbols in imported Word documents."
+          ],
+          "fixed": [
+            "Fixed cases where a delayed subtitle-update check or cancellation response could affect the Operator Cockpit after switching Shows.",
+            "A dismissed subtitle-update result no longer reopens unexpectedly when returning to the Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

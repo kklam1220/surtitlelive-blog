@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Esta actualización mejora los controles de actualización de subtítulos, el procesamiento de guiones importados y las guías de planificación.",
+          "new": [],
+          "improved": [
+            "Se actualizaron las guías de planificación con indicaciones más claras sobre acceso del público, traducción, subtitulado y responsabilidades de producción.",
+            "El análisis de guiones distingue mejor las antiguas versalitas de símbolos no relacionados en documentos Word importados."
+          ],
+          "fixed": [
+            "Se corrigieron casos en los que una comprobación de actualización de subtítulos o una respuesta de cancelación tardía podía afectar al Operator Cockpit después de cambiar de función.",
+            "Un resultado de actualización de subtítulos descartado ya no se vuelve a abrir inesperadamente al regresar al Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

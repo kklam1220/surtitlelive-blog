@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Bản cập nhật này cải thiện điều khiển cập nhật phụ đề, xử lý kịch bản nhập vào và hướng dẫn lập kế hoạch.",
+          "new": [],
+          "improved": [
+            "Các hướng dẫn lập kế hoạch được làm rõ hơn về khả năng tiếp cận của khán giả, dịch thuật, phụ đề và trách nhiệm của đoàn sản xuất.",
+            "Phân tích kịch bản phân biệt tốt hơn chữ hoa cỡ nhỏ kiểu cũ với các ký hiệu không liên quan trong tài liệu Word được nhập."
+          ],
+          "fixed": [
+            "Đã sửa các trường hợp kết quả kiểm tra cập nhật phụ đề hoặc phản hồi hủy đến muộn có thể ảnh hưởng đến Operator Cockpit sau khi chuyển buổi diễn.",
+            "Kết quả cập nhật phụ đề đã đóng không còn bất ngờ mở lại khi quay lại Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [

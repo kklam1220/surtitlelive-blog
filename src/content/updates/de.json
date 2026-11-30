@@ -16,6 +16,27 @@
   },
   "weeks": [
     {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Dieses Update verbessert die Steuerung von Untertitelaktualisierungen, die Verarbeitung importierter Skripte und die Planungshilfen.",
+          "new": [],
+          "improved": [
+            "Die Planungshilfen enthalten klarere Hinweise zu Publikumszugang, Übersetzung, Untertitelung und den Verantwortlichkeiten der Produktion.",
+            "Die Skriptanalyse unterscheidet ältere Kapitälchen in importierten Word-Dokumenten besser von anderen Symbolen."
+          ],
+          "fixed": [
+            "Behoben wurden Fälle, in denen eine verzögerte Prüfung auf Untertitelupdates oder eine verspätete Abbruchantwort das Operator Cockpit nach einem Showwechsel beeinflussen konnte.",
+            "Ein geschlossenes Ergebnis einer Untertitelaktualisierung öffnet sich bei der Rückkehr ins Operator Cockpit nicht mehr unerwartet."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [
