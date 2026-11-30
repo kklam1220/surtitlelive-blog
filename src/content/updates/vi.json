@@ -16,46 +16,9 @@
   },
   "weeks": [
     {
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-05",
-      "versions": [
-        {
-          "version": "v261129.01",
-          "releaseDate": "2026-11-29",
-          "product": "Pockitle",
-          "summary": "Bản cập nhật này cải thiện điều khiển cập nhật phụ đề, xử lý kịch bản nhập vào và hướng dẫn lập kế hoạch.",
-          "new": [],
-          "improved": [
-            "Các hướng dẫn lập kế hoạch được làm rõ hơn về khả năng tiếp cận của khán giả, dịch thuật, phụ đề và trách nhiệm của đoàn sản xuất.",
-            "Phân tích kịch bản phân biệt tốt hơn chữ hoa cỡ nhỏ kiểu cũ với các ký hiệu không liên quan trong tài liệu Word được nhập."
-          ],
-          "fixed": [
-            "Đã sửa các trường hợp kết quả kiểm tra cập nhật phụ đề hoặc phản hồi hủy đến muộn có thể ảnh hưởng đến Operator Cockpit sau khi chuyển buổi diễn.",
-            "Kết quả cập nhật phụ đề đã đóng không còn bất ngờ mở lại khi quay lại Operator Cockpit."
-          ]
-        }
-      ]
-    },
-    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [
-        {
-          "version": "v261127.01",
-          "releaseDate": "2026-11-27",
-          "product": "Pockitle",
-          "summary": "Bản cập nhật này cải thiện việc cập nhật phụ đề trực tiếp, khôi phục phiên, lời mời vào nhóm và phân tích kịch bản.",
-          "new": [],
-          "improved": [
-            "Các bản cập nhật phụ đề trực tiếp sử dụng quy trình kích hoạt mới. Người vận hành có thể xem lại bản cập nhật trước khi áp dụng, trong khi phụ đề hiện tại vẫn sử dụng được trong lúc chuẩn bị.",
-            "Khán giả có thể khôi phục phiên đáng tin cậy hơn khi phiên trực tiếp được bảo vệ bằng mật khẩu khởi động lại.",
-            "Lời mời vào nhóm đang chờ giờ hiển thị người gửi khi có thông tin đó.",
-            "Phân tích kịch bản xử lý tốt hơn một số ký tự chữ hoa cỡ nhỏ trong tài liệu Word được nhập và giữ các dấu hiệu người nói đã xác nhận làm ranh giới hội thoại."
-          ],
-          "fixed": [
-            "Đã sửa trường hợp trình biên tập có thể báo lỗi khi kiểm tra một kịch bản chưa sẵn sàng để phân tích."
-          ]
-        },
         {
           "version": "v261122.01",
           "releaseDate": "2026-11-23",

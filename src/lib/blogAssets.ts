@@ -22,7 +22,8 @@ import favicon192 from "../content/blog/favicon-192.png";
 import scriptParsingTheatreSubtitles from "../content/blog/script-parsing-theatre-subtitles.png";
 import blog131 from "../content/blog/blog-13-1.png";
 import blog132 from "../content/blog/blog-13-2.png";
-import blog134 from "../content/blog/blog-13-4.gif";
+// Content still references these GIF names; the map serves the much smaller animated WebP instead.
+import blog134 from "../content/blog/blog-13-4.webp";
 import blog15Hero from "../content/blog/blog-15.png";
 import blog16Hero from "../content/blog/blog-16.png";
 import blog17Hero from "../content/blog/blog-17.png";
@@ -35,7 +36,7 @@ import blog202 from "../content/blog/blog-20-2.png";
 import blog203 from "../content/blog/blog-20-3.jpg";
 import blog21Hero from "../content/blog/blog-21.png";
 import blog21MacbethSourceExcerpt from "../content/blog/blog-21-macbeth-source-excerpt.png";
-import blog21CaptionEditor from "../content/blog/blog-21-accessibility-caption-editor.gif";
+import blog21CaptionEditor from "../content/blog/blog-21-accessibility-caption-editor.webp";
 import blog22Pavilion from "../content/blog/blog-22-pavilion.jpg";
 import blog22PavilionAudience from "../content/blog/blog-22-pavilion-audience.jpg";
 import blog22TelescopeGathering from "../content/blog/blog-22-telescope-gathering.jpg";

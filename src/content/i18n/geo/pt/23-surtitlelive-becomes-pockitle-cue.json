@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "pt",
   "slug": "23-surtitlelive-becomes-pockitle-cue",
-  "sourceHash": "32313b2210b7d3b315dc86e2429f539cc1a0a8e0de08ac65afe7a53914fcb1b4",
+  "sourceHash": "02758f793de94367ba52d5a687b94abd2b60b8780657c39d8f464138fbf14703",
   "generatedAt": "2026-10-02T00:00:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "Principais pontos",
@@ -13,7 +13,7 @@
   "keyTakeaways": [
     "SurtitleLive passa a se chamar Pockitle Cue; contas, projetos e o fluxo no navegador para preparar sobretítulos continuam disponíveis.",
     "Pockitle Cue é para textos preparados antes da apresentação; Pockitle Live legenda a fala que acontece naquele momento.",
-    "Pockitle Cue for Mac e Pockitle Live for iOS ainda estão em desenvolvimento; os recursos descritos não foram lançados.",
+    "Pockitle Cue Station e Pockitle Live for iOS ainda estão em desenvolvimento; os recursos descritos não foram lançados.",
     "No iPhone e no iPad, o Pockitle Live Web só pode usar entradas de áudio externas que o iOS exibe no navegador; se não houver uma adequada, o microfone integrado é a alternativa."
   ],
   "faq": [
@@ -26,7 +26,7 @@
       "answer": "Pockitle Cue é para textos que podem ser preparados, revisados e ensaiados antes da apresentação. Pockitle Live cria legendas para a fala que está acontecendo naquele momento."
     },
     {
-      "question": "Pockitle Cue for Mac e Pockitle Live for iOS já estão disponíveis?",
+      "question": "Pockitle Cue Station e Pockitle Live for iOS já estão disponíveis?",
       "answer": "Não. O artigo informa que os dois aplicativos nativos ainda estão em desenvolvimento. Os recursos planejados de projeção e entrada de áudio ainda não foram lançados."
     },
     {
@@ -48,7 +48,7 @@
       "definition": "Ferramenta no navegador para legendar falas que não podem ser totalmente preparadas com antecedência."
     },
     {
-      "term": "Pockitle Cue for Mac",
+      "term": "Pockitle Cue Station",
       "definition": "Aplicativo para Mac em desenvolvimento, voltado à projeção local após sincronização e a um fluxo mais direto com QLab."
     },
     {
@@ -62,7 +62,7 @@
       "href": "https://surtitlelive.com/features"
     },
     {
-      "label": "Pockitle Cue for Mac",
+      "label": "Pockitle Cue Station",
       "href": "https://surtitlelive.com/pockitle-cue-for-mac"
     },
     {

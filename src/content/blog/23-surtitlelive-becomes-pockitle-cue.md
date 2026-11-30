@@ -87,13 +87,13 @@ Browser window management, fullscreen behaviour, display selection, and applicat
 
 In other words, there is a difference between **being technically able to continue** and giving an operator a clear, predictable show-time environment.
 
-That is the reason for **Pockitle Cue for Mac**.
+That is the reason for **Pockitle Cue Station**.
 
-## Pockitle Cue for Mac
+## Pockitle Cue Station
 
-![Pockitle Cue for Mac projector settings with a three-screen preview and per-screen display controls.](./blog-23-cue-for-mac-settings.png)
+![Pockitle Cue Station projector settings with a three-screen preview and per-screen display controls.](./blog-23-cue-for-mac-settings.png)
 
-Pockitle Cue for Mac is being developed as the show-time counterpart to Pockitle Cue in the browser.
+Pockitle Cue Station is being developed as the show-time counterpart to Pockitle Cue in the browser.
 
 Preparation still happens in the browser. Teams can work on the script, translations, reviews, and deployment there.
 
@@ -111,7 +111,7 @@ And it changes the way Pockitle can work with **QLab**.
 
 Many theatre teams already run sound, video, and other show cues from QLab. Rebuilding the surtitle sequence separately creates another cue stack for the operator to maintain.
 
-With Pockitle Cue for Mac, operators can select prepared surtitles in the Pockitle app and **drag them directly into a QLab cue list**.
+With Pockitle Cue Station, operators can select prepared surtitles in the Pockitle app and **drag them directly into a QLab cue list**.
 
 The material prepared in Pockitle can therefore become part of the existing QLab workspace instead of being manually copied or rebuilt cue by cue.
 
@@ -119,7 +119,7 @@ That matters less as a technical feature than as an operating principle.
 
 If a production already has a show-control workflow, surtitle software should fit into it where possible rather than ask the production to reorganise itself around the surtitle software.
 
-Pockitle Cue for Mac is still in development, so we are treating these capabilities as work in progress rather than finished release promises.
+Pockitle Cue Station is still in development, so we are treating these capabilities as work in progress rather than finished release promises.
 
 But the direction is clear: the browser remains the place where the performance is prepared; the Mac app gives a prepared performance a more explicit local home for show time.
 
@@ -171,7 +171,7 @@ The Pockitle family is therefore taking shape around four products.
 
 **Pockitle Cue** is the new name for SurtitleLive in the browser. It is for prepared surtitles: scripts and other text that can be translated, reviewed, rehearsed, and then cued during the performance.
 
-**Pockitle Cue for Mac** is the Mac application currently in development for local projection. It is designed to sync a completed performance to the projection computer, continue local projection without depending on venue internet, manage dedicated display outputs, and work more directly with QLab — including dragging prepared surtitles from Pockitle into a QLab cue list.
+**Pockitle Cue Station** is the Mac application currently in development for local projection. It is designed to sync a completed performance to the projection computer, continue local projection without depending on venue internet, manage dedicated display outputs, and work more directly with QLab — including dragging prepared surtitles from Pockitle into a QLab cue list.
 
 **Pockitle Live** is the browser-based live-captioning tool introduced in August. It is for talks, post-show discussions, Q&As, workshops, readings, improvised work, and other speech that cannot be fully captioned in advance.
 

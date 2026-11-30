@@ -379,9 +379,9 @@ for (const filePath of imageFiles) {
 }
 
 assertImageMagic(
-  path.join('_astro', 'blog-13-4.gif'),
-  isGifMagic,
-  'The historical animated QLab demo must remain a real GIF asset.',
+  path.join('_astro', 'blog-13-4.webp'),
+  isWebpMagic,
+  'The animated QLab demo must remain a real WebP asset.',
 );
 assertFileHasMatch(
   path.join('13-quick-qlab-subtitles-from-excel-txt', 'index.html'),
@@ -766,28 +766,28 @@ for (const locale of extractQuotedValues(localeConfigSource, /export const SUPPO
   const prefix = locale === "en" ? "" : `${locale}/`;
   const indexPath = path.join(prefix, "index.html");
   const header = fs.readFileSync(path.join(distDir, indexPath), "utf8").match(/<header\b[\s\S]*?<\/header>/)?.[0] || "";
-  assert.match(header, new RegExp(`href="https://pockitle\\.com/${prefix}live"`), `${locale} Blog header must preserve its published Live destination`);
-  assert.doesNotMatch(header, /href="https:\/\/surtitlelive\.com\/(?:[^"/]+\/)?pockitle-live(?:[/?#"])/, `${locale} Blog header must not revert to the legacy Live destination`);
+  assert.match(header, new RegExp(`href="https://surtitlelive\\.com/${prefix}pockitle-live"`), `${locale} Blog header needs its direct product Live canonical`);
+  assert.doesNotMatch(header, /href="https:\/\/pockitle\.com\/(?:[^"/]+\/)?live(?:[/?#"])/, `${locale} Blog header must not use a retired company Live alias`);
 }
 
 for (const [locale, expectedCopy] of [
   ["en", {
     features: "Features", allProducts: "All Pockitle products",
-    workflow: "Workflow", cueMac: "Pockitle Cue for Mac",
+    workflow: "Workflow", cueMac: "Pockitle Cue Station",
     qlab: "QLab surtitles", live: "Pockitle Live",
     guides: "Guides", blog: "Blog",
     signUp: "Sign Up", mainPrefix: "",
   }],
   ["ko", {
     features: "기능", allProducts: "모든 제품",
-    workflow: "공연 제작 과정", cueMac: "Pockitle Cue for Mac",
+    workflow: "공연 제작 과정", cueMac: "Pockitle Cue Station",
     qlab: "QLab 자막", live: "Pockitle Live",
     guides: "가이드", blog: "블로그",
     signUp: "회원가입", mainPrefix: "ko/",
   }],
   ["zh-TW", {
     features: "功能", allProducts: "所有產品",
-    workflow: "工作流程", cueMac: "Pockitle Cue for Mac",
+    workflow: "工作流程", cueMac: "Pockitle Cue Station",
     qlab: "QLab 字幕", live: "Pockitle Live",
     guides: "指南", blog: "部落格",
     signUp: "註冊", mainPrefix: "zh-TW/",
@@ -821,7 +821,7 @@ for (const [locale, expectedCopy] of [
     new RegExp(
       `href="https://surtitlelive\\.com/${expectedCopy.mainPrefix}pockitle-cue-for-mac"[^>]*>\\s*${expectedCopy.cueMac}\\s*<`,
     ),
-    `Missing localized Pockitle Cue for Mac link on the ${locale} blog header.`,
+    `Missing localized Pockitle Cue Station link on the ${locale} blog header.`,
   );
   assertFileHasMatch(
     indexPath,
@@ -833,7 +833,7 @@ for (const [locale, expectedCopy] of [
   assertFileHasMatch(
     indexPath,
     new RegExp(
-      `href="https://pockitle\\.com/${expectedCopy.mainPrefix}live"[^>]*>\\s*${expectedCopy.live}\\s*<`,
+      `href="https://surtitlelive\\.com/${expectedCopy.mainPrefix}pockitle-live"[^>]*>\\s*${expectedCopy.live}\\s*<`,
     ),
     `Missing localized Pockitle Live link on the ${locale} blog header.`,
   );

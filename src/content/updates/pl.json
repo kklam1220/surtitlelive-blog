@@ -16,46 +16,9 @@
   },
   "weeks": [
     {
-      "startDate": "2026-11-29",
-      "endDate": "2026-12-05",
-      "versions": [
-        {
-          "version": "v261129.01",
-          "releaseDate": "2026-11-29",
-          "product": "Pockitle",
-          "summary": "Ta aktualizacja usprawnia sterowanie aktualizacjami napisów, obsługę importowanych skryptów i wskazówki dotyczące planowania.",
-          "new": [],
-          "improved": [
-            "Uściślono przewodniki planowania dotyczące dostępu publiczności, tłumaczenia, napisów i obowiązków produkcji.",
-            "Analiza skryptów lepiej odróżnia starsze kapitaliki od niepowiązanych symboli w importowanych dokumentach Word."
-          ],
-          "fixed": [
-            "Naprawiono przypadki, w których opóźniony wynik sprawdzania aktualizacji napisów lub odpowiedź na anulowanie mogły wpływać na Operator Cockpit po zmianie spektaklu.",
-            "Zamknięty wynik aktualizacji napisów nie otwiera się już nieoczekiwanie po powrocie do Operator Cockpit."
-          ]
-        }
-      ]
-    },
-    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [
-        {
-          "version": "v261127.01",
-          "releaseDate": "2026-11-27",
-          "product": "Pockitle",
-          "summary": "Ta aktualizacja usprawnia aktualizowanie napisów na żywo, przywracanie sesji, zaproszenia do zespołu i analizę skryptów.",
-          "new": [],
-          "improved": [
-            "Aktualizacje napisów na żywo korzystają z nowego procesu aktywacji. Operator może przejrzeć aktualizację przed jej zastosowaniem, a dotychczasowe napisy pozostają dostępne podczas przygotowania.",
-            "Widzowie mogą niezawodniej odzyskać dostęp po ponownym uruchomieniu sesji na żywo chronionej hasłem.",
-            "Oczekujące zaproszenia do zespołu pokazują teraz nadawcę, jeśli te informacje są dostępne.",
-            "Analiza skryptów lepiej obsługuje niektóre kapitaliki w importowanych dokumentach Word i zachowuje potwierdzone oznaczenia postaci jako granice dialogów."
-          ],
-          "fixed": [
-            "Naprawiono przypadek, w którym Edytor mógł zgłosić błąd podczas sprawdzania skryptu, który nie był jeszcze gotowy do analizy."
-          ]
-        },
         {
           "version": "v261122.01",
           "releaseDate": "2026-11-23",

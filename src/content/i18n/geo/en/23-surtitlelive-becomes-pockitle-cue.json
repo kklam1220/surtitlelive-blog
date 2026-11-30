@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "en",
   "slug": "23-surtitlelive-becomes-pockitle-cue",
-  "sourceHash": "32313b2210b7d3b315dc86e2429f539cc1a0a8e0de08ac65afe7a53914fcb1b4",
+  "sourceHash": "02758f793de94367ba52d5a687b94abd2b60b8780657c39d8f464138fbf14703",
   "generatedAt": "2026-10-02T00:00:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "Key Takeaways",
@@ -13,7 +13,7 @@
   "keyTakeaways": [
     "SurtitleLive is becoming Pockitle Cue; existing accounts, projects, and the prepared-surtitling browser workflow remain.",
     "Pockitle Cue is for text prepared before a performance; Pockitle Live captions speech that happens in the moment.",
-    "Pockitle Cue for Mac and Pockitle Live for iOS are in development, so their described capabilities are not released features yet.",
+    "Pockitle Cue Station and Pockitle Live for iOS are in development, so their described capabilities are not released features yet.",
     "On iPhone and iPad, Pockitle Live Web can use only external audio inputs that iOS lists in the browser; the built-in microphone is the fallback when none is listed."
   ],
   "faq": [
@@ -26,7 +26,7 @@
       "answer": "Pockitle Cue is for prepared text that can be reviewed and rehearsed before a performance. Pockitle Live creates captions from speech that is happening now."
     },
     {
-      "question": "Are Pockitle Cue for Mac and Pockitle Live for iOS available now?",
+      "question": "Are Pockitle Cue Station and Pockitle Live for iOS available now?",
       "answer": "No. Both native apps are described as in development. Their planned projection and audio-input capabilities should not be treated as released features."
     },
     {
@@ -48,7 +48,7 @@
       "definition": "The browser-based tool for captioning speech that cannot be fully prepared in advance."
     },
     {
-      "term": "Pockitle Cue for Mac",
+      "term": "Pockitle Cue Station",
       "definition": "A Mac app in development for synced local projection and a closer QLab workflow."
     },
     {
@@ -62,7 +62,7 @@
       "href": "https://surtitlelive.com/features"
     },
     {
-      "label": "Pockitle Cue for Mac",
+      "label": "Pockitle Cue Station",
       "href": "https://surtitlelive.com/pockitle-cue-for-mac"
     },
     {

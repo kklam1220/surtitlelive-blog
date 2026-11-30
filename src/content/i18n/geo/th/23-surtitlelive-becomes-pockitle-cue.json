@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "th",
   "slug": "23-surtitlelive-becomes-pockitle-cue",
-  "sourceHash": "32313b2210b7d3b315dc86e2429f539cc1a0a8e0de08ac65afe7a53914fcb1b4",
+  "sourceHash": "02758f793de94367ba52d5a687b94abd2b60b8780657c39d8f464138fbf14703",
   "generatedAt": "2026-10-02T00:00:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "ประเด็นสำคัญ",
@@ -13,7 +13,7 @@
   "keyTakeaways": [
     "SurtitleLive เปลี่ยนชื่อเป็น Pockitle Cue โดยบัญชี โปรเจกต์ และขั้นตอนเตรียมซับไตเติลบนเบราว์เซอร์ยังคงเดิม",
     "Pockitle Cue ใช้กับข้อความที่เตรียมไว้ก่อนการแสดง ส่วน Pockitle Live ใช้ทำคำบรรยายจากคำพูดที่เกิดขึ้นขณะนั้น",
-    "Pockitle Cue for Mac และ Pockitle Live for iOS ยังอยู่ระหว่างพัฒนา ความสามารถที่กล่าวถึงจึงยังไม่ใช่ฟีเจอร์ที่เปิดให้ใช้งาน",
+    "Pockitle Cue Station และ Pockitle Live for iOS ยังอยู่ระหว่างพัฒนา ความสามารถที่กล่าวถึงจึงยังไม่ใช่ฟีเจอร์ที่เปิดให้ใช้งาน",
     "บน iPhone และ iPad Pockitle Live Web ใช้อินพุตเสียงภายนอกได้เฉพาะที่ iOS แสดงในเบราว์เซอร์ หากไม่มีอินพุตที่เหมาะสม ไมโครโฟนในตัวเป็นทางเลือกสำรอง"
   ],
   "faq": [
@@ -26,7 +26,7 @@
       "answer": "Pockitle Cue ใช้กับข้อความที่เตรียม ตรวจทาน และซ้อมได้ก่อนการแสดง ส่วน Pockitle Live สร้างคำบรรยายจากคำพูดที่กำลังเกิดขึ้น"
     },
     {
-      "question": "Pockitle Cue for Mac และ Pockitle Live for iOS ใช้งานได้แล้วหรือยัง?",
+      "question": "Pockitle Cue Station และ Pockitle Live for iOS ใช้งานได้แล้วหรือยัง?",
       "answer": "ยังไม่ได้ บทความระบุว่าแอปทั้งสองยังอยู่ระหว่างพัฒนา ความสามารถด้านภาพฉายและอินพุตเสียงที่วางแผนไว้ยังไม่ใช่ฟีเจอร์ที่เปิดตัวแล้ว"
     },
     {
@@ -48,7 +48,7 @@
       "definition": "เครื่องมือบนเบราว์เซอร์สำหรับทำคำบรรยายจากคำพูดที่เตรียมล่วงหน้าได้ไม่ครบ"
     },
     {
-      "term": "Pockitle Cue for Mac",
+      "term": "Pockitle Cue Station",
       "definition": "แอป Mac ที่กำลังพัฒนาเพื่อฉายภาพจากข้อมูลที่ซิงก์ไว้ในเครื่องและทำงานกับ QLab ได้ใกล้ชิดขึ้น"
     },
     {
@@ -62,7 +62,7 @@
       "href": "https://surtitlelive.com/features"
     },
     {
-      "label": "Pockitle Cue for Mac",
+      "label": "Pockitle Cue Station",
       "href": "https://surtitlelive.com/pockitle-cue-for-mac"
     },
     {

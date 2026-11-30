@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "zh-TW",
   "slug": "23-surtitlelive-becomes-pockitle-cue",
-  "sourceHash": "32313b2210b7d3b315dc86e2429f539cc1a0a8e0de08ac65afe7a53914fcb1b4",
+  "sourceHash": "02758f793de94367ba52d5a687b94abd2b60b8780657c39d8f464138fbf14703",
   "generatedAt": "2026-10-02T00:00:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "重點整理",
@@ -13,7 +13,7 @@
   "keyTakeaways": [
     "SurtitleLive 將更名為 Pockitle Cue；現有帳戶、專案和瀏覽器版的預製字幕工作流程都會保留。",
     "Pockitle Cue 用於演出前已準備好的文字；Pockitle Live 則為現場正在發生的說話產生字幕。",
-    "Pockitle Cue for Mac 和 Pockitle Live for iOS 仍在開發中，文中描述的能力尚未作為正式功能推出。",
+    "Pockitle Cue Station 和 Pockitle Live for iOS 仍在開發中，文中描述的能力尚未作為正式功能推出。",
     "在 iPhone 和 iPad 上，Pockitle Live Web 只能使用 iOS 在瀏覽器中列出的外接音訊輸入；沒有合適輸入時，內建麥克風是後備選項。"
   ],
   "faq": [
@@ -26,7 +26,7 @@
       "answer": "Pockitle Cue 用於演出前可以準備、審閱和排練的文字。Pockitle Live 則為現場正在發生的說話產生字幕。"
     },
     {
-      "question": "Pockitle Cue for Mac 和 Pockitle Live for iOS 現在可以使用嗎？",
+      "question": "Pockitle Cue Station 和 Pockitle Live for iOS 現在可以使用嗎？",
       "answer": "還不可以。文章指出這兩款原生應用仍在開發中，計劃中的投影和音訊輸入功能尚未推出。"
     },
     {
@@ -48,7 +48,7 @@
       "definition": "為無法完全預先準備的現場說話產生字幕的瀏覽器工具。"
     },
     {
-      "term": "Pockitle Cue for Mac",
+      "term": "Pockitle Cue Station",
       "definition": "正在開發的 Mac 應用，目標是同步後的本機投影及更直接的 QLab 工作流程。"
     },
     {
@@ -62,7 +62,7 @@
       "href": "https://surtitlelive.com/features"
     },
     {
-      "label": "Pockitle Cue for Mac",
+      "label": "Pockitle Cue Station",
       "href": "https://surtitlelive.com/pockitle-cue-for-mac"
     },
     {

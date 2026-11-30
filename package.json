@@ -1,8 +1,8 @@
 {
   "name": "surtitlelive-blog",
- "type": "module",
+  "type": "module",
   "version": "v261005.01",
- "scripts": {
+  "scripts": {
     "dev": "astro dev",
     "build": "astro build && node scripts/rewrite-public-email-links.cjs",
     "build:check": "node --test scripts/blog-security-contract.test.mjs && node scripts/check-blog-build-contract.cjs",
@@ -32,13 +32,14 @@
     "source-map-js": "1.2.2",
     "smol-toml": "1.9.0",
     "katex": "0.18.2",
-    "vite": "8.1.6",
+    "vite": "8.3.5",
     "undici@>=8.0.0 <9": "8.12.3",
-    "zod@>=4.0.0 <5": "4.6.6"
+    "zod@>=4.0.0 <5": "4.6.6",
+    "fast-xml-parser": "5.12.0"
   },
   "devDependencies": {
     "@astrojs/mdx": "^7.0.3",
     "@types/sanitize-html": "2.16.1",
-    "astro": "7.4.12"
+    "astro": "7.4.7"
   }
 }

@@ -22,6 +22,9 @@ const navLocale = isBlogSupportedLocale(currentLocale) ? currentLocale : 'en';
 const navCopy = resolveBlogNavCopy(navLocale);
 const hasLocaleOptions = localeLinks.filter((item) => isBlogSupportedLocale(item.lang)).length > 1;
 
+// Main-site planning articles exist only in these locales; others redirect to English /planning.
+const PLANNING_LOCALES = new Set(['en', 'de', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'zh-CN', 'zh-TW']);
+
 const localizedMainHref = (path = '/') => {
 	const normalizedPath = path.startsWith('/') ? path : `/${path}`;
 
@@ -68,14 +71,14 @@ const localizedBlogHref = navLocale === 'en' ? normalizedBaseUrl : `${normalized
 						<a href={localizedMainHref('/workflow')}>{navCopy.workflow}</a>
 						<a href={localizedMainHref('/pockitle-cue-for-mac')}>{navCopy.cueMac}</a>
 						<a href={localizedMainHref('/qlab')}>{navCopy.qlabSurtitles}</a>
-						<a href={navLocale === 'en' ? 'https://pockitle.com/live' : `https://pockitle.com/${navLocale}/live`}>{navCopy.live}</a>
+						<a href={navLocale === 'en' ? 'https://surtitlelive.com/pockitle-live' : `https://surtitlelive.com/${navLocale}/pockitle-live`}>{navCopy.live}</a>
 					</div>
 				</details>
 				<a href={localizedMainHref('/pricing')}>{navCopy.pricing}</a>
 				<details class="nav-dropdown">
 					<summary>{navCopy.resources}</summary>
 					<div class="dropdown-panel">
-						<a href={localizedMainHref('/planning')}>{navCopy.planning}</a>
+						<a href={PLANNING_LOCALES.has(navLocale) ? localizedMainHref('/planning') : buildMainSiteHref('/planning')}>{navCopy.planning}</a>
 						<a href={localizedMainHref('/guides')}>{navCopy.guides}</a>
 					</div>
 				</details>

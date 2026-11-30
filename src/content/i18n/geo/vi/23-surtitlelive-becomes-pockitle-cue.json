@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "vi",
   "slug": "23-surtitlelive-becomes-pockitle-cue",
-  "sourceHash": "32313b2210b7d3b315dc86e2429f539cc1a0a8e0de08ac65afe7a53914fcb1b4",
+  "sourceHash": "02758f793de94367ba52d5a687b94abd2b60b8780657c39d8f464138fbf14703",
   "generatedAt": "2026-10-02T00:00:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "Điểm chính",
@@ -13,7 +13,7 @@
   "keyTakeaways": [
     "SurtitleLive đổi tên thành Pockitle Cue; tài khoản, dự án và quy trình chuẩn bị phụ đề sân khấu trên trình duyệt vẫn được giữ nguyên.",
     "Pockitle Cue dành cho văn bản được chuẩn bị trước buổi diễn; Pockitle Live tạo phụ đề cho lời nói diễn ra ngay lúc đó.",
-    "Pockitle Cue for Mac và Pockitle Live for iOS vẫn đang được phát triển, nên các tính năng mô tả chưa được phát hành.",
+    "Pockitle Cue Station và Pockitle Live for iOS vẫn đang được phát triển, nên các tính năng mô tả chưa được phát hành.",
     "Trên iPhone và iPad, Pockitle Live Web chỉ dùng được đầu vào âm thanh ngoài mà iOS hiển thị trong trình duyệt; nếu không có đầu vào phù hợp, micrô tích hợp là phương án dự phòng."
   ],
   "faq": [
@@ -26,7 +26,7 @@
       "answer": "Pockitle Cue dành cho văn bản có thể được chuẩn bị, rà soát và tập dượt trước buổi diễn. Pockitle Live tạo phụ đề cho lời nói đang diễn ra."
     },
     {
-      "question": "Pockitle Cue for Mac và Pockitle Live for iOS đã dùng được chưa?",
+      "question": "Pockitle Cue Station và Pockitle Live for iOS đã dùng được chưa?",
       "answer": "Chưa. Bài viết cho biết cả hai ứng dụng gốc vẫn đang được phát triển. Các tính năng chiếu và nhận âm thanh dự kiến chưa phải tính năng đã phát hành."
     },
     {
@@ -48,7 +48,7 @@
       "definition": "Công cụ trên trình duyệt để tạo phụ đề cho lời nói không thể chuẩn bị đầy đủ từ trước."
     },
     {
-      "term": "Pockitle Cue for Mac",
+      "term": "Pockitle Cue Station",
       "definition": "Ứng dụng Mac đang phát triển để chiếu cục bộ sau khi đồng bộ và phối hợp trực tiếp hơn với QLab."
     },
     {
@@ -62,7 +62,7 @@
       "href": "https://surtitlelive.com/features"
     },
     {
-      "label": "Pockitle Cue for Mac",
+      "label": "Pockitle Cue Station",
       "href": "https://surtitlelive.com/pockitle-cue-for-mac"
     },
     {

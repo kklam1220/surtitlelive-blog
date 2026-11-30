@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "ko",
   "slug": "23-surtitlelive-becomes-pockitle-cue",
-  "sourceHash": "32313b2210b7d3b315dc86e2429f539cc1a0a8e0de08ac65afe7a53914fcb1b4",
+  "sourceHash": "02758f793de94367ba52d5a687b94abd2b60b8780657c39d8f464138fbf14703",
   "generatedAt": "2026-10-02T00:00:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "핵심 요약",
@@ -13,7 +13,7 @@
   "keyTakeaways": [
     "SurtitleLive는 Pockitle Cue로 이름이 바뀌며 기존 계정, 프로젝트, 브라우저 기반 자막 준비 과정은 그대로 유지됩니다.",
     "Pockitle Cue는 공연 전에 준비한 텍스트를 위한 제품이고, Pockitle Live는 현장에서 발생하는 발화를 자막으로 만듭니다.",
-    "Pockitle Cue for Mac과 Pockitle Live for iOS는 개발 중이며, 설명된 기능은 아직 출시되지 않았습니다.",
+    "Pockitle Cue Station과 Pockitle Live for iOS는 개발 중이며, 설명된 기능은 아직 출시되지 않았습니다.",
     "iPhone과 iPad의 Pockitle Live Web은 iOS가 브라우저 입력 목록에 표시하는 외부 오디오만 사용할 수 있습니다. 적절한 입력이 없으면 내장 마이크가 대안입니다."
   ],
   "faq": [
@@ -26,7 +26,7 @@
       "answer": "Pockitle Cue는 공연 전에 준비하고 검토하고 연습할 수 있는 텍스트를 위한 제품입니다. Pockitle Live는 지금 말하고 있는 내용을 자막으로 만듭니다."
     },
     {
-      "question": "Pockitle Cue for Mac과 Pockitle Live for iOS는 지금 사용할 수 있나요?",
+      "question": "Pockitle Cue Station과 Pockitle Live for iOS는 지금 사용할 수 있나요?",
       "answer": "아닙니다. 두 네이티브 앱은 아직 개발 중입니다. 계획된 프로젝션 및 오디오 입력 기능은 출시된 기능으로 간주하면 안 됩니다."
     },
     {
@@ -48,7 +48,7 @@
       "definition": "미리 완전히 준비할 수 없는 발화를 자막으로 만드는 브라우저 도구."
     },
     {
-      "term": "Pockitle Cue for Mac",
+      "term": "Pockitle Cue Station",
       "definition": "동기화한 공연의 로컬 프로젝션과 QLab 연동을 위해 개발 중인 Mac 앱."
     },
     {
@@ -62,7 +62,7 @@
       "href": "https://surtitlelive.com/features"
     },
     {
-      "label": "Pockitle Cue for Mac",
+      "label": "Pockitle Cue Station",
       "href": "https://surtitlelive.com/pockitle-cue-for-mac"
     },
     {
