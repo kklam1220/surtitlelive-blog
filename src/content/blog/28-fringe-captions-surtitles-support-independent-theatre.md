@@ -62,13 +62,13 @@ The basic audience journey is:
 
 Mobile viewing is an option rather than an automatic solution for every venue. Companies should consider phone-use policies, screen brightness, seating, audience comfort, connectivity, charging, and how front-of-house staff will explain the service. Publish accurate access information: state where the text appears, which language it uses, whether sound information is included, and whether audience members need their own connected device.
 
-## Internet and fallback planning
+## Plan local projection and connectivity
 
-Audience-phone delivery requires working connectivity between the performance system and viewer devices.
+Before the performance, sync your finalized show to Pockitle Cue Station on the Mac and unlock it. If the internet drops, an already synced and unlocked show can continue local projection with manual cueing. Audience phones still need internet. [Explore Cue Station](https://surtitlelive.com/pockitle-cue-for-mac).
 
-A separately prepared local QLab projection workflow can keep local projection under QLab's control if audience-phone sync is interrupted. That workflow requires advance setup and rehearsal; it does not make mobile audience viewing offline and should not be treated as a general offline guarantee.
+If your team already uses QLab, you can optionally connect it to Cue Station to trigger subtitle cues. Set up and rehearse the integration before the performance. [Explore the QLab workflow](https://surtitlelive.com/qlab).
 
-Test the exact venue setup during a technical rehearsal and prepare a simple fallback plan for any access service on which audiences will depend. Where possible, include D/deaf, hard-of-hearing, multilingual, or otherwise intended audience members in that review; technical success alone does not establish that the reading experience works.
+Test the actual venue setup and a fallback plan during technical rehearsal. Where possible, invite intended audience members to review the reading experience as well.
 
 ## Plan your production and apply
 
@@ -77,5 +77,9 @@ Discuss display options, connectivity, technical rehearsal time and audience inf
 To apply, share your organisation and production details, dates, caption plans and proposed credit with our team. The programme page explains the complete requirements and how to email your application. Approval is not guaranteed.
 
 [View the Accessibility Partnership Programme and apply](https://surtitlelive.com/accessibility-partnership) · [Explore Pockitle Live](https://pockitle.com/live)
+
+## Download the Pockitle introduction pack
+
+For a concise overview of Pockitle Cue, Cue Station, Live and the Accessibility Partnership Programme, [download the introduction pack in English (PDF)](https://surtitlelive.com/downloads/pockitle-introduction-package.pdf).
 
 The programme is operated by Pockitle Technologies Inc. and is not affiliated with or endorsed by any named Fringe festival. Festival and venue requirements may differ.
