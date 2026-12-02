@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "tr",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Önemli noktalar",
+    "faq": "Sık sorulan sorular",
+    "glossary": "Sözlük",
+    "related": "İlgili kaynaklar"
+  },
+  "keyTakeaways": [
+    "2027 veya sonrası için bir gösteri mi hazırlıyorsunuz? Pockitle Cue ile ekibiniz metni hazırlayıp gözden geçirebilir ve gösteri sırasında kendisi ilerletebilir. Senaryosuz konuşmalar için Pockitle Live’ı inceleyin; doğruluğu ve seyircilerin ihtiyaçlarını test edin. Profesyonel canlı altyazı desteği gerekebilir.",
+    "Onaylanan yapımlar Pro’yu art arda 30 gün ücretsiz kullanabilir. Kod, düzenlendikten sonra 90 gün içinde kullanılmalıdır; kuruluş başına bir katılım vardır ve erişim otomatik yenilenmez. Program koşulları ve plan limitleri geçerlidir.",
+    "Metinleri ekibiniz hazırlar ve kullanır. Destek; yerinde işletim, çeviri veya profesyonel canlı altyazı uzmanı içermez. Program, Pockitle Cue’ya kredi verilmesini ve kuruluş logosu ile yapım bilgilerinin gösterilmesine izin verilmesini ister.",
+    "Koşullar ve başvuru yöntemi için ortaklık programı sayfasını inceleyin."
+  ],
+  "faq": [
+    {
+      "question": "Pro erişimi ne kadar sürer?",
+      "answer": "Onaylanan yapımlar Pro’yu art arda 30 gün ücretsiz kullanabilir. Kod, düzenlendikten sonra 90 gün içinde kullanılmalıdır; kuruluş başına bir katılım vardır ve erişim otomatik yenilenmez. Program koşulları ve plan limitleri geçerlidir."
+    },
+    {
+      "question": "Operatör veya çeviri dâhil mi?",
+      "answer": "Metinleri ekibiniz hazırlar ve kullanır. Destek; yerinde işletim, çeviri veya profesyonel canlı altyazı uzmanı içermez. Program, Pockitle Cue’ya kredi verilmesini ve kuruluş logosu ile yapım bilgilerinin gösterilmesine izin verilmesini ister."
+    },
+    {
+      "question": "Senaryosuz konuşmalar için ne yapılabilir?",
+      "answer": "2027 veya sonrası için bir gösteri mi hazırlıyorsunuz? Pockitle Cue ile ekibiniz metni hazırlayıp gözden geçirebilir ve gösteri sırasında kendisi ilerletebilir. Senaryosuz konuşmalar için Pockitle Live’ı inceleyin; doğruluğu ve seyircilerin ihtiyaçlarını test edin. Profesyonel canlı altyazı desteği gerekebilir."
+    },
+    {
+      "question": "Nasıl başvurulur?",
+      "answer": "Koşullar ve başvuru yöntemi için ortaklık programı sayfasını inceleyin."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Üstyazı",
+      "definition": "Gösteri metninin yazılı çevirisi."
+    },
+    {
+      "term": "Erişilebilirlik altyazısı",
+      "definition": "Diyalog ve önemli sesleri içerebilen yazılı metin."
+    },
+    {
+      "term": "Hazırlanmış cue",
+      "definition": "Gösteri sırasında bir operatörün ilerlettiği hazırlanmış metinler."
+    },
+    {
+      "term": "Mobil izleyici",
+      "definition": "Seyircinin telefon tarayıcısındaki metin görünümü."
+    },
+    {
+      "term": "Yedek plan",
+      "definition": "Ana gösterim yolu başarısız olursa kullanılmak üzere prova edilmiş alternatif."
+    }
+  ]
+}

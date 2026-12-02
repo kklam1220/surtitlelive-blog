@@ -42,23 +42,12 @@ function countOccurrences(source, value) {
 
 function rewritePublicEmailDocument(source, relativePath) {
   const replacements = countOccurrences(source, UNSAFE_PUBLIC_EMAIL_LINK);
-  if (replacements !== 2) {
+  if (replacements !== 0 || /info@surtitlelive\.com|mailto:info@surtitlelive\.com/i.test(source)) {
     throw new Error(
-      `Expected exactly two public email links in ${relativePath}; found ${replacements}.`,
+      `Found an obsolete public email in the archived Fringe article: ${relativePath}.`,
     );
   }
-
-  const unexpectedEmailSource = source.split(UNSAFE_PUBLIC_EMAIL_LINK).join("");
-  if (/info@surtitlelive\.com/i.test(unexpectedEmailSource)) {
-    throw new Error(`Found a public email outside the reviewed article links in ${relativePath}.`);
-  }
-
-  const rewritten = source.split(UNSAFE_PUBLIC_EMAIL_LINK).join(SAFE_PUBLIC_EMAIL_HTML);
-  if (/info@surtitlelive\.com|mailto:info@surtitlelive\.com/i.test(rewritten)) {
-    throw new Error(`Failed to remove the complete public email from ${relativePath}.`);
-  }
-
-  return { replacements, rewritten };
+  return { replacements, rewritten: source };
 }
 
 function rewritePublicEmailLinks() {

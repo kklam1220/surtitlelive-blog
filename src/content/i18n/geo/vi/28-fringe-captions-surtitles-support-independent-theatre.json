@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "vi",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Điểm chính",
+    "faq": "Câu hỏi thường gặp",
+    "glossary": "Thuật ngữ",
+    "related": "Tài liệu liên quan"
+  },
+  "keyTakeaways": [
+    "Bạn đang chuẩn bị một vở diễn cho năm 2027 hoặc sau đó? Với Pockitle Cue, nhóm có thể tự chuẩn bị, kiểm tra và điều khiển văn bản trong buổi diễn. Với lời nói không có kịch bản, hãy tìm hiểu Pockitle Live và kiểm tra độ chính xác cùng nhu cầu khán giả; có thể cần chuyên gia tạo phụ đề trực tiếp.",
+    "Các vở diễn được chấp thuận có thể dùng Pro miễn phí trong 30 ngày liên tiếp. Mã phải được sử dụng trong vòng 90 ngày kể từ khi cấp; mỗi tổ chức được tham gia một lần và quyền truy cập không tự gia hạn. Điều kiện chương trình và giới hạn gói được áp dụng.",
+    "Nhóm của bạn tự chuẩn bị và vận hành văn bản. Hỗ trợ không bao gồm vận hành tại chỗ, dịch thuật hay chuyên gia phụ đề trực tiếp. Chương trình yêu cầu ghi công Pockitle Cue và cho phép hiển thị logo cùng thông tin vở diễn.",
+    "Xem trang chương trình hợp tác để biết điều kiện và cách đăng ký."
+  ],
+  "faq": [
+    {
+      "question": "Quyền dùng Pro kéo dài bao lâu?",
+      "answer": "Các vở diễn được chấp thuận có thể dùng Pro miễn phí trong 30 ngày liên tiếp. Mã phải được sử dụng trong vòng 90 ngày kể từ khi cấp; mỗi tổ chức được tham gia một lần và quyền truy cập không tự gia hạn. Điều kiện chương trình và giới hạn gói được áp dụng."
+    },
+    {
+      "question": "Có bao gồm người vận hành hoặc dịch thuật không?",
+      "answer": "Nhóm của bạn tự chuẩn bị và vận hành văn bản. Hỗ trợ không bao gồm vận hành tại chỗ, dịch thuật hay chuyên gia phụ đề trực tiếp. Chương trình yêu cầu ghi công Pockitle Cue và cho phép hiển thị logo cùng thông tin vở diễn."
+    },
+    {
+      "question": "Còn lời nói không có kịch bản thì sao?",
+      "answer": "Bạn đang chuẩn bị một vở diễn cho năm 2027 hoặc sau đó? Với Pockitle Cue, nhóm có thể tự chuẩn bị, kiểm tra và điều khiển văn bản trong buổi diễn. Với lời nói không có kịch bản, hãy tìm hiểu Pockitle Live và kiểm tra độ chính xác cùng nhu cầu khán giả; có thể cần chuyên gia tạo phụ đề trực tiếp."
+    },
+    {
+      "question": "Đăng ký như thế nào?",
+      "answer": "Xem trang chương trình hợp tác để biết điều kiện và cách đăng ký."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Phụ đề dịch sân khấu",
+      "definition": "Bản dịch bằng chữ của văn bản buổi diễn."
+    },
+    {
+      "term": "Phụ đề tiếp cận",
+      "definition": "Văn bản có thể bao gồm lời thoại và âm thanh quan trọng."
+    },
+    {
+      "term": "Câu đã chuẩn bị",
+      "definition": "Văn bản chuẩn bị trước do người vận hành điều khiển trong buổi diễn."
+    },
+    {
+      "term": "Trình xem trên điện thoại",
+      "definition": "Văn bản hiển thị trên trình duyệt điện thoại của khán giả."
+    },
+    {
+      "term": "Phương án dự phòng",
+      "definition": "Phương án đã tập dượt khi cách hiển thị chính gặp sự cố."
+    }
+  ]
+}

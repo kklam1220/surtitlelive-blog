@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "it",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Punti chiave",
+    "faq": "Domande frequenti",
+    "glossary": "Glossario",
+    "related": "Risorse correlate"
+  },
+  "keyTakeaways": [
+    "Preparate uno spettacolo per il 2027 o dopo? Con Pockitle Cue il vostro team può preparare, revisionare e mandare in scena i testi. Per il parlato senza copione, scoprite Pockitle Live e verificate accuratezza ed esigenze del pubblico; potrebbe servire un professionista della sottotitolazione in diretta.",
+    "Le produzioni approvate possono usare Pro gratuitamente per 30 giorni consecutivi. Il codice va riscattato entro 90 giorni dall’emissione; è prevista una partecipazione per organizzazione e l’accesso non si rinnova automaticamente. Valgono condizioni del programma e limiti del piano.",
+    "Il vostro team prepara e gestisce i testi. Il supporto non comprende personale sul posto, traduzione o un sottotitolatore professionista. Il programma richiede un credito a Pockitle Cue e il permesso di mostrare il logo e i dettagli della produzione.",
+    "Consulta la pagina del programma di partnership per condizioni e modalità di candidatura."
+  ],
+  "faq": [
+    {
+      "question": "Quanto dura l’accesso Pro?",
+      "answer": "Le produzioni approvate possono usare Pro gratuitamente per 30 giorni consecutivi. Il codice va riscattato entro 90 giorni dall’emissione; è prevista una partecipazione per organizzazione e l’accesso non si rinnova automaticamente. Valgono condizioni del programma e limiti del piano."
+    },
+    {
+      "question": "Sono inclusi operatore o traduzione?",
+      "answer": "Il vostro team prepara e gestisce i testi. Il supporto non comprende personale sul posto, traduzione o un sottotitolatore professionista. Il programma richiede un credito a Pockitle Cue e il permesso di mostrare il logo e i dettagli della produzione."
+    },
+    {
+      "question": "E per il parlato senza copione?",
+      "answer": "Preparate uno spettacolo per il 2027 o dopo? Con Pockitle Cue il vostro team può preparare, revisionare e mandare in scena i testi. Per il parlato senza copione, scoprite Pockitle Live e verificate accuratezza ed esigenze del pubblico; potrebbe servire un professionista della sottotitolazione in diretta."
+    },
+    {
+      "question": "Come si presenta la candidatura?",
+      "answer": "Consulta la pagina del programma di partnership per condizioni e modalità di candidatura."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Soprattitoli",
+      "definition": "Traduzione scritta del testo di uno spettacolo."
+    },
+    {
+      "term": "Sottotitoli di accessibilità",
+      "definition": "Testo che può includere dialoghi e suoni rilevanti."
+    },
+    {
+      "term": "Cue preparati",
+      "definition": "Testi preparati lanciati da un operatore durante lo spettacolo."
+    },
+    {
+      "term": "Visualizzazione mobile",
+      "definition": "Visualizzazione del testo nel browser del telefono del pubblico."
+    },
+    {
+      "term": "Piano alternativo",
+      "definition": "Alternativa provata se il percorso principale non funziona."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "pt",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Pontos principais",
+    "faq": "Perguntas frequentes",
+    "glossary": "Glossário",
+    "related": "Recursos relacionados"
+  },
+  "keyTakeaways": [
+    "Preparando uma produção para 2027 ou depois? Com o Pockitle Cue, sua equipe pode preparar, revisar e operar os textos durante o espetáculo. Para falas sem roteiro, conheça o Pockitle Live e teste a precisão e as necessidades do público; pode ser necessário um profissional de legendagem ao vivo.",
+    "Produções aprovadas podem usar o Pro gratuitamente por 30 dias consecutivos. O código deve ser resgatado em até 90 dias após a emissão; há uma participação por organização e o acesso não se renova automaticamente. Aplicam-se as condições do programa e os limites do plano.",
+    "Sua equipe prepara e opera os textos. O apoio não inclui operação presencial, tradução ou profissional de legendagem ao vivo. O programa solicita um crédito ao Pockitle Cue e autorização para mostrar o logotipo e os dados da produção.",
+    "Consulte a página do programa de parceria para conhecer condições e inscrição."
+  ],
+  "faq": [
+    {
+      "question": "Quanto dura o acesso Pro?",
+      "answer": "Produções aprovadas podem usar o Pro gratuitamente por 30 dias consecutivos. O código deve ser resgatado em até 90 dias após a emissão; há uma participação por organização e o acesso não se renova automaticamente. Aplicam-se as condições do programa e os limites do plano."
+    },
+    {
+      "question": "Inclui operador ou tradução?",
+      "answer": "Sua equipe prepara e opera os textos. O apoio não inclui operação presencial, tradução ou profissional de legendagem ao vivo. O programa solicita um crédito ao Pockitle Cue e autorização para mostrar o logotipo e os dados da produção."
+    },
+    {
+      "question": "E para falas sem roteiro?",
+      "answer": "Preparando uma produção para 2027 ou depois? Com o Pockitle Cue, sua equipe pode preparar, revisar e operar os textos durante o espetáculo. Para falas sem roteiro, conheça o Pockitle Live e teste a precisão e as necessidades do público; pode ser necessário um profissional de legendagem ao vivo."
+    },
+    {
+      "question": "Como se inscrever?",
+      "answer": "Consulte a página do programa de parceria para conhecer condições e inscrição."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Legendas de tradução",
+      "definition": "Tradução escrita do texto de um espetáculo."
+    },
+    {
+      "term": "Legendas de acessibilidade",
+      "definition": "Texto que pode incluir diálogos e sons relevantes."
+    },
+    {
+      "term": "Deixas preparadas",
+      "definition": "Textos preparados acionados por uma pessoa durante o espetáculo."
+    },
+    {
+      "term": "Visualização móvel",
+      "definition": "Visualização do texto no navegador do celular do público."
+    },
+    {
+      "term": "Plano alternativo",
+      "definition": "Alternativa ensaiada caso a via principal falhe."
+    }
+  ]
+}

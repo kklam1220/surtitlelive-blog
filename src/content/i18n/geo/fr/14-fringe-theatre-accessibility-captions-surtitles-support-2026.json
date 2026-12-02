@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "fr",
   "slug": "14-fringe-theatre-accessibility-captions-surtitles-support-2026",
-  "sourceHash": "9cad362f79e97b40c18a32836ccf15609d014febdf4d482f93694ed7699ec1ec",
+  "sourceHash": "046d1312562e249878dd0db569678c997a1da6dd3e6cd63309d1d5a16d418d19",
   "generatedAt": "2026-07-20T23:30:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "À retenir",
@@ -11,33 +11,31 @@
     "related": "Ressources complémentaires"
   },
   "keyTakeaways": [
-    "Le programme SurtitleLive 2026 accorde à certaines productions Fringe indépendantes 14 jours d’accès gratuit à Pro pour diffuser des sous-titres ou surtitres préparés.",
-    "Cet accès logiciel n’est ni une subvention, ni une commande de traduction, ni un service de captioning pris en charge, ni une certification d’accessibilité ou une approbation du festival.",
-    "Les sous-titres d’accessibilité peuvent restituer les locuteurs et les sons utiles en plus des dialogues. Une simple traduction des répliques ne doit donc pas être présentée comme un dispositif complet d’accessibilité.",
-    "Les équipes doivent répéter la conduite, tester le dispositif dans la salle avec les personnes auxquelles il est destiné, décrire précisément l’expérience proposée et prévoir une solution de repli adaptée."
+    "Le programme de soutien Fringe 2026 est terminé et les candidatures sont closes.",
+    "L’offre précédente accordait 14 jours de Pro gratuits aux productions sélectionnées."
   ],
   "faq": [
     {
-      "question": "Le programme SurtitleLive est-il affilié à l’Edinburgh Festival Fringe Society ?",
-      "answer": "Non. Il s’agit d’un programme indépendant géré par SurtitleLive. Les candidats doivent aussi vérifier les aides, échéances, mentions d’accessibilité et règles techniques en vigueur auprès de leur festival et de leur salle."
+      "question": "Le programme 2026 accepte-t-il encore des candidatures ?",
+      "answer": "Non. Le programme 2026 est terminé."
     },
     {
-      "question": "S’agit-il d’une subvention ou d’un service de captioning pris en charge ?",
-      "answer": "Non. Les productions sélectionnées obtiennent une période d’accès gratuit au logiciel, confirmée par écrit : ni financement, ni traduction, ni vélotypie ou sous-titrage en direct, ni équipe de production, ni certification d’accessibilité."
+      "question": "Que proposait l’offre de 2026 ?",
+      "answer": "Les productions sélectionnées pouvaient recevoir 14 jours de Pro gratuits."
     },
     {
-      "question": "Peut-on associer projection et lecture sur les téléphones du public ?",
-      "answer": "Une application locale facultative de conduite du spectacle. La page de préparation crée ou met à jour les cues de sous-titres. Avec l’autorisation QLab explicitement activée et mémorisée, pendant un Live autorisé localement GO fait avancer la projection du Mac via le récepteur local authentifié même sans internet ou contrôle Cloud. Les téléphones nécessitent aussi internet et une propriété valide du contrôle Cloud. QLab pilote sa propre projection Text séparément."
+      "question": "Peut-on encore demander l’offre de 2026 ?",
+      "answer": "Non. Les candidatures à cette offre sont closes."
     },
     {
-      "question": "Comment candidater, et la sélection est-elle garantie ?",
-      "answer": "L’équipe crée un compte gratuit, puis envoie par e-mail les informations demandées sur la production. Répondre aux critères ne garantit pas la sélection ; l’accès et ses dates ne sont acquis qu’après confirmation écrite."
+      "question": "Où trouver le soutien actuel ?",
+      "answer": "Consultez le guide actuel sur les sous-titres Fringe et le programme de partenariat."
     }
   ],
   "glossary": [
     {
       "term": "Accès au programme",
-      "definition": "La période gratuite de 14 jours d’accès à SurtitleLive Pro, confirmée par écrit pour une production sélectionnée."
+      "definition": "L’offre précédente accordait 14 jours de Pro gratuits aux productions sélectionnées."
     },
     {
       "term": "Surtitres",
@@ -52,8 +50,8 @@
       "definition": "Affichage dans le navigateur mobile des textes préparés ; il dépend de la connexion et d’un parcours d’usage testé dans la salle."
     },
     {
-      "term": "Parcours QLab activé par l’opérateur",
-      "definition": "Une application locale facultative de conduite du spectacle. La page de préparation crée ou met à jour les cues de sous-titres. Avec l’autorisation QLab explicitement activée et mémorisée, pendant un Live autorisé localement GO fait avancer la projection du Mac via le récepteur local authentifié même sans internet ou contrôle Cloud. Les téléphones nécessitent aussi internet et une propriété valide du contrôle Cloud. QLab pilote sa propre projection Text séparément."
+      "term": "Solution de repli",
+      "definition": "Alternative préparée et répétée si le dispositif principal échoue."
     }
   ]
 }

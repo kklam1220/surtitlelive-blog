@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "en",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-07-20T18:30:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Key Takeaways",
+    "faq": "FAQ",
+    "glossary": "Glossary",
+    "related": "Related Resources"
+  },
+  "keyTakeaways": [
+    "Approved productions can receive 30 consecutive days of complimentary Pro, subject to programme terms.",
+    "Software access is not a cash grant, translation commission, managed captioning service, accessibility certification, or festival endorsement.",
+    "Captions may include speakers and meaningful sounds as well as dialogue; translated dialogue alone should not be advertised as accessibility captioning.",
+    "Teams should rehearse the operator path, test the actual venue, describe the audience experience accurately, and retain an appropriate fallback."
+  ],
+  "faq": [
+    {
+      "question": "Is the programme a Fringe festival partnership?",
+      "answer": "No. It is independently operated by Pockitle Technologies Inc.; it is not affiliated with or endorsed by a named Fringe festival."
+    },
+    {
+      "question": "Does it provide an operator or translator?",
+      "answer": "No. Teams prepare and operate their own text. On-site operation, translation and professional live captioning are not included."
+    },
+    {
+      "question": "Can a production use projection and audience phones together?",
+      "answer": "Yes, where plan entitlements and the venue setup support both; test sightlines, connectivity and audience instructions."
+    },
+    {
+      "question": "Can Pockitle support unscripted speech?",
+      "answer": "Pockitle Live can generate captions for spoken events. Test accuracy and audience needs; a professional live captioner or hybrid plan may be required."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Surtitles",
+      "definition": "Translated performance text, often displayed above or near the stage for audiences who do not understand the spoken language."
+    },
+    {
+      "term": "Accessibility captions",
+      "definition": "Written performance information for D/deaf and hard-of-hearing audiences that may include dialogue, speakers, relevant sounds, off-stage voices, and music."
+    },
+    {
+      "term": "Programme access",
+      "definition": "The 30 consecutive days of complimentary Pro available to an approved production under the current programme terms."
+    },
+    {
+      "term": "Prepared-text cueing",
+      "definition": "A live operator advancing reviewed text in step with the performance rather than transcribing unscripted speech."
+    },
+    {
+      "term": "Access description",
+      "definition": "The public explanation of where text appears, which language it uses, what information it includes, and what audiences need to use it."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "pl",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Najważniejsze informacje",
+    "faq": "Częste pytania",
+    "glossary": "Słownik",
+    "related": "Powiązane materiały"
+  },
+  "keyTakeaways": [
+    "Przygotowujesz spektakl na 2027 rok lub później? Z Pockitle Cue zespół może sam przygotować, sprawdzić i wyświetlać tekst podczas przedstawienia. W przypadku wypowiedzi bez scenariusza poznaj Pockitle Live i sprawdź dokładność oraz potrzeby widzów; może być potrzebny specjalista od napisów na żywo.",
+    "Zatwierdzone produkcje mogą korzystać z Pro bezpłatnie przez 30 kolejnych dni. Kod należy wykorzystać w ciągu 90 dni od wydania; przysługuje jeden udział na organizację, a dostęp nie odnawia się automatycznie. Obowiązują warunki programu i limity planu.",
+    "Zespół sam przygotowuje i obsługuje tekst. Wsparcie nie obejmuje obsługi na miejscu, tłumaczenia ani profesjonalnego operatora napisów na żywo. Program wymaga podania informacji o Pockitle Cue oraz zgody na pokazanie logo i danych produkcji.",
+    "Warunki i sposób zgłoszenia znajdują się na stronie programu partnerskiego."
+  ],
+  "faq": [
+    {
+      "question": "Jak długo trwa dostęp Pro?",
+      "answer": "Zatwierdzone produkcje mogą korzystać z Pro bezpłatnie przez 30 kolejnych dni. Kod należy wykorzystać w ciągu 90 dni od wydania; przysługuje jeden udział na organizację, a dostęp nie odnawia się automatycznie. Obowiązują warunki programu i limity planu."
+    },
+    {
+      "question": "Czy obejmuje operatora lub tłumaczenie?",
+      "answer": "Zespół sam przygotowuje i obsługuje tekst. Wsparcie nie obejmuje obsługi na miejscu, tłumaczenia ani profesjonalnego operatora napisów na żywo. Program wymaga podania informacji o Pockitle Cue oraz zgody na pokazanie logo i danych produkcji."
+    },
+    {
+      "question": "Co z wypowiedziami bez scenariusza?",
+      "answer": "Przygotowujesz spektakl na 2027 rok lub później? Z Pockitle Cue zespół może sam przygotować, sprawdzić i wyświetlać tekst podczas przedstawienia. W przypadku wypowiedzi bez scenariusza poznaj Pockitle Live i sprawdź dokładność oraz potrzeby widzów; może być potrzebny specjalista od napisów na żywo."
+    },
+    {
+      "question": "Jak złożyć zgłoszenie?",
+      "answer": "Warunki i sposób zgłoszenia znajdują się na stronie programu partnerskiego."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Napisy tłumaczące",
+      "definition": "Pisemne tłumaczenie tekstu przedstawienia."
+    },
+    {
+      "term": "Napisy dostępnościowe",
+      "definition": "Tekst obejmujący także istotne dźwięki i dialogi."
+    },
+    {
+      "term": "Przygotowane cues",
+      "definition": "Przygotowane fragmenty uruchamiane przez operatora podczas spektaklu."
+    },
+    {
+      "term": "Widok mobilny",
+      "definition": "Widok tekstu w przeglądarce telefonu widza."
+    },
+    {
+      "term": "Plan awaryjny",
+      "definition": "Przećwiczona alternatywa na wypadek awarii głównej metody."
+    }
+  ]
+}

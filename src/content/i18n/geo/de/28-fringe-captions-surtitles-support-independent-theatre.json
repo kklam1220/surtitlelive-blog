@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "de",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-07-20T23:30:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Das Wichtigste in Kürze",
+    "faq": "Häufige Fragen",
+    "glossary": "Begriffe",
+    "related": "Weiterführende Inhalte"
+  },
+  "keyTakeaways": [
+    "Genehmigte Produktionen können 30 aufeinanderfolgende Tage Pro kostenlos erhalten; es gelten die Programmbedingungen.",
+    "Der Softwarezugang ist weder Geldzuschuss noch Übersetzungsauftrag, betreuter Captioning-Dienst, Barrierefreiheitszertifikat oder Empfehlung eines Festivals.",
+    "Barrierefreie Untertitel können neben Dialogen auch Sprecherangaben und wichtige Geräusche enthalten. Eine reine Dialogübersetzung sollte daher nicht als umfassendes barrierefreies Captioning beworben werden.",
+    "Teams sollten den Bedienablauf proben, das tatsächliche Setup im Spielort mit den vorgesehenen Nutzerinnen und Nutzern prüfen, den Dienst präzise beschreiben und einen passenden Fallback bereithalten."
+  ],
+  "faq": [
+    {
+      "question": "Ist das Programm mit einem Fringe-Festival verbunden?",
+      "answer": "Nein. Es wird unabhängig betrieben und ist mit keinem genannten Fringe-Festival verbunden oder von ihm empfohlen."
+    },
+    {
+      "question": "Sind Bedienpersonal oder Übersetzung enthalten?",
+      "answer": "Nein. Die Teams bereiten die Texte selbst vor und bedienen die Software; Vor-Ort-Betrieb, Übersetzung und professionelle Live-Untertitelung sind nicht enthalten."
+    },
+    {
+      "question": "Können Projektion und Zuschauer-Smartphones kombiniert werden?",
+      "answer": "Ja, sofern Tarif und Spielstätte dies unterstützen. Sichtlinien, Verbindung und Publikumshinweise müssen getestet werden."
+    },
+    {
+      "question": "Kann Pockitle freie Rede unterstützen?",
+      "answer": "Pockitle Live kann gesprochene Beiträge mit Captions versehen. Genauigkeit und Publikumsbedarf müssen getestet werden; Fachpersonal oder ein hybrider Ablauf kann nötig sein."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Programmzugang",
+      "definition": "Die 30 aufeinanderfolgenden kostenfreien Pro-Tage für eine genehmigte Produktion nach den aktuellen Programmbedingungen."
+    },
+    {
+      "term": "Übertitel",
+      "definition": "Übersetzter Aufführungstext, der häufig über oder nahe der Bühne angezeigt wird, damit das Publikum einer fremdsprachigen Vorstellung folgen kann."
+    },
+    {
+      "term": "Barrierefreie Untertitel",
+      "definition": "Schriftliche Aufführungsinformationen für taube und schwerhörige Menschen, die Dialoge, Sprecherangaben, relevante Geräusche, Stimmen aus dem Off und Musikhinweise umfassen können."
+    },
+    {
+      "term": "Mobile Zuschaueransicht",
+      "definition": "Die browserbasierte Anzeige vorbereiteter Texte auf den Smartphones des Publikums; sie benötigt Verbindung und ein im Spielort erprobtes Nutzungskonzept."
+    },
+    {
+      "term": "Rückfallplan",
+      "definition": "Eine vorbereitete und geprobte Alternative für den Ausfall des Hauptsystems."
+    }
+  ]
+}

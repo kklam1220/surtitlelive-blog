@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "fr",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-07-20T23:30:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "À retenir",
+    "faq": "Questions fréquentes",
+    "glossary": "Glossaire",
+    "related": "Ressources complémentaires"
+  },
+  "keyTakeaways": [
+    "Les productions acceptées peuvent bénéficier de 30 jours consécutifs de Pro gratuits, sous réserve des conditions du programme.",
+    "Cet accès logiciel n’est ni une subvention, ni une commande de traduction, ni un service de captioning pris en charge, ni une certification d’accessibilité ou une approbation du festival.",
+    "Les sous-titres d’accessibilité peuvent restituer les locuteurs et les sons utiles en plus des dialogues. Une simple traduction des répliques ne doit donc pas être présentée comme un dispositif complet d’accessibilité.",
+    "Les équipes doivent répéter la conduite, tester le dispositif dans la salle avec les personnes auxquelles il est destiné, décrire précisément l’expérience proposée et prévoir une solution de repli adaptée."
+  ],
+  "faq": [
+    {
+      "question": "Le programme est-il lié à un festival Fringe ?",
+      "answer": "Non. Il est indépendant et n’est ni affilié ni approuvé par un festival Fringe cité."
+    },
+    {
+      "question": "Le soutien comprend-il un opérateur ou un traducteur ?",
+      "answer": "Non. Les équipes préparent et utilisent leurs textes ; l’intervention sur place, la traduction et le sous-titrage professionnel en direct ne sont pas inclus."
+    },
+    {
+      "question": "Peut-on associer projection et téléphones du public ?",
+      "answer": "Oui, si l’offre et la salle le permettent. Testez la visibilité, la connexion et les consignes au public."
+    },
+    {
+      "question": "Pockitle peut-il aider pour la parole improvisée ?",
+      "answer": "Pockitle Live peut générer des sous-titres pour la parole en direct. Testez la précision et les besoins du public ; un professionnel ou une solution hybride peut être nécessaire."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Accès au programme",
+      "definition": "Les 30 jours consécutifs de Pro gratuits accordés à une production acceptée selon les conditions du programme actuel."
+    },
+    {
+      "term": "Surtitres",
+      "definition": "Traduction écrite d’un spectacle, souvent affichée au-dessus ou à proximité de la scène pour un public qui ne comprend pas la langue parlée."
+    },
+    {
+      "term": "Sous-titres d’accessibilité",
+      "definition": "Informations écrites destinées aux personnes sourdes et malentendantes, pouvant inclure les dialogues, les locuteurs, les sons pertinents, les voix hors scène et la musique."
+    },
+    {
+      "term": "Lecture sur les téléphones du public",
+      "definition": "Affichage dans le navigateur mobile des textes préparés ; il dépend de la connexion et d’un parcours d’usage testé dans la salle."
+    },
+    {
+      "term": "Solution de repli",
+      "definition": "Alternative préparée et répétée si le dispositif principal échoue."
+    }
+  ]
+}

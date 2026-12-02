@@ -7,6 +7,16 @@ heroImageAlt: 'Edinburgh Fringe street banner above a busy festival crowd'
 tags: ['English surtitles', 'Fringe subtitles', 'Non-English theatre', 'Edinburgh Fringe', 'Pockitle Cue']
 ---
 
+## Planning a Fringe show for 2027?
+
+For prepared text, your team can review and cue surtitles itself with Pockitle Cue. For unscripted speech, explore Pockitle Live and test accuracy and audience needs; a professional live captioner may be needed.
+
+Approved productions may receive 30 consecutive days of complimentary Pro, subject to the programme terms.
+
+[Compare accessibility captions and translation surtitles](/blog/11-captions-vs-surtitles-edinburgh-fringe/)
+
+[Try Pockitle Cue](https://surtitlelive.com/auth/register) · [Explore Pockitle Live](https://pockitle.com/live) · [See the Accessibility Partnership Programme](https://surtitlelive.com/accessibility-partnership)
+
 If your French, German, Spanish, or other non-English show is going to the Edinburgh Fringe, the question is usually not abstract.
 
 It is practical:

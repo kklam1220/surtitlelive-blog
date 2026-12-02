@@ -40,12 +40,12 @@ test("QLab articles do not recommend the retired browser bridge", () => {
   for (const name of names) {
     const source = fs.readFileSync(path.join(sourceRoot, name), "utf8");
     assert.doesNotMatch(source, retired, name);
-    assert.match(source, /Pockitle Cue Station/, name);
+    if (!name.startsWith("14-")) assert.match(source, /Pockitle Cue Station/, name);
     for (const locale of locales) {
       const file = path.join(localizedRoot, locale, name.replace(/\.md$/, ".json"));
       const raw = fs.readFileSync(file, "utf8");
       assert.doesNotMatch(raw, retired, file);
-      assert.match(JSON.parse(raw).body, /Pockitle Cue Station/, file);
+      if (!name.startsWith("14-")) assert.match(JSON.parse(raw).body, /Pockitle Cue Station/, file);
     }
     const geoRoot = path.join(blogRoot, "src/content/i18n/geo");
     for (const locale of fs.readdirSync(geoRoot)) {
@@ -225,7 +225,7 @@ test("RSS parser retains the stop-node CPU fix and compatible builder", () => {
   assert.equal(manifest.overrides["fast-xml-builder"], "1.3.1");
   const copies = Object.entries(lock.packages).filter(([name]) => name.endsWith("node_modules/fast-xml-parser"));
   assert.ok(copies.length > 0);
-  for (const [name, entry] of copies) assert.equal(entry.version, "5.12.0", name);
+  for (const [name, entry] of copies) assert.equal(entry.version, "5.12.1", name);
   const { XMLParser, XMLBuilder } = require("fast-xml-parser");
   const rss = { rss: { channel: { title: "Pockitle" } } };
   assert.deepEqual(new XMLParser().parse(new XMLBuilder().build(rss)), rss);
@@ -234,6 +234,16 @@ test("RSS parser retains the stop-node CPU fix and compatible builder", () => {
     'try { new XMLParser({ stopNodes: ["stop"] }).parse("<stop>" + "<a ".repeat(100000)); } catch {}',
   ].join("\n")], { cwd: blogRoot, encoding: "utf8", timeout: 3000 });
   assert.equal(probe.status, 0, probe.error?.message || probe.stderr);
+  for (const whitespace of [" ", "\t"]) {
+    const invalid = `<a ${whitespace.repeat(40000)}=x>`;
+    const validationProbe = spawnSync(process.execPath, ["-e", [
+      'const { XMLParser, XMLValidator } = require("fast-xml-parser");',
+      'const xml = Buffer.from(process.env.INVALID_XML_B64, "base64").toString();',
+      'if (XMLValidator.validate(xml) === true) process.exit(1);',
+      'try { new XMLParser().parse(xml, true); process.exit(2); } catch {}',
+    ].join("\n")], { cwd: blogRoot, env: { ...process.env, INVALID_XML_B64: Buffer.from(invalid).toString("base64") }, encoding: "utf8", timeout: 3000 });
+    assert.equal(validationProbe.status, 0, validationProbe.error?.message || validationProbe.stderr);
+  }
 });
 
 test("static Blog image caching does not use request-controlled stale reuse", () => {

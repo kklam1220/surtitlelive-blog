@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "id",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Poin penting",
+    "faq": "Pertanyaan umum",
+    "glossary": "Glosarium",
+    "related": "Sumber terkait"
+  },
+  "keyTakeaways": [
+    "Merencanakan produksi untuk 2027 atau setelahnya? Dengan Pockitle Cue, tim Anda dapat menyiapkan, meninjau, dan menjalankan teks saat pertunjukan. Untuk ucapan tanpa naskah, jelajahi Pockitle Live dan uji akurasi serta kebutuhan penonton; tenaga caption langsung profesional mungkin diperlukan.",
+    "Produksi yang disetujui dapat memakai Pro gratis selama 30 hari berturut-turut. Kode harus ditukar dalam 90 hari setelah diterbitkan; satu partisipasi per organisasi dan akses tidak diperpanjang otomatis. Ketentuan program dan batas paket berlaku.",
+    "Tim Anda menyiapkan dan menjalankan teks. Dukungan tidak mencakup operator di lokasi, penerjemahan, atau tenaga caption profesional. Program meminta kredit untuk Pockitle Cue dan izin menampilkan logo serta informasi produksi.",
+    "Lihat halaman program kemitraan untuk syarat dan cara mendaftar."
+  ],
+  "faq": [
+    {
+      "question": "Berapa lama akses Pro?",
+      "answer": "Produksi yang disetujui dapat memakai Pro gratis selama 30 hari berturut-turut. Kode harus ditukar dalam 90 hari setelah diterbitkan; satu partisipasi per organisasi dan akses tidak diperpanjang otomatis. Ketentuan program dan batas paket berlaku."
+    },
+    {
+      "question": "Apakah operator atau penerjemahan disertakan?",
+      "answer": "Tim Anda menyiapkan dan menjalankan teks. Dukungan tidak mencakup operator di lokasi, penerjemahan, atau tenaga caption profesional. Program meminta kredit untuk Pockitle Cue dan izin menampilkan logo serta informasi produksi."
+    },
+    {
+      "question": "Bagaimana dengan ucapan tanpa naskah?",
+      "answer": "Merencanakan produksi untuk 2027 atau setelahnya? Dengan Pockitle Cue, tim Anda dapat menyiapkan, meninjau, dan menjalankan teks saat pertunjukan. Untuk ucapan tanpa naskah, jelajahi Pockitle Live dan uji akurasi serta kebutuhan penonton; tenaga caption langsung profesional mungkin diperlukan."
+    },
+    {
+      "question": "Bagaimana cara mendaftar?",
+      "answer": "Lihat halaman program kemitraan untuk syarat dan cara mendaftar."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Surtitel",
+      "definition": "Terjemahan tertulis dari teks pertunjukan."
+    },
+    {
+      "term": "Caption aksesibilitas",
+      "definition": "Teks yang dapat mencakup dialog dan suara penting."
+    },
+    {
+      "term": "Cue yang disiapkan",
+      "definition": "Teks siap pakai yang dijalankan operator selama pertunjukan."
+    },
+    {
+      "term": "Penampil seluler",
+      "definition": "Tampilan teks di peramban ponsel penonton."
+    },
+    {
+      "term": "Rencana cadangan",
+      "definition": "Alternatif yang dilatih jika jalur utama gagal."
+    }
+  ]
+}

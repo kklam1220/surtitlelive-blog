@@ -430,23 +430,16 @@ const publicEmailOutputFiles = new Set(
     path.join(distDir, relativePath),
   ),
 );
-const reviewedEmailFixture = [
-  '<p><a href="mailto:info@surtitlelive.com">info@surtitlelive.com</a></p>',
-  '<p><a href="mailto:info@surtitlelive.com">info@surtitlelive.com</a></p>',
-].join("");
 for (const unsafeFixture of [
   '<script type="application/ld+json">{"email":"info@surtitlelive.com"}</script>',
   '<script>const email="info@surtitlelive.com"</script>',
   '<meta content="info@surtitlelive.com">',
   '<a href="mailto:info@surtitlelive.com?subject=Help">Email</a>',
+  '<a href="mailto:info@surtitlelive.com">info@surtitlelive.com</a>',
 ]) {
   assert.throws(
-    () =>
-      rewritePublicEmailDocument(
-        `${reviewedEmailFixture}${unsafeFixture}`,
-        "contract-fixture.html",
-      ),
-    /outside the reviewed article links/,
+    () => rewritePublicEmailDocument(unsafeFixture, "contract-fixture.html"),
+    /obsolete public email/,
   );
 }
 const publicEmailPlaceholderPattern = new RegExp(
@@ -458,14 +451,14 @@ for (const relativePath of PUBLIC_EMAIL_OUTPUT_PATHS) {
   assertFileMatchCount(
     relativePath,
     publicEmailPlaceholderPattern,
-    2,
-    "Each Fringe Support article must contain two SSR-safe public email placeholders.",
+    0,
+    "Archived Fringe articles must not contain obsolete public email placeholders.",
   );
   assertFileMatchCount(
     relativePath,
     /info \[at\] surtitlelive \[dot\] com/g,
-    2,
-    "Each Fringe Support article must keep two readable no-JavaScript email fallbacks.",
+    0,
+    "Archived Fringe articles must not contain obsolete public email fallbacks.",
   );
   assertFileHasMatch(
     relativePath,

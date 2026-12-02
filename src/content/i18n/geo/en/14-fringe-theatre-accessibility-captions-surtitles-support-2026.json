@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "en",
   "slug": "14-fringe-theatre-accessibility-captions-surtitles-support-2026",
-  "sourceHash": "9cad362f79e97b40c18a32836ccf15609d014febdf4d482f93694ed7699ec1ec",
+  "sourceHash": "046d1312562e249878dd0db569678c997a1da6dd3e6cd63309d1d5a16d418d19",
   "generatedAt": "2026-07-20T18:30:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "Key Takeaways",
@@ -11,27 +11,25 @@
     "related": "Related Resources"
   },
   "keyTakeaways": [
-    "SurtitleLive's 2026 programme offers selected independent Fringe productions 14 days of complimentary Pro access for prepared captions or surtitles.",
-    "Software access is not a cash grant, translation commission, managed captioning service, accessibility certification, or festival endorsement.",
-    "Captions may include speakers and meaningful sounds as well as dialogue; translated dialogue alone should not be advertised as accessibility captioning.",
-    "Teams should rehearse the operator path, test the actual venue, describe the audience experience accurately, and retain an appropriate fallback."
+    "The 2026 Fringe Support Programme has ended and no longer accepts applications.",
+    "The former offer provided 14 days of complimentary Pro to selected productions."
   ],
   "faq": [
     {
-      "question": "Is the SurtitleLive programme affiliated with the Edinburgh Festival Fringe Society?",
-      "answer": "No. It is an independent SurtitleLive programme. Applicants should also check their festival's and venue's current access support, deadlines, listings, and technical rules."
+      "question": "Is the 2026 programme still accepting applications?",
+      "answer": "No. The 2026 programme has ended."
     },
     {
-      "question": "Is the programme a grant or a managed captioning service?",
-      "answer": "No. Selected productions receive a confirmed period of complimentary software access, not cash, a translator, a live captioner, production crew, or accessibility certification."
+      "question": "What did the 2026 offer provide?",
+      "answer": "Selected productions could receive 14 days of complimentary Pro."
     },
     {
-      "question": "Can a production use projection and audience phones together?",
-      "answer": "Yes, where the plan entitlement and venue setup support both. The team must test sightlines, connectivity, front-of-house instructions, and the intended reading experience."
+      "question": "Can I apply for the 2026 offer now?",
+      "answer": "No. Its application process has closed."
     },
     {
-      "question": "Is SurtitleLive suitable for improvised performance?",
-      "answer": "It is designed primarily for prepared text. Substantially improvised or unscripted work may require a live captioner, speech-to-text reporter, CART provider, or hybrid workflow."
+      "question": "Where can I find current support?",
+      "answer": "See the current Fringe captions and surtitles guide for the Accessibility Partnership Programme."
     }
   ],
   "glossary": [
@@ -45,7 +43,7 @@
     },
     {
       "term": "Programme access",
-      "definition": "The complimentary 14-day SurtitleLive Pro allocation confirmed in writing for a selected 2026 production."
+      "definition": "The former offer provided 14 days of complimentary Pro to selected productions."
     },
     {
       "term": "Prepared-text cueing",

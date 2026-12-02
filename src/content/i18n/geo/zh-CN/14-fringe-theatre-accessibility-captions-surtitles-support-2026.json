@@ -2,7 +2,7 @@
   "version": 1,
   "locale": "zh-CN",
   "slug": "14-fringe-theatre-accessibility-captions-surtitles-support-2026",
-  "sourceHash": "9cad362f79e97b40c18a32836ccf15609d014febdf4d482f93694ed7699ec1ec",
+  "sourceHash": "046d1312562e249878dd0db569678c997a1da6dd3e6cd63309d1d5a16d418d19",
   "generatedAt": "2026-07-20T18:30:00.000Z",
   "sectionTitles": {
     "keyTakeaways": "要点",
@@ -11,27 +11,25 @@
     "related": "相关资源"
   },
   "keyTakeaways": [
-    "SurtitleLive 2026 支持计划为入选的独立艺穗节制作提供 14 天免费 Pro 权限，用于预先准备的字幕或译幕。",
-    "软件权限不等于现金补助、翻译委托、托管字幕服务、无障碍认证或艺术节背书。",
-    "无障碍字幕除了对白，也可能包括说话者与重要声音；只有翻译对白，不应直接宣传为无障碍字幕。",
-    "团队应排练操作流程、测试实际场地、如实描述观众体验，并保留合适的备用方案。"
+    "2026 年 Fringe 支持计划已结束，不再接受申请。",
+    "旧计划向入选制作提供 14 天免费 Pro。"
   ],
   "faq": [
     {
-      "question": "SurtitleLive 计划与 Edinburgh Festival Fringe Society 有合作关系吗？",
-      "answer": "没有。这是 SurtitleLive 的独立计划。申请团队仍应查阅艺术节及场馆最新的支持、期限、节目说明与技术规范。"
+      "question": "2026 年计划还接受申请吗？",
+      "answer": "不接受。2026 年计划已结束。"
     },
     {
-      "question": "这是补助或托管的现场字幕服务吗？",
-      "answer": "不是。入选制作获得的是书面确认的免费软件使用期，不包含现金、翻译人员、现场字幕员、制作人力或无障碍认证。"
+      "question": "2026 年计划提供什么？",
+      "answer": "入选制作可获得 14 天免费 Pro。"
     },
     {
-      "question": "投影与观众手机可以同时使用吗？",
-      "answer": "可以，但须以账号权限及场地配置确实支持为前提。团队仍须测试视线、网络、前台说明与目标阅读体验。"
+      "question": "现在还能申请 2026 年计划吗？",
+      "answer": "不能。旧计划的申请已关闭。"
     },
     {
-      "question": "SurtitleLive 适合即兴演出吗？",
-      "answer": "它主要为预先准备的文字设计。大量即兴或无脚本内容，可能需要现场字幕员、语音转文字听打员、CART 专业人员或混合式流程。"
+      "question": "在哪里查看现行支持？",
+      "answer": "请查看现行 Fringe 字幕指南及合作计划。"
     }
   ],
   "glossary": [
@@ -45,7 +43,7 @@
     },
     {
       "term": "计划权限",
-      "definition": "以书面确认、提供给 2026 年入选制作的 14 天免费 SurtitleLive Pro 使用名额。"
+      "definition": "旧计划向入选制作提供 14 天免费 Pro。"
     },
     {
       "term": "预备文字送字幕",

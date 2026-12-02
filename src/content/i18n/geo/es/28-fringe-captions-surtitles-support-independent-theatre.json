@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "es",
+  "slug": "28-fringe-captions-surtitles-support-independent-theatre",
+  "sourceHash": "4e4f3187bb24ee7c7bb90db8d46391d869ff3adf68a8362a561177d6946dfd2f",
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "sectionTitles": {
+    "keyTakeaways": "Puntos clave",
+    "faq": "Preguntas frecuentes",
+    "glossary": "Glosario",
+    "related": "Recursos relacionados"
+  },
+  "keyTakeaways": [
+    "¿Preparas una producción para 2027 o después? Con Pockitle Cue, tu equipo puede preparar, revisar y lanzar el texto durante la función. Para intervenciones sin guion, explora Pockitle Live y comprueba la precisión y las necesidades del público; puede hacer falta un profesional de subtitulado en directo.",
+    "Las producciones aprobadas pueden usar Pro gratis durante 30 días consecutivos. El código debe canjearse dentro de los 90 días siguientes a su emisión; se admite una participación por organización y el acceso no se renueva automáticamente. Se aplican las condiciones y límites del plan.",
+    "Tu equipo prepara y maneja los textos. El apoyo no incluye operación presencial, traducción ni un subtitulador profesional. El programa solicita dar crédito a Pockitle Cue y permitir mostrar el logotipo y los datos de la producción.",
+    "Consulta la página del programa de colaboración para conocer las condiciones y cómo solicitarlo."
+  ],
+  "faq": [
+    {
+      "question": "¿Cuánto dura el acceso Pro?",
+      "answer": "Las producciones aprobadas pueden usar Pro gratis durante 30 días consecutivos. El código debe canjearse dentro de los 90 días siguientes a su emisión; se admite una participación por organización y el acceso no se renueva automáticamente. Se aplican las condiciones y límites del plan."
+    },
+    {
+      "question": "¿Incluye operación o traducción?",
+      "answer": "Tu equipo prepara y maneja los textos. El apoyo no incluye operación presencial, traducción ni un subtitulador profesional. El programa solicita dar crédito a Pockitle Cue y permitir mostrar el logotipo y los datos de la producción."
+    },
+    {
+      "question": "¿Qué ocurre con el habla sin guion?",
+      "answer": "¿Preparas una producción para 2027 o después? Con Pockitle Cue, tu equipo puede preparar, revisar y lanzar el texto durante la función. Para intervenciones sin guion, explora Pockitle Live y comprueba la precisión y las necesidades del público; puede hacer falta un profesional de subtitulado en directo."
+    },
+    {
+      "question": "¿Cómo se solicita?",
+      "answer": "Consulta la página del programa de colaboración para conocer las condiciones y cómo solicitarlo."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sobretítulos",
+      "definition": "Traducción escrita del texto de una función."
+    },
+    {
+      "term": "Subtítulos de accesibilidad",
+      "definition": "Texto que puede incluir diálogos y sonidos relevantes."
+    },
+    {
+      "term": "Pases preparados",
+      "definition": "Textos preparados que una persona lanza durante la función."
+    },
+    {
+      "term": "Visor móvil",
+      "definition": "Vista del texto en el navegador del teléfono del público."
+    },
+    {
+      "term": "Plan alternativo",
+      "definition": "Alternativa ensayada si falla la vía principal."
+    }
+  ]
+}
