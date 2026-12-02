@@ -66,6 +66,7 @@ import blog27CueStationConsole from "../content/blog/blog-27-cue-station-console
 import blog27PrepareCuesForQlab from "../content/blog/blog-27-prepare-cues-for-qlab.png";
 import blog27QlabGroupAnatomy from "../content/blog/blog-27-qlab-group-anatomy.png";
 import blog27QlabUpdateFlow from "../content/blog/blog-27-qlab-update-flow.png";
+import blog28Workflows from "../content/blog/blog-28-pockitle-workflows.png";
 import accessibilityCaptionEditor from "../assets/product-updates/v260923-01-accessibility-caption-editor.png";
 
 const BLOG_IMAGES: Record<string, ImageMetadata> = {
@@ -132,6 +133,7 @@ const BLOG_IMAGES: Record<string, ImageMetadata> = {
   "blog-27-prepare-cues-for-qlab.png": blog27PrepareCuesForQlab,
   "blog-27-qlab-group-anatomy.png": blog27QlabGroupAnatomy,
   "blog-27-qlab-update-flow.png": blog27QlabUpdateFlow,
+  "blog-28-pockitle-workflows.png": blog28Workflows,
   "favicon-192.png": favicon192,
   "script-parsing-theatre-subtitles.png": scriptParsingTheatreSubtitles,
   "v260923-01-accessibility-caption-editor.png": accessibilityCaptionEditor,

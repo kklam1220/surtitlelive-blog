@@ -3,19 +3,37 @@ title: 'Fringe Theatre Captions and Surtitles: Support for Independent Productio
 description: 'Plan Fringe captions and surtitles with Pockitle Cue, explore live captions, and learn about the Accessibility Partnership Programme.'
 pubDate: '2026-12-02'
 tags: ['Fringe Theatre Accessibility', 'Theatre Captions', 'Surtitles', 'Independent Theatre', 'Pockitle Cue']
-heroImage: './blog-14.png'
-heroImageAlt: 'A child watches a puppet theatre performance while reading captions on a mobile phone'
+heroImage: './blog-9-1.png'
+heroImageAlt: 'Edinburgh Fringe street banner above a busy festival crowd'
 ---
 
 Planning an independent Fringe show in 2027 or beyond? Whether audiences need translated surtitles, accessibility captions, or both, the production team needs time to prepare and test the text before opening.
 
-Pockitle Cue lets your team prepare and review text, then cue it live on a venue screen, audience phones, or both. Your team operates the software itself. For unscripted speech, explore Pockitle Live and test accuracy and audience needs; a professional live captioner may be needed.
+Pockitle Editor lets your team prepare and review text; Pockitle Cue or Cue Station can then cue it live on a venue screen, audience phones, or both. Your team operates the software itself. For unscripted speech, explore Pockitle Live and test accuracy and audience needs; a professional live captioner may be needed.
 
 ## Support through the Accessibility Partnership Programme
 
 Approved productions can receive **30 consecutive days of complimentary Pro**. Redeem the code within 90 days of issue; participation is limited to one per organisation and access does not renew automatically. Pro credit allowances and usage limits apply.
 
 Your team prepares and operates the text. The programme does not include on-site operation, translation, a live captioner, a cash grant, or an accessibility certification. It asks participants to credit Pockitle Cue and authorise use of their organisation’s logo and production details on the partnership page.
+
+## How Pockitle fits your show
+
+For a prepared show, begin in Pockitle Editor, then run it using the Pockitle Cue browser operator console or Pockitle Cue Station on a Mac. Pockitle Live is a separate option for speech without a prepared script.
+
+![A script is prepared in Pockitle Editor, then cued with the Pockitle Cue browser console or Cue Station on a Mac. Either can serve a screen and audience phones; phones need internet. Pockitle Live captions unscripted speech.](./blog-28-pockitle-workflows.png)
+
+### Pockitle Editor and Cue: prepare and cue your script
+
+In Pockitle Editor, prepare and review the script, translations, speaker labels and relevant sounds before opening. During the show, a team member advances the cues from the Pockitle Cue browser operator console as the performers speak. Deliver the prepared text to a suitable venue screen, audience phones, or both. [Explore Pockitle Cue](https://surtitlelive.com/features).
+
+### Pockitle Cue Station: local projection on Mac
+
+For a venue using projection, sync your finalized show to the Mac app ahead of time. Once the show is synced and unlocked, your operator can continue cueing local projection manually if the internet drops. With internet, Cue Station can also keep audience phones in step; QLab control is optional. Audience-phone viewing still needs internet; test the complete setup and fallback in the venue. [Explore Pockitle Cue Station](https://surtitlelive.com/pockitle-cue-for-mac).
+
+### Pockitle Live: captions for unscripted speech
+
+For talks, post-show discussions or other speech without a finished script, Pockitle Live turns speech into captions and can provide selected translations within your plan's limits. Use a clear audio feed and test accuracy with the audience in mind. Automatic captions can contain errors, and a professional live captioner or hybrid approach may be more appropriate. [Explore Pockitle Live](https://pockitle.com/live).
 
 ## Does your show need captions, surtitles, or both?
 
