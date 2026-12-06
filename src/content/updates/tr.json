@@ -16,9 +16,83 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-12",
+      "versions": [
+        {
+          "version": "v261203.02",
+          "releaseDate": "2026-12-06",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme Pockitle Live’ı ve canlı gösteri sürekliliğini iyileştirir.",
+          "new": [],
+          "improved": [
+            "Ücretli Pockitle Live gösterileri, gerektiğinde artık otomatik olarak uzatılabilir. Ek süre kredi kullanır.",
+            "Duraklatma ve devam ettirme, uzun bir duraklamadan veya başarısız bir devam denemesinden sonra da daha güvenilir çalışır.",
+            "Operatör parola korumalı bir gösteriyi yeniden başlattığında veya altyazı paketini güncellediğinde izleyiciler daha güvenilir biçimde bağlı kalabilir."
+          ],
+          "fixed": [
+            "Bağlantı kesintilerinden sonra manuel altyazıların ve operatör girdisinin kurtarılması iyileştirildi."
+          ]
+        }
+      ]
+    },
+    {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261203.01",
+          "releaseDate": "2026-12-02",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme Pockitle Live raporu ekler ve metin analizini ve planlama rehberliğini iyileştirir.",
+          "new": [
+            "Gösteriden sonra, varsa izleyici cihazı tahminlerini içeren bir altyazı hizmet raporu indirin."
+          ],
+          "improved": [
+            "Metin analizi, içe aktarılan Word belgelerinin kaynak metnini Editör satırlarına hazırlarken daha iyi korur.",
+            "Planlama ve iş akışı sayfalarına görseller ve daha açık rehberlik eklendi."
+          ],
+          "fixed": [
+            "Ana sayfa demosunun büyütme düğmesine dar dokunmatik ekranlarda ulaşmayı zorlaştıran bir durum düzeltildi."
+          ]
+        },
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme altyazı güncelleme kontrollerini, içe aktarılan metinlerin işlenmesini ve planlama rehberlerini iyileştiriyor.",
+          "new": [],
+          "improved": [
+            "Planlama rehberleri; izleyici erişimi, çeviri, altyazılama ve prodüksiyon sorumlulukları hakkında daha açık bilgilerle güncellendi.",
+            "Metin analizi, içe aktarılan Word belgelerindeki eski biçimli küçük büyük harfleri ilgisiz sembollerden daha iyi ayırt eder."
+          ],
+          "fixed": [
+            "Gösteri değiştirildikten sonra geciken altyazı güncellemesi kontrolünün veya iptal yanıtının Operator Cockpit’i etkileyebildiği durumlar düzeltildi.",
+            "Kapatılmış bir altyazı güncelleme sonucu, Operator Cockpit’e dönüldüğünde artık beklenmedik şekilde yeniden açılmaz."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [
+        {
+          "version": "v261127.01",
+          "releaseDate": "2026-11-27",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme canlı altyazı güncellemelerini, oturum kurtarmayı, ekip davetlerini ve metin analizini iyileştiriyor.",
+          "new": [],
+          "improved": [
+            "Canlı altyazı güncellemeleri yeni bir etkinleştirme akışı kullanır. Operatörler güncellemeyi uygulamadan önce inceleyebilir; hazırlık sırasında mevcut altyazılar kullanılabilir kalır.",
+            "İzleyiciler, parola korumalı bir canlı oturum yeniden başlatıldığında oturumu daha güvenilir biçimde kurtarabilir.",
+            "Bekleyen ekip davetleri, bilgi mevcut olduğunda daveti kimin gönderdiğini gösterir.",
+            "Metin analizi, içe aktarılan Word belgelerindeki bazı küçük büyük harfleri daha iyi işler ve doğrulanmış konuşmacı işaretlerini diyalog sınırları olarak korur."
+          ],
+          "fixed": [
+            "Editörün henüz analize hazır olmayan bir metni kontrol ederken hata bildirebildiği bir durum düzeltildi."
+          ]
+        },
         {
           "version": "v261122.01",
           "releaseDate": "2026-11-23",

@@ -16,9 +16,83 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-12",
+      "versions": [
+        {
+          "version": "v261203.02",
+          "releaseDate": "2026-12-06",
+          "product": "Pockitle",
+          "summary": "Cette mise à jour améliore Pockitle Live et la continuité des spectacles en direct.",
+          "new": [],
+          "improved": [
+            "Les représentations Pockitle Live payantes peuvent désormais être prolongées automatiquement si nécessaire. Le temps supplémentaire utilise des crédits.",
+            "La mise en pause et la reprise sont plus fiables, notamment après une longue pause ou une reprise infructueuse.",
+            "Les spectateurs restent connectés plus fiablement lors du redémarrage d’un spectacle protégé par mot de passe ou de la mise à jour de ses surtitres."
+          ],
+          "fixed": [
+            "La récupération des sous-titres manuels et des saisies de l’opérateur après une interruption de connexion a été améliorée."
+          ]
+        }
+      ]
+    },
+    {
+      "startDate": "2026-11-29",
+      "endDate": "2026-12-05",
+      "versions": [
+        {
+          "version": "v261203.01",
+          "releaseDate": "2026-12-02",
+          "product": "Pockitle",
+          "summary": "Cette mise à jour ajoute un rapport Pockitle Live et améliore l’analyse des scripts et les conseils de planification.",
+          "new": [
+            "Téléchargez un rapport de sous-titrage après une représentation, avec une estimation des appareils du public lorsqu’elle est disponible."
+          ],
+          "improved": [
+            "L’analyse préserve mieux le texte source des documents Word importés lors de la préparation des lignes pour l’éditeur.",
+            "Des illustrations et des conseils plus clairs ont été ajoutés aux pages de planification et de parcours."
+          ],
+          "fixed": [
+            "Correction d’un contrôle d’agrandissement de la démonstration difficile à atteindre sur les écrans tactiles étroits."
+          ]
+        },
+        {
+          "version": "v261129.01",
+          "releaseDate": "2026-11-29",
+          "product": "Pockitle",
+          "summary": "Cette mise à jour améliore les commandes de mise à jour des surtitres, le traitement des scripts importés et les conseils de planification.",
+          "new": [],
+          "improved": [
+            "Les guides de planification offrent des conseils plus clairs sur l’accès du public, la traduction, le sous-titrage et les responsabilités de la production.",
+            "L’analyse des scripts distingue mieux les anciennes petites capitales des symboles sans rapport dans les documents Word importés."
+          ],
+          "fixed": [
+            "Correction de cas où une vérification de mise à jour des surtitres ou une réponse d’annulation tardive pouvait affecter l’Operator Cockpit après un changement de spectacle.",
+            "Un résultat de mise à jour des surtitres fermé ne se rouvre plus de manière inattendue au retour dans l’Operator Cockpit."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-11-22",
       "endDate": "2026-11-28",
       "versions": [
+        {
+          "version": "v261127.01",
+          "releaseDate": "2026-11-27",
+          "product": "Pockitle",
+          "summary": "Cette mise à jour améliore les mises à jour des surtitres en direct, la reprise des sessions, les invitations d’équipe et l’analyse des scripts.",
+          "new": [],
+          "improved": [
+            "Les mises à jour des surtitres en direct utilisent un nouveau processus d’activation. Les opérateurs peuvent examiner une mise à jour avant de l’appliquer, tandis que les surtitres actuels restent disponibles pendant la préparation.",
+            "Les spectateurs peuvent reprendre plus fiablement une session en direct protégée par mot de passe après son redémarrage.",
+            "Les invitations d’équipe en attente indiquent désormais leur expéditeur lorsque cette information est disponible.",
+            "L’analyse des scripts traite mieux certains caractères en petites capitales des documents Word importés et conserve les indications de personnage confirmées comme limites de dialogue."
+          ],
+          "fixed": [
+            "Correction d’un cas où l’éditeur pouvait signaler une erreur lors de la vérification d’un script qui n’était pas encore prêt pour l’analyse."
+          ]
+        },
         {
           "version": "v261122.01",
           "releaseDate": "2026-11-23",

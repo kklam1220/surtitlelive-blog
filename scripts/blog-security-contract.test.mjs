@@ -165,7 +165,7 @@ test("localization rejects source identity and known-issue structure drift befor
 test("reviewed serializer and browser sanitizer fixes cover every locked copy", () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(blogRoot, "package.json"), "utf8"));
   const lock = JSON.parse(fs.readFileSync(path.join(blogRoot, "package-lock.json"), "utf8"));
-  for (const [name, version] of Object.entries({ devalue: "5.9.4", dompurify: "3.4.17" })) {
+  for (const [name, version] of Object.entries({ devalue: "5.9.4", dompurify: "3.5.0" })) {
     assert.equal(manifest.overrides?.[name], version, `${name} must preserve the reviewed security pin`);
     const copies = Object.entries(lock.packages).filter(([packagePath]) =>
       packagePath.endsWith(`node_modules/${name}`),
@@ -175,6 +175,7 @@ test("reviewed serializer and browser sanitizer fixes cover every locked copy", 
       assert.equal(node.version, version, `${packagePath} must not retain a vulnerable copy`);
     }
   }
+  assert.equal(require("dompurify").version, "3.5.0", "installed browser sanitizer must match the reviewed lock");
   assert.equal(manifest.dependencies["sanitize-html"], "2.18.1");
   assert.equal(manifest.overrides.vite, "8.3.5");
   assert.equal(manifest.overrides.postcss, "8.5.27");
