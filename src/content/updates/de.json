@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Dieses Update ergänzt Feedback nach der Vorstellung und verbessert kostenlose Vorschauen und die Analyse von Word-Skripten.",
+          "new": [
+            "Für Bedienende in ASM und Pockitle Live wurde optionales Feedback nach der Vorstellung hinzugefügt."
+          ],
+          "improved": [
+            "Das ASM-Anmeldepasswort ist während einer kostenlosen Vorschau leichter zu finden."
+          ],
+          "fixed": [
+            "Ein Problem wurde behoben, bei dem Voice-over- und Offstage-Markierungen in Word-Skripten unnötig zur Überprüfung markiert werden konnten."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

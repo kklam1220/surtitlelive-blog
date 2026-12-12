@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Esta atualização adiciona feedback após o espetáculo e melhora as pré-visualizações gratuitas e a análise de roteiros do Word.",
+          "new": [
+            "Adicionada a opção de enviar feedback após o espetáculo para operadores do ASM e do Pockitle Live."
+          ],
+          "improved": [
+            "A senha de acesso ao ASM está mais fácil de encontrar durante uma pré-visualização gratuita."
+          ],
+          "fixed": [
+            "Corrigido um problema que podia marcar desnecessariamente para revisão as indicações de voz em off e fora de cena em roteiros do Word."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

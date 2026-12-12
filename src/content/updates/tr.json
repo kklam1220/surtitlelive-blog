@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme gösteri sonrası geri bildirim ekler; ücretsiz önizlemeleri ve Word metinlerinin analizini iyileştirir.",
+          "new": [
+            "ASM ve Pockitle Live operatörleri için gösteri sonrasında isteğe bağlı geri bildirim eklendi."
+          ],
+          "improved": [
+            "Ücretsiz önizleme sırasında ASM giriş parolasını bulmak kolaylaştırıldı."
+          ],
+          "fixed": [
+            "Word metinlerindeki dış ses ve sahne dışı ses işaretlerinin gereksiz yere inceleme için işaretlenebilmesi sorunu giderildi."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

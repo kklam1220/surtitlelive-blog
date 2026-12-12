@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "이번 업데이트에서는 공연 후 피드백을 추가하고 무료 미리보기와 Word 대본 분석을 개선했습니다.",
+          "new": [
+            "ASM과 Pockitle Live 운영자가 공연 후 선택적으로 피드백을 보낼 수 있도록 추가했습니다."
+          ],
+          "improved": [
+            "무료 미리보기에서 ASM 로그인 비밀번호를 더 쉽게 찾을 수 있도록 개선했습니다."
+          ],
+          "fixed": [
+            "Word 대본의 보이스오버 및 무대 밖 음성 표시가 불필요하게 검토 대상으로 표시될 수 있던 문제를 수정했습니다."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

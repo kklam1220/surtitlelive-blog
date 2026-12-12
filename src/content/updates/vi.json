@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Bản cập nhật này bổ sung phản hồi sau buổi diễn, đồng thời cải thiện bản xem trước miễn phí và phân tích kịch bản Word.",
+          "new": [
+            "Thêm tùy chọn gửi phản hồi sau buổi diễn cho người vận hành ASM và Pockitle Live."
+          ],
+          "improved": [
+            "Giúp người dùng dễ tìm mật khẩu đăng nhập ASM hơn trong bản xem trước miễn phí."
+          ],
+          "fixed": [
+            "Sửa lỗi khiến các ký hiệu lời thoại ngoài hình và ngoài sân khấu trong kịch bản Word có thể bị đánh dấu cần kiểm tra không cần thiết."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

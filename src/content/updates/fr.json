@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Cette mise à jour ajoute un retour après spectacle et améliore les aperçus gratuits et l’analyse des scripts Word.",
+          "new": [
+            "Un retour facultatif après spectacle a été ajouté pour les opérateurs dans ASM et Pockitle Live."
+          ],
+          "improved": [
+            "Le mot de passe de connexion à ASM est plus facile à trouver pendant un aperçu gratuit."
+          ],
+          "fixed": [
+            "Correction d’un problème pouvant signaler inutilement pour vérification les indications de voix off et hors scène dans les scripts Word."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

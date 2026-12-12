@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Questo aggiornamento aggiunge un feedback dopo lo spettacolo e migliora le anteprime gratuite e l’analisi dei copioni Word.",
+          "new": [
+            "Aggiunta la possibilità di inviare un feedback facoltativo dopo lo spettacolo per gli operatori di ASM e Pockitle Live."
+          ],
+          "improved": [
+            "La password di accesso ad ASM è più facile da trovare durante un’anteprima gratuita."
+          ],
+          "fixed": [
+            "Risolto un problema che poteva segnalare inutilmente per la revisione le indicazioni di voce fuori campo e fuori scena nei copioni Word."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

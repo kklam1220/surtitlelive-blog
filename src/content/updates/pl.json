@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Ta aktualizacja dodaje opinie po przedstawieniu oraz ulepsza bezpłatny podgląd i analizę scenariuszy Word.",
+          "new": [
+            "Dodano możliwość przesłania opcjonalnej opinii po przedstawieniu przez operatorów ASM i Pockitle Live."
+          ],
+          "improved": [
+            "Hasło logowania do ASM jest łatwiejsze do znalezienia podczas bezpłatnego podglądu."
+          ],
+          "fixed": [
+            "Naprawiono problem, przez który oznaczenia głosu spoza kadru i spoza sceny w scenariuszach Word mogły być niepotrzebnie oznaczane do sprawdzenia."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

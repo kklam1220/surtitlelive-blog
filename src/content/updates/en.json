@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "This update adds post-show feedback and improves free previews and Word script analysis.",
+          "new": [
+            "Added optional post-show feedback for operators in ASM and Pockitle Live."
+          ],
+          "improved": [
+            "Made the ASM login password easier to find during a free preview."
+          ],
+          "fixed": [
+            "Fixed an issue where voice-over and off-stage markers in Word scripts could be unnecessarily flagged for review."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Esta actualización añade comentarios después de la función y mejora las vistas previas gratuitas y el análisis de guiones de Word.",
+          "new": [
+            "Se añadió la opción de enviar comentarios después de la función para los operadores de ASM y Pockitle Live."
+          ],
+          "improved": [
+            "La contraseña de acceso a ASM es más fácil de encontrar durante una vista previa gratuita."
+          ],
+          "fixed": [
+            "Se corrigió un problema que podía marcar innecesariamente para revisión las indicaciones de voz en off y fuera de escena en guiones de Word."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini menambahkan umpan balik setelah pertunjukan serta meningkatkan pratinjau gratis dan analisis naskah Word.",
+          "new": [
+            "Menambahkan opsi umpan balik setelah pertunjukan bagi operator di ASM dan Pockitle Live."
+          ],
+          "improved": [
+            "Kata sandi masuk ASM lebih mudah ditemukan selama pratinjau gratis."
+          ],
+          "fixed": [
+            "Memperbaiki masalah yang dapat menandai penanda sulih suara dan suara di luar panggung dalam naskah Word untuk ditinjau secara tidak perlu."
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",

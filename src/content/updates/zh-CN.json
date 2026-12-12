@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261212.01",
+          "releaseDate": "2026-12-12",
+          "product": "Pockitle",
+          "summary": "此次更新加入演出后反馈，并改善免费预览和 Word 剧本分析。",
+          "new": [
+            "在 ASM 和 Pockitle Live 中加入供操作员选择填写的演出后反馈。"
+          ],
+          "improved": [
+            "让免费预览期间的 ASM 登录密码更容易找到。"
+          ],
+          "fixed": [
+            "修复 Word 剧本中的画外音和场外声音标记可能被不必要地标记为需要检查的问题。"
+          ]
+        },
+        {
           "version": "v261207.01",
           "releaseDate": "2026-12-08",
           "product": "Pockitle",
