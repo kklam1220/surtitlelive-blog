@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261207.01",
+          "releaseDate": "2026-12-08",
+          "product": "Pockitle",
+          "summary": "Ta aktualizacja usprawnia odzyskiwanie dostępu przez widzów i zwiększa niezawodność Pockitle Writing.",
+          "new": [],
+          "improved": [
+            "Widzowie mogą niezawodniej odzyskać połączenie po tymczasowej przerwie w połączeniu lub działaniu usługi."
+          ],
+          "fixed": [
+            "Pockitle Writing lepiej zachowuje niezapisane szkice po zastąpieniu sesji i chroni przywrócone wersje przed nieaktualnymi zapisami.",
+            "Notatki o postaciach są zachowywane niezawodniej, a kolidujące nazwy postaci są wykrywane przed zapisem.",
+            "Wpisy tablicy i adnotacje Review pozostają niezawodniej powiązane z odpowiednią treścią skryptu."
+          ]
+        },
+        {
           "version": "v261203.02",
           "releaseDate": "2026-12-06",
           "product": "Pockitle",

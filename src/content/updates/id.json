@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261207.01",
+          "releaseDate": "2026-12-08",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini meningkatkan pemulihan penonton dan keandalan Pockitle Writing.",
+          "new": [],
+          "improved": [
+            "Penonton dapat memulihkan koneksi dengan lebih andal setelah gangguan sementara pada koneksi atau layanan."
+          ],
+          "fixed": [
+            "Pockitle Writing lebih baik dalam mempertahankan draf yang belum disimpan saat sesi digantikan dan melindungi versi yang dipulihkan dari penyimpanan lama.",
+            "Catatan karakter dipertahankan dengan lebih andal, dan nama karakter yang bertentangan dikenali sebelum disimpan.",
+            "Entri Board dan anotasi Review tetap terhubung ke bagian naskah yang sesuai dengan lebih andal."
+          ]
+        },
+        {
           "version": "v261203.02",
           "releaseDate": "2026-12-06",
           "product": "Pockitle",

@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261207.01",
+          "releaseDate": "2026-12-08",
+          "product": "Pockitle",
+          "summary": "This update improves audience recovery and makes Pockitle Writing more reliable.",
+          "new": [],
+          "improved": [
+            "Audience viewers can recover more reliably after a temporary connection or service interruption."
+          ],
+          "fixed": [
+            "Pockitle Writing better preserves unsaved drafts when a session is replaced and protects restored versions from outdated saves.",
+            "Character notes are preserved more reliably, and conflicting character names are identified before saving.",
+            "Board entries and Review annotations remain linked to their corresponding script content more reliably."
+          ]
+        },
+        {
           "version": "v261203.02",
           "releaseDate": "2026-12-06",
           "product": "Pockitle",

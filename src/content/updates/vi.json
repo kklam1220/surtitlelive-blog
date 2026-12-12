@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261207.01",
+          "releaseDate": "2026-12-08",
+          "product": "Pockitle",
+          "summary": "Bản cập nhật này cải thiện khả năng khôi phục cho khán giả và độ tin cậy của Pockitle Writing.",
+          "new": [],
+          "improved": [
+            "Khán giả có thể khôi phục kết nối đáng tin cậy hơn sau khi kết nối hoặc dịch vụ tạm thời bị gián đoạn."
+          ],
+          "fixed": [
+            "Pockitle Writing giữ lại bản nháp chưa lưu tốt hơn khi phiên bị thay thế và bảo vệ các phiên bản đã khôi phục khỏi thao tác lưu lỗi thời.",
+            "Ghi chú nhân vật được giữ lại đáng tin cậy hơn và tên nhân vật trùng nhau được phát hiện trước khi lưu.",
+            "Các mục trên bảng và chú thích Review duy trì liên kết với nội dung kịch bản tương ứng đáng tin cậy hơn."
+          ]
+        },
+        {
           "version": "v261203.02",
           "releaseDate": "2026-12-06",
           "product": "Pockitle",

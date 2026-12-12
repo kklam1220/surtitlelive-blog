@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261207.01",
+          "releaseDate": "2026-12-08",
+          "product": "Pockitle",
+          "summary": "此更新改善觀眾端的復原能力，並提高 Pockitle Writing 的可靠性。",
+          "new": [],
+          "improved": [
+            "連線或服務暫時中斷後，觀眾可以更可靠地恢復連線。"
+          ],
+          "fixed": [
+            "當工作階段被取代時，Pockitle Writing 能更妥善保留未儲存的草稿，並保護已還原版本不被過時的儲存操作覆蓋。",
+            "角色筆記能更可靠地保留，衝突的角色名稱亦會在儲存前被識別。",
+            "看板項目和 Review 註記能更可靠地保持與對應劇本內容的關聯。"
+          ]
+        },
+        {
           "version": "v261203.02",
           "releaseDate": "2026-12-06",
           "product": "Pockitle",

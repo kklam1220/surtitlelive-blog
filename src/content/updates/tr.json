@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261207.01",
+          "releaseDate": "2026-12-08",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme izleyici kurtarmayı iyileştirir ve Pockitle Writing’i daha güvenilir hâle getirir.",
+          "new": [],
+          "improved": [
+            "İzleyiciler, geçici bir bağlantı veya hizmet kesintisinden sonra bağlantıyı daha güvenilir biçimde kurtarabilir."
+          ],
+          "fixed": [
+            "Pockitle Writing, bir oturum değiştirildiğinde kaydedilmemiş taslakları daha iyi korur ve geri yüklenen sürümleri eski kayıt işlemlerinden korur.",
+            "Karakter notları daha güvenilir biçimde korunur ve çakışan karakter adları kaydetmeden önce belirlenir.",
+            "Pano girdileri ve Review notları, ilgili metin içeriğine daha güvenilir biçimde bağlı kalır."
+          ]
+        },
+        {
           "version": "v261203.02",
           "releaseDate": "2026-12-06",
           "product": "Pockitle",

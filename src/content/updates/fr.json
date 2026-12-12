@@ -20,6 +20,21 @@
       "endDate": "2026-12-12",
       "versions": [
         {
+          "version": "v261207.01",
+          "releaseDate": "2026-12-08",
+          "product": "Pockitle",
+          "summary": "Cette mise à jour améliore la reprise pour le public et rend Pockitle Writing plus fiable.",
+          "new": [],
+          "improved": [
+            "Les spectateurs peuvent retrouver leur connexion plus fiablement après une interruption temporaire de connexion ou de service."
+          ],
+          "fixed": [
+            "Pockitle Writing préserve mieux les brouillons non enregistrés lorsqu’une session est remplacée et protège les versions restaurées contre des enregistrements obsolètes.",
+            "Les notes de personnages sont préservées plus fiablement et les noms en conflit sont détectés avant l’enregistrement.",
+            "Les éléments du tableau et les annotations de révision restent plus fiablement liés au contenu correspondant du script."
+          ]
+        },
+        {
           "version": "v261203.02",
           "releaseDate": "2026-12-06",
           "product": "Pockitle",
