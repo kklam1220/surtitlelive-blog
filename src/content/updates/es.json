@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "Esta actualización mejora la interfaz de operador de ASM.",
+          "new": [],
+          "improved": [
+            "Los controles de operador de ASM son más compactos en escritorio, por lo que disponen de más espacio."
+          ],
+          "fixed": [
+            "Se corrigió un problema que podía cortar los avisos de caducidad de la función en el encabezado de ASM."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [

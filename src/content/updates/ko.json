@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "이번 업데이트에서는 ASM 운영자 인터페이스를 개선했습니다.",
+          "new": [],
+          "improved": [
+            "데스크톱에서 ASM 운영자 제어 항목을 더 간결하게 배치해 표시 공간을 확보했습니다."
+          ],
+          "fixed": [
+            "ASM 상단에서 Show 만료 경고가 잘릴 수 있던 문제를 수정했습니다."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [

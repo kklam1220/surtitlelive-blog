@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini meningkatkan antarmuka operator ASM.",
+          "new": [],
+          "improved": [
+            "Kontrol operator ASM dibuat lebih ringkas di desktop sehingga memiliki lebih banyak ruang."
+          ],
+          "fixed": [
+            "Memperbaiki masalah yang dapat memotong peringatan kedaluwarsa Show di bagian atas ASM."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [

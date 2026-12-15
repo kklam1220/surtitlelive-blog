@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "This update improves the ASM operator interface.",
+          "new": [],
+          "improved": [
+            "Made the ASM operator controls more compact on desktop, giving them more room to fit."
+          ],
+          "fixed": [
+            "Fixed an issue where Show expiry warnings could be cut off in the ASM header."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [

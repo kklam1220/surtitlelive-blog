@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "Bản cập nhật này cải thiện giao diện người vận hành ASM.",
+          "new": [],
+          "improved": [
+            "Các nút điều khiển ASM trên máy tính được thu gọn để có thêm không gian hiển thị."
+          ],
+          "fixed": [
+            "Sửa lỗi khiến cảnh báo hết hạn Show có thể bị cắt ở phần đầu ASM."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [

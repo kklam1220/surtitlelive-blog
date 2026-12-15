@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "Dieses Update verbessert die ASM-Bedienoberfläche.",
+          "new": [],
+          "improved": [
+            "Die ASM-Bedienelemente sind auf dem Desktop kompakter und haben dadurch mehr Platz."
+          ],
+          "fixed": [
+            "Ein Problem wurde behoben, bei dem Warnungen zum Ablauf einer Show im ASM-Kopfbereich abgeschnitten werden konnten."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [

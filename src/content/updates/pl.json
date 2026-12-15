@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "Ta aktualizacja ulepsza interfejs operatora ASM.",
+          "new": [],
+          "improved": [
+            "Elementy sterujące operatora ASM są bardziej kompaktowe na komputerze, dzięki czemu mają więcej miejsca."
+          ],
+          "fixed": [
+            "Naprawiono problem, przez który ostrzeżenia o wygaśnięciu Show mogły być ucinane w nagłówku ASM."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [

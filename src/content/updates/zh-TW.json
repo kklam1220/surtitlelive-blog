@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "此次更新改善 ASM 操作員介面。",
+          "new": [],
+          "improved": [
+            "精簡桌面版 ASM 的操作控制項，讓它們有更多空間顯示。"
+          ],
+          "fixed": [
+            "修正 ASM 頂部的 Show 到期警告可能被截斷的問題。"
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [

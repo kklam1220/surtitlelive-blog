@@ -16,6 +16,25 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-19",
+      "versions": [
+        {
+          "version": "v261215.01",
+          "releaseDate": "2026-12-15",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme ASM operatör arayüzünü iyileştirir.",
+          "new": [],
+          "improved": [
+            "Masaüstünde ASM operatör kontrolleri daha kompakt hale getirilerek daha fazla alan sağlandı."
+          ],
+          "fixed": [
+            "ASM üstbilgisinde Show süresinin dolmasına ilişkin uyarıların kesilebilmesi sorunu giderildi."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-06",
       "endDate": "2026-12-12",
       "versions": [
