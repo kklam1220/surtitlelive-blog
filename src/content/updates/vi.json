@@ -20,6 +20,25 @@
       "endDate": "2026-12-19",
       "versions": [
         {
+          "version": "v261218.01",
+          "releaseDate": "2026-12-18",
+          "product": "Pockitle",
+          "summary": "Bản cập nhật này bổ sung hướng dẫn Writing và cải thiện Editor, ASM cùng các trang công khai.",
+          "new": [
+            "Thêm 16 hướng dẫn Pockitle Writing có hình minh họa, từ lập kế hoạch và viết bản nháp đến rà soát, khôi phục và xuất kịch bản."
+          ],
+          "improved": [
+            "Cập nhật hướng dẫn sản phẩm, ảnh chụp màn hình và video để phản ánh quy trình hiện tại.",
+            "Cải thiện bố cục các trang công khai và bản demo nhà hát tương tác trên màn hình nhỏ.",
+            "Thêm hướng dẫn rõ ràng hơn về đăng nhập và khôi phục mật khẩu khi không thể tiếp tục đăng ký.",
+            "Cải thiện bộ đếm ngược ASM với thông tin hết hạn và màu trạng thái rõ ràng hơn."
+          ],
+          "fixed": [
+            "Sửa lỗi trong Editor khiến bản xem trước lời thoại có thể chuyển khỏi dòng đã chọn hoặc hiển thị kết quả cũ.",
+            "Sửa lỗi bố cục quanh các nút điều khiển nhân vật trong Editor."
+          ]
+        },
+        {
           "version": "v261215.01",
           "releaseDate": "2026-12-15",
           "product": "Pockitle",

@@ -20,6 +20,25 @@
       "endDate": "2026-12-19",
       "versions": [
         {
+          "version": "v261218.01",
+          "releaseDate": "2026-12-18",
+          "product": "Pockitle",
+          "summary": "Dieses Update ergänzt Writing-Anleitungen und verbessert Editor, ASM und öffentliche Seiten.",
+          "new": [
+            "16 illustrierte Anleitungen für Pockitle Writing hinzugefügt – von Planung und Entwurf bis zum Prüfen, Wiederherstellen und Exportieren eines Skripts."
+          ],
+          "improved": [
+            "Produktanleitungen, Screenshots und Aufnahmen wurden an aktuelle Arbeitsabläufe angepasst.",
+            "Das Layout öffentlicher Seiten und der interaktiven Theaterdemo auf kleineren Bildschirmen wurde verbessert.",
+            "Bei Problemen mit der Registrierung gibt es klarere Hinweise zur Anmeldung und Passwortwiederherstellung.",
+            "Der ASM-Countdown zeigt Ablaufdetails und Statusfarben übersichtlicher an."
+          ],
+          "fixed": [
+            "Ein Editor-Problem wurde behoben, bei dem die Dialogvorschau von der ausgewählten Zeile wechseln oder ein veraltetes Ergebnis anzeigen konnte.",
+            "Layoutprobleme bei den Figuren-Steuerelementen im Editor wurden behoben."
+          ]
+        },
+        {
           "version": "v261215.01",
           "releaseDate": "2026-12-15",
           "product": "Pockitle",

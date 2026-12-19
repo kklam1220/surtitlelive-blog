@@ -20,6 +20,25 @@
       "endDate": "2026-12-19",
       "versions": [
         {
+          "version": "v261218.01",
+          "releaseDate": "2026-12-18",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini menambahkan panduan Writing serta meningkatkan Editor, ASM, dan halaman publik.",
+          "new": [
+            "Menambahkan 16 panduan bergambar Pockitle Writing, mulai dari perencanaan dan penulisan hingga peninjauan, pemulihan, dan ekspor naskah."
+          ],
+          "improved": [
+            "Memperbarui panduan produk, tangkapan layar, dan rekaman agar sesuai dengan alur kerja saat ini.",
+            "Meningkatkan tata letak halaman publik dan demo teater interaktif pada layar yang lebih kecil.",
+            "Menambahkan petunjuk masuk dan pemulihan kata sandi yang lebih jelas saat pendaftaran tidak dapat dilanjutkan.",
+            "Menyempurnakan hitung mundur ASM dengan detail kedaluwarsa dan warna status yang lebih jelas."
+          ],
+          "fixed": [
+            "Memperbaiki masalah Editor yang dapat mengubah baris pilihan untuk pratinjau dialog atau menampilkan hasil lama.",
+            "Memperbaiki masalah tata letak pada kontrol karakter Editor."
+          ]
+        },
+        {
           "version": "v261215.01",
           "releaseDate": "2026-12-15",
           "product": "Pockitle",

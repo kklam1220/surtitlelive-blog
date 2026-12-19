@@ -20,6 +20,25 @@
       "endDate": "2026-12-19",
       "versions": [
         {
+          "version": "v261218.01",
+          "releaseDate": "2026-12-18",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme Writing kılavuzları ekler; Editor, ASM ve herkese açık sayfaları iyileştirir.",
+          "new": [
+            "Planlama ve taslaktan metni gözden geçirme, geri yükleme ve dışa aktarmaya kadar uzanan 16 resimli Pockitle Writing kılavuzu eklendi."
+          ],
+          "improved": [
+            "Ürün kılavuzları, ekran görüntüleri ve kayıtlar mevcut iş akışlarına göre güncellendi.",
+            "Küçük ekranlarda herkese açık sayfaların ve etkileşimli tiyatro demosunun düzeni iyileştirildi.",
+            "Kayıt devam edemediğinde giriş ve parola kurtarma için daha açık yönlendirmeler eklendi.",
+            "ASM geri sayımı, daha açık süre sonu bilgileri ve durum renkleriyle iyileştirildi."
+          ],
+          "fixed": [
+            "Editor’da diyalog önizlemesinin seçili satırdan ayrılabilmesi veya eski sonuç gösterebilmesi sorunu giderildi.",
+            "Editor’daki karakter kontrollerinin çevresindeki düzen sorunları giderildi."
+          ]
+        },
+        {
           "version": "v261215.01",
           "releaseDate": "2026-12-15",
           "product": "Pockitle",

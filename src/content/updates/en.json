@@ -20,6 +20,25 @@
       "endDate": "2026-12-19",
       "versions": [
         {
+          "version": "v261218.01",
+          "releaseDate": "2026-12-18",
+          "product": "Pockitle",
+          "summary": "This update adds Writing guides and improves the Editor, ASM and public pages.",
+          "new": [
+            "Added 16 illustrated Pockitle Writing guides, covering everything from planning and drafting to reviewing, restoring and exporting a script."
+          ],
+          "improved": [
+            "Updated product guides, screenshots and recordings to reflect current workflows.",
+            "Improved the layout of public pages and the interactive theatre demo on smaller screens.",
+            "Added clearer sign-in and password-recovery guidance when registration cannot proceed.",
+            "Refined the ASM countdown with clearer expiry details and status colours."
+          ],
+          "fixed": [
+            "Fixed an Editor issue where a dialogue preview could switch away from the selected line or show an outdated result.",
+            "Fixed layout issues around the Editor’s character controls."
+          ]
+        },
+        {
           "version": "v261215.01",
           "releaseDate": "2026-12-15",
           "product": "Pockitle",

@@ -20,6 +20,25 @@
       "endDate": "2026-12-19",
       "versions": [
         {
+          "version": "v261218.01",
+          "releaseDate": "2026-12-18",
+          "product": "Pockitle",
+          "summary": "Esta atualização adiciona guias do Writing e melhora o Editor, o ASM e as páginas públicas.",
+          "new": [
+            "Adicionados 16 guias ilustrados do Pockitle Writing, abrangendo desde o planejamento e a escrita até a revisão, restauração e exportação de um roteiro."
+          ],
+          "improved": [
+            "Guias do produto, capturas de tela e gravações foram atualizados para refletir os fluxos atuais.",
+            "Melhorado o layout das páginas públicas e da demonstração interativa de teatro em telas menores.",
+            "Adicionadas orientações mais claras para entrar ou recuperar a senha quando não for possível continuar o cadastro.",
+            "Aprimorada a contagem regressiva do ASM, com detalhes de expiração e cores de status mais claros."
+          ],
+          "fixed": [
+            "Corrigido um problema no Editor que podia mudar a linha selecionada na prévia do diálogo ou mostrar um resultado desatualizado.",
+            "Corrigidos problemas de layout nos controles de personagens do Editor."
+          ]
+        },
+        {
           "version": "v261215.01",
           "releaseDate": "2026-12-15",
           "product": "Pockitle",
