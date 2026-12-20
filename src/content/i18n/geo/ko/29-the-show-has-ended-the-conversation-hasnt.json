@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "ko",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.215Z",
+  "sectionTitles": {
+    "keyTakeaways": "핵심 요약",
+    "faq": "자주 묻는 질문",
+    "glossary": "용어 설명"
+  },
+  "keyTakeaways": [
+    "공연 후 대화는 관객이 경험과 해석을 나누게 하고 극단이 자기 작품을 더 깊이 이해하는 계기가 됩니다.",
+    "커튼콜에 자막이 끝나면 자막에 의존했던 관객은 뒤이은 대화를 따라가기 어려울 수 있습니다.",
+    "Pockitle Cue는 대본이 있는 공연의 준비된 자막을, Pockitle Live는 즉흥 발화의 실시간 자막과 선택한 문자 번역을 지원합니다.",
+    "대화 준비 시 무대 위 발화자뿐 아니라 객석 질문도 고려하고, 마이크와 음성 입력, 선택 언어를 사전에 테스트하세요.",
+    "실시간 자막과 기계 번역에는 오류나 지연이 있을 수 있습니다. 행사와 관객에 따라 전문 자막 및 통역을 고려하세요."
+  ],
+  "faq": [
+    {
+      "question": "Pockitle Live로 공연 후 대화에 자막을 제공할 수 있나요?",
+      "answer": "네. Pockitle Live는 공연 후 대화, 예술가와의 대화, 질의응답 등 현장 발화를 위해 설계되었습니다. 관객 스마트폰과 공연장 화면에 자막 및 선택한 문자 번역을 제공할 수 있습니다. 언어와 출력은 설정과 요금제에 따라 다릅니다. [Pockitle Live 알아보기](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "관객이 서로 다른 언어로 대화를 읽을 수 있나요?",
+      "answer": "관객은 행사에서 제공하는 자막 언어를 선택할 수 있습니다. 공연장은 공용 화면에 선택한 한 언어를 표시할 수 있습니다. 언어와 출력 수는 설정과 요금제에 따라 다릅니다. [관객 및 투사 안내 보기](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "관객이 어떤 언어로든 질문할 수 있나요?",
+      "answer": "발화 언어를 미리 계획하고 행사 설정에서 지원되는 언어를 확인하세요. 번역 자막으로 제공되는 언어가 반드시 발화 입력으로도 제공되는 것은 아닙니다. 설정에 없는 언어로 질문할 때는 통역사가 다른 사람들에게 전달하도록 도울 수 있습니다. 행사 전에 실제 언어와 음성을 테스트하세요. [발화 및 자막 언어 지원 비교](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "Pockitle Live가 전문 통역사나 자막 담당자를 대체하나요?",
+      "answer": "아니요. Pockitle Live는 문자 자막과 번역을 제공하며 통역 음성은 제공하지 않습니다. 자동 자막과 번역에는 오류나 지연이 있을 수 있습니다. 관객과 대화에 따라 전문 통역사나 자막 담당자가 필요할 수 있습니다."
+    },
+    {
+      "question": "마이크 대신 자막 담당자가 텍스트를 입력할 수 있나요?",
+      "answer": "네. Pockitle Live는 마이크 방식뿐 아니라 텍스트와 속기 입력을 지원합니다. 행사에 적합한 방식을 선택하고 테스트하세요. [Pockitle Live 빠른 시작 안내](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "공연에는 Pockitle Cue를, 대화에는 Pockitle Live를 사용할 수 있나요?",
+      "answer": "네. Pockitle Cue는 공연 중 운영자가 송출하는, 미리 준비하고 검토한 자막을 위한 도구입니다. Pockitle Live는 현장에서 발화되는 말을 위한 도구입니다. 행사 전에 두 작업 방식의 전환을 계획하고 테스트하며, 대화에 필요한 언어, 오디오, 관객 접근 방식을 별도로 준비하세요."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "공연 후 대화",
+      "definition": "공연이 끝난 뒤 관객과 창작진이 작품에 관해 이야기를 나누는 시간."
+    },
+    {
+      "term": "공연 자막",
+      "definition": "공연을 위해 미리 준비하고 상연 중에 표시하는 자막."
+    },
+    {
+      "term": "실시간 자막",
+      "definition": "행사가 진행되는 동안 발언을 읽을 수 있도록 보여 주는 텍스트."
+    },
+    {
+      "term": "번역 자막",
+      "definition": "원문과 다른 언어로 표시되는 문자 자막."
+    },
+    {
+      "term": "속기 입력",
+      "definition": "속기 시스템을 이용해 자막용 텍스트를 입력하는 방식."
+    }
+  ]
+}

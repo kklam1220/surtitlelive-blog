@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "pt",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.217Z",
+  "sectionTitles": {
+    "keyTakeaways": "Pontos principais",
+    "faq": "Perguntas frequentes",
+    "glossary": "Glossário"
+  },
+  "keyTakeaways": [
+    "Conversas após o espetáculo dão ao público a oportunidade de compartilhar experiências e interpretações que podem aprofundar a compreensão de uma companhia teatral sobre o próprio trabalho.",
+    "Quando os sobretítulos terminam nos agradecimentos finais, espectadores que dependiam deles podem ter dificuldade para acompanhar a conversa seguinte.",
+    "O Pockitle Cue oferece suporte a sobretítulos preparados para apresentações com roteiro. O Pockitle Live oferece suporte a legendas ao vivo e traduções escritas selecionadas para falas sem roteiro.",
+    "Uma boa configuração para a conversa considera tanto as perguntas da plateia quanto quem fala no palco. Teste os microfones, o sinal de áudio e os idiomas selecionados com antecedência.",
+    "Legendas ao vivo e traduções automáticas podem conter erros ou atrasos. Considere contratar legendagem e interpretação profissionais de acordo com o evento e o público."
+  ],
+  "faq": [
+    {
+      "question": "O Pockitle Live pode fornecer legendas para uma conversa após o espetáculo?",
+      "answer": "Sim. O Pockitle Live foi projetado para falas ao vivo, incluindo conversas após o espetáculo, encontros com artistas e sessões de perguntas e respostas. Ele pode fornecer legendas e traduções escritas selecionadas nos celulares do público e em uma tela do local. Os idiomas e as saídas dependem da configuração do evento e do plano. [Conheça o Pockitle Live](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "O público pode ler a conversa em idiomas diferentes?",
+      "answer": "As pessoas do público podem escolher entre os idiomas de legendas disponibilizados para o evento. O local também pode exibir um idioma de legendas selecionado em uma tela compartilhada. Os idiomas disponíveis e o número de saídas dependem da configuração e do plano. [Veja o guia de público e projeção](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "Alguém da plateia pode fazer uma pergunta em qualquer idioma?",
+      "answer": "Planeje os idiomas falados com antecedência e verifique o que a configuração do evento suporta. Um idioma oferecido como legenda traduzida não está necessariamente disponível como entrada falada. Se uma pergunta for feita em um idioma fora da configuração preparada, um intérprete pode ajudar a torná-la acessível ao restante da sala. Teste os idiomas e o áudio reais antes do evento. [Compare o suporte a idiomas falados e idiomas de legendas](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "O Pockitle Live substitui um intérprete ou um profissional de legendagem?",
+      "answer": "Não. O Pockitle Live fornece legendas e traduções escritas; ele não oferece áudio interpretado. Legendas e traduções automáticas podem conter erros ou atrasos. Dependendo do público e da conversa, pode ser necessário contar com um intérprete ou um profissional de legendagem."
+    },
+    {
+      "question": "Um profissional de legendagem pode inserir texto em vez de usar entrada de microfone?",
+      "answer": "Sim. O Pockitle Live oferece suporte à entrada de texto e por estenotipia, além do fluxo com microfone. A equipe deve escolher e testar o fluxo de trabalho adequado ao evento. [Leia o guia de início rápido do Pockitle Live](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "Podemos usar o Pockitle Cue para a apresentação e o Pockitle Live para a conversa?",
+      "answer": "Sim. O Pockitle Cue foi criado para sobretítulos preparados e revisados que um operador aciona durante a apresentação. O Pockitle Live foi criado para a fala enquanto ela acontece. Planeje e teste a transição entre os dois fluxos de trabalho antes do evento; a conversa deve ter suas próprias definições de idioma, áudio e acesso do público."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Conversa após o espetáculo",
+      "definition": "Uma conversa entre o público e os artistas depois da apresentação."
+    },
+    {
+      "term": "Sobretítulos",
+      "definition": "Textos preparados para serem exibidos durante uma apresentação teatral."
+    },
+    {
+      "term": "Legendas ao vivo",
+      "definition": "Texto que permite ler a fala enquanto o evento acontece."
+    },
+    {
+      "term": "Legendas traduzidas",
+      "definition": "Legendas escritas em um idioma diferente do idioma original."
+    },
+    {
+      "term": "Entrada por estenotipia",
+      "definition": "Inserção de texto para legendas por meio de um sistema de estenografia."
+    }
+  ]
+}

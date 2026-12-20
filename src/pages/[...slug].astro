@@ -75,7 +75,7 @@ const localeLinks = [
 	canonicalPath={canonicalPath}
 	hreflangs={hreflangs}
 	localeLinks={localeLinks}
-	faqItems={visibleGeoBlock?.faq ?? []}
+	faqItems={post.id === '29-the-show-has-ended-the-conversation-hasnt' ? (geoBlock?.faq ?? []) : (visibleGeoBlock?.faq ?? [])}
 >
 	<Content />
 	{

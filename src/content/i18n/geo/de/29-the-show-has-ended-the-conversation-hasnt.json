@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "de",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.208Z",
+  "sectionTitles": {
+    "keyTakeaways": "Das Wichtigste in Kürze",
+    "faq": "Häufig gestellte Fragen",
+    "glossary": "Glossar"
+  },
+  "keyTakeaways": [
+    "Nachgespräche ermöglichen dem Publikum, Erfahrungen und Sichtweisen zu teilen, die das Verständnis einer Compagnie für ihr Werk vertiefen können.",
+    "Enden die Übertitel beim Schlussapplaus, können Menschen, die darauf angewiesen sind, dem Gespräch möglicherweise schwer folgen.",
+    "Pockitle Cue unterstützt vorbereitete Übertitel; Pockitle Live unterstützt Live-Untertitel und ausgewählte schriftliche Übersetzungen spontaner Sprache.",
+    "Denken Sie auch an Fragen aus dem Publikum und testen Sie Mikrofone, Audiosignal und Sprachen vorab.",
+    "Live-Untertitel und maschinelle Übersetzungen können Fehler oder Verzögerungen enthalten. Planen Sie professionelle Unterstützung entsprechend Publikum und Veranstaltung ein."
+  ],
+  "faq": [
+    {
+      "question": "Kann Pockitle Live ein Nachgespräch untertiteln?",
+      "answer": "Ja. Pockitle Live ist für Live-Sprache einschließlich Publikumsgesprächen und Fragerunden gedacht. Untertitel und ausgewählte schriftliche Übersetzungen können auf Telefonen und einer Leinwand angezeigt werden. Sprachen und Ausgaben hängen von Einrichtung und Tarif ab. [Pockitle Live kennenlernen](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "Kann das Publikum in verschiedenen Sprachen mitlesen?",
+      "answer": "Es kann aus den für die Veranstaltung angebotenen Untertitelsprachen wählen. Auf einer gemeinsamen Leinwand kann eine ausgewählte Sprache angezeigt werden. Verfügbarkeit und Anzahl hängen von Einrichtung und Tarif ab. [Leitfaden für Publikum und Projektion](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "Darf eine Frage in jeder Sprache gestellt werden?",
+      "answer": "Planen Sie gesprochene Sprachen vorab und prüfen Sie die Einrichtung. Eine schriftliche Übersetzungssprache ist nicht zwingend als gesprochene Eingangssprache verfügbar. Bei einer nicht vorgesehenen Sprache kann eine dolmetschende Person helfen. Testen Sie Sprachen und Ton vorab. [Sprachunterstützung vergleichen](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "Ersetzt Pockitle Live professionelle Dolmetschende oder Untertitelnde?",
+      "answer": "Nein. Pockitle Live liefert schriftliche Untertitel und Übersetzungen, keine gesprochene Verdolmetschung. Automatische Ergebnisse können Fehler oder Verzögerungen enthalten. Je nach Publikum und Gespräch können Fachkräfte nötig sein."
+    },
+    {
+      "question": "Kann eine Fachperson statt eines Mikrofons Text eingeben?",
+      "answer": "Ja. Pockitle Live unterstützt neben dem Mikrofon auch Text- und Stenotypeingabe. Wählen und testen Sie den passenden Ablauf. [Schnellstart lesen](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "Können wir Pockitle Cue für die Vorstellung und Pockitle Live für das Gespräch nutzen?",
+      "answer": "Ja. Pockitle Cue dient vorbereiteten und geprüften Übertiteln, die während der Vorstellung eingespielt werden. Pockitle Live ist für aktuelle Sprache gedacht. Planen und testen Sie den Wechsel sowie Sprachen, Ton und Zugang für das Publikum vorab."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Nachgespräch",
+      "definition": "Ein Gespräch zwischen Künstlerinnen, Künstlern und Publikum nach einer Aufführung."
+    },
+    {
+      "term": "Übertitel",
+      "definition": "Während einer Aufführung eingeblendeter Text, der dem Publikum gesprochene oder gesungene Worte zugänglich macht."
+    },
+    {
+      "term": "Live-Untertitel",
+      "definition": "Text, der während des Sprechens entsteht und mitgelesen werden kann."
+    },
+    {
+      "term": "Untertitelübersetzung",
+      "definition": "Die schriftliche Übertragung von Untertiteln in eine andere Sprache."
+    },
+    {
+      "term": "Stenotypeingabe",
+      "definition": "Eine Möglichkeit für Untertitler, Live-Text mithilfe eines Stenotypsystems einzugeben."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "es",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.210Z",
+  "sectionTitles": {
+    "keyTakeaways": "Puntos clave",
+    "faq": "Preguntas frecuentes",
+    "glossary": "Glosario"
+  },
+  "keyTakeaways": [
+    "Los coloquios posteriores a la función brindan al público la oportunidad de compartir experiencias e interpretaciones que pueden profundizar la comprensión que una compañía teatral tiene de su propia obra.",
+    "Cuando los sobretítulos terminan con el saludo final, los espectadores que dependían de ellos pueden tener dificultades para seguir la conversación posterior.",
+    "Pockitle Cue respalda los sobretítulos preparados para funciones con libreto. Pockitle Live respalda los subtítulos en directo y las traducciones escritas seleccionadas para el habla sin guion.",
+    "Una buena configuración para un coloquio tiene en cuenta tanto las preguntas del público como a quienes hablan en el escenario. Prueba los micrófonos, la señal de audio y los idiomas seleccionados con antelación.",
+    "Los subtítulos en directo y las traducciones automáticas pueden contener errores o retrasos. Valora contar con subtitulación e interpretación profesionales según el evento y el público."
+  ],
+  "faq": [
+    {
+      "question": "¿Puede Pockitle Live ofrecer subtítulos para un coloquio posterior a la función?",
+      "answer": "Sí. Pockitle Live está diseñado para el habla en directo, incluidos coloquios posteriores a la función, charlas con artistas y turnos de preguntas y respuestas. Puede ofrecer subtítulos y traducciones escritas seleccionadas en los teléfonos del público y en una pantalla de la sala. Los idiomas y las salidas dependen de la configuración del evento y del plan. [Explora Pockitle Live](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "¿Puede el público leer el coloquio en distintos idiomas?",
+      "answer": "Las personas del público pueden elegir entre los idiomas de subtítulos habilitados para el evento. El recinto también puede mostrar un idioma de subtítulos seleccionado en una pantalla compartida. Los idiomas disponibles y el número de salidas dependen de la configuración y del plan. [Consulta la guía para el público y la proyección](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "¿Puede un espectador hacer una pregunta en cualquier idioma?",
+      "answer": "Planifica los idiomas hablados con antelación y comprueba qué admite la configuración del evento. Un idioma ofrecido como subtítulo traducido no está necesariamente disponible como entrada hablada. Si se formula una pregunta en un idioma ajeno a la configuración preparada, una persona intérprete puede ayudar a hacerla accesible al resto de la sala. Prueba los idiomas y el audio reales antes del evento. [Compara la compatibilidad de idiomas hablados y de subtítulos](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "¿Sustituye Pockitle Live a una persona intérprete o profesional de la subtitulación?",
+      "answer": "No. Pockitle Live ofrece subtítulos y traducciones por escrito; no proporciona audio interpretado. Los subtítulos y traducciones automáticos pueden contener errores o retrasos. Según el público y el coloquio, puede ser necesario contar con una persona intérprete o profesional de la subtitulación."
+    },
+    {
+      "question": "¿Puede un profesional de la subtitulación introducir texto en lugar de usar micrófono?",
+      "answer": "Sí. Pockitle Live admite entrada de texto y por estenotipia además del flujo con micrófono. El equipo debe elegir y probar el flujo de trabajo adecuado para el evento. [Lee la guía de inicio rápido de Pockitle Live](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "¿Podemos usar Pockitle Cue para la función y Pockitle Live para el coloquio?",
+      "answer": "Sí. Pockitle Cue está diseñado para sobretítulos preparados y revisados que un operador lanza durante una representación. Pockitle Live está diseñado para el habla a medida que sucede. Planifica y prueba el cambio entre ambos flujos de trabajo antes del evento; el coloquio debe contar con sus propias disposiciones de idioma, audio y acceso para el público."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Coloquio posterior a la función",
+      "definition": "Una conversación entre artistas y público después de una representación."
+    },
+    {
+      "term": "Sobretítulos",
+      "definition": "Texto mostrado durante una función para ayudar al público a seguir las palabras habladas o cantadas."
+    },
+    {
+      "term": "Subtítulos en directo",
+      "definition": "Texto que se crea mientras se habla para que el público pueda leerlo."
+    },
+    {
+      "term": "Traducción de subtítulos",
+      "definition": "Versión escrita de los subtítulos en otro idioma."
+    },
+    {
+      "term": "Entrada por estenotipia",
+      "definition": "Forma de introducir texto en directo mediante un sistema de estenotipia."
+    }
+  ]
+}

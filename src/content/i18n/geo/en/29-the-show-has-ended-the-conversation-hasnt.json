@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "en",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.204Z",
+  "sectionTitles": {
+    "keyTakeaways": "Key Takeaways",
+    "faq": "Frequently Asked Questions",
+    "glossary": "Glossary"
+  },
+  "keyTakeaways": [
+    "Post-show discussions give audiences a chance to share experiences and interpretations that can deepen a theatre company’s understanding of its own work.",
+    "When surtitles end at the curtain call, audiences who relied on them may find it difficult to follow the conversation that follows.",
+    "Pockitle Cue supports prepared surtitles for scripted performances. Pockitle Live supports live captions and selected written translations for unscripted speech.",
+    "A good discussion setup considers audience questions as well as speakers on stage. Test the microphones, audio feed and selected languages in advance.",
+    "Live captions and machine translations can contain errors or delays. Consider professional captioning and interpreting according to the event and audience."
+  ],
+  "faq": [
+    {
+      "question": "Can Pockitle Live provide captions for a post-show discussion?",
+      "answer": "Yes. Pockitle Live is designed for live speech, including talkbacks, artist conversations and Q&As. It can provide captions and selected written translations for audience phones and a venue screen. Languages and outputs depend on the event setup and plan. [Explore Pockitle Live](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "Can audiences read the discussion in different languages?",
+      "answer": "Audience members can choose from the caption languages made available for the event. A venue can also show a selected caption language on a shared screen. Available languages and the number of outputs depend on the setup and plan. [See the audience and projection guide](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "Can an audience member ask a question in any language?",
+      "answer": "Plan the spoken languages in advance and check what the event setup supports. A language offered as a translated caption is not necessarily available as a spoken input. If a question is asked in a language outside the prepared setup, an interpreter may help make it accessible to the rest of the room. Test the actual languages and audio before the event. [Compare spoken and caption language support](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "Does Pockitle Live replace a professional interpreter or captioner?",
+      "answer": "No. Pockitle Live provides written captions and translations; it does not provide interpreted audio. Automated captions and translations can contain errors or delays. Depending on the audience and the discussion, a professional interpreter or captioner may be needed."
+    },
+    {
+      "question": "Can a captioner enter text instead of using microphone input?",
+      "answer": "Yes. Pockitle Live supports text and stenotype input as well as a microphone workflow. The team should choose and test the workflow appropriate to the event. [Read the Pockitle Live quick-start guide](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "Can we use Pockitle Cue for the performance and Pockitle Live for the discussion?",
+      "answer": "Yes. Pockitle Cue is designed for prepared, reviewed surtitles that an operator cues during a performance. Pockitle Live is designed for speech as it happens. Plan and test the change between the two workflows before the event; the discussion should have its own language, audio and audience-access arrangements."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Post-show discussion",
+      "definition": "A conversation with artists and audiences after a performance."
+    },
+    {
+      "term": "Surtitles",
+      "definition": "Text displayed during a performance to help audiences follow spoken or sung words."
+    },
+    {
+      "term": "Live captions",
+      "definition": "Written text created as speech happens so audiences can read along."
+    },
+    {
+      "term": "Caption translation",
+      "definition": "A written rendering of captions in another language."
+    },
+    {
+      "term": "Stenotype input",
+      "definition": "A way for a captioner to enter live text using a stenotype workflow."
+    }
+  ]
+}

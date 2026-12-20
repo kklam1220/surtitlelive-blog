@@ -116,7 +116,7 @@ const hreflangs = [
   canonicalPath={canonicalPath}
   hreflangs={hreflangs}
   localeLinks={localeLinks}
-  faqItems={visibleGeoBlock?.faq ?? []}
+  faqItems={post.slug === '29-the-show-has-ended-the-conversation-hasnt' ? (geoBlock?.faq ?? []) : (visibleGeoBlock?.faq ?? [])}
   robots={isIndexedArticle ? undefined : "noindex,follow"}
 >
   <div set:html={html} />

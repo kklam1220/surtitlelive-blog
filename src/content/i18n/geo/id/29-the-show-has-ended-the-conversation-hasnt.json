@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "id",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.212Z",
+  "sectionTitles": {
+    "keyTakeaways": "Poin Penting",
+    "faq": "Pertanyaan yang Sering Diajukan",
+    "glossary": "Glosarium"
+  },
+  "keyTakeaways": [
+    "Diskusi setelah pertunjukan memberi kesempatan kepada penonton untuk membagikan pengalaman dan penafsiran yang dapat memperdalam pemahaman kelompok teater terhadap karyanya sendiri.",
+    "Ketika surtitel berhenti saat penghormatan akhir usai, penonton yang bergantung padanya dapat mengalami kesulitan mengikuti percakapan yang berlangsung setelahnya.",
+    "Pockitle Cue mendukung surtitel yang disiapkan sebelumnya untuk pertunjukan bernaskah. Pockitle Live mendukung takarir langsung dan terjemahan tertulis pilihan untuk ucapan tanpa naskah.",
+    "Pengaturan diskusi yang baik mempertimbangkan pertanyaan penonton sekaligus pembicara di atas panggung. Uji mikrofon, umpan audio, dan bahasa yang dipilih sebelumnya.",
+    "Takarir langsung dan terjemahan mesin dapat mengandung kesalahan atau keterlambatan. Pertimbangkan layanan pembuatan takarir dan penjurubahasaan profesional sesuai dengan acara dan penontonnya."
+  ],
+  "faq": [
+    {
+      "question": "Bisakah Pockitle Live menyediakan takarir untuk diskusi setelah pertunjukan?",
+      "answer": "Ya. Pockitle Live dirancang untuk ucapan langsung, termasuk diskusi setelah pertunjukan, bincang seniman, dan sesi tanya jawab. Layanan ini dapat menyediakan takarir dan terjemahan tertulis pilihan untuk ponsel penonton serta layar di tempat acara. Bahasa dan jumlah keluaran bergantung pada pengaturan acara serta paket yang digunakan. [Jelajahi Pockitle Live](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "Bisakah penonton membaca diskusi dalam berbagai bahasa?",
+      "answer": "Penonton dapat memilih dari bahasa takarir yang disediakan untuk acara tersebut. Pengelola tempat acara juga dapat menampilkan satu bahasa takarir pilihan di layar bersama. Bahasa yang tersedia dan jumlah keluaran bergantung pada pengaturan serta paket. [Lihat panduan penonton dan proyeksi](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "Bisakah seorang penonton mengajukan pertanyaan dalam bahasa apa saja?",
+      "answer": "Rencanakan bahasa lisan sejak awal dan periksa dukungan pengaturan acara Anda. Bahasa yang disediakan sebagai takarir terjemahan tidak selalu tersedia sebagai masukan ucapan lisan. Jika sebuah pertanyaan diajukan dalam bahasa di luar pengaturan yang disiapkan, juru bahasa dapat membantu menjadikannya dapat dipahami oleh seluruh ruangan. Uji bahasa dan audio yang sebenarnya sebelum acara berlangsung. [Bandingkan dukungan bahasa lisan dan bahasa takarir](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "Apakah Pockitle Live menggantikan juru bahasa atau pembuat takarir profesional?",
+      "answer": "Tidak. Pockitle Live menyediakan takarir dan terjemahan tertulis; layanan ini tidak menyediakan audio terjemahan lisan. Takarir dan terjemahan otomatis dapat mengandung kesalahan atau keterlambatan. Bergantung pada penonton dan sifat diskusinya, juru bahasa atau pembuat takarir profesional mungkin tetap diperlukan."
+    },
+    {
+      "question": "Bisakah pembuat takarir memasukkan teks alih-alih menggunakan masukan mikrofon?",
+      "answer": "Ya. Pockitle Live mendukung masukan teks dan stenotipe selain alur kerja mikrofon. Tim perlu memilih dan menguji alur kerja yang sesuai dengan acara tersebut. [Baca panduan mulai cepat Pockitle Live](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "Bisakah kami menggunakan Pockitle Cue untuk pertunjukan dan Pockitle Live untuk sesi diskusi?",
+      "answer": "Ya. Pockitle Cue dirancang untuk surtitel yang telah disiapkan dan ditinjau agar dapat ditayangkan operator mengikuti isyarat selama pertunjukan. Pockitle Live dirancang untuk ucapan yang berlangsung secara langsung. Rencanakan dan uji peralihan antara kedua alur kerja tersebut sebelum acara dimulai; sesi diskusi sebaiknya memiliki pengaturan bahasa, audio, dan akses penonton tersendiri."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Diskusi pascapertunjukan",
+      "definition": "Percakapan antara seniman dan penonton setelah pertunjukan."
+    },
+    {
+      "term": "Takarir panggung",
+      "definition": "Teks yang ditampilkan selama pertunjukan untuk membantu penonton mengikuti kata-kata yang diucapkan atau dinyanyikan."
+    },
+    {
+      "term": "Takarir langsung",
+      "definition": "Teks yang dibuat saat seseorang berbicara agar dapat dibaca oleh penonton."
+    },
+    {
+      "term": "Terjemahan takarir",
+      "definition": "Penyajian takarir secara tertulis dalam bahasa lain."
+    },
+    {
+      "term": "Masukan stenotipe",
+      "definition": "Cara bagi petugas takarir untuk memasukkan teks langsung menggunakan alur kerja stenotipe."
+    }
+  ]
+}

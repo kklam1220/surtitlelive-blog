@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "zh-CN",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.224Z",
+  "sectionTitles": {
+    "keyTakeaways": "重点摘要",
+    "faq": "常见问题",
+    "glossary": "术语表"
+  },
+  "keyTakeaways": [
+    "演后座谈让观众分享经历与理解，也可能加深剧团对自身作品的认识。",
+    "如果字幕在谢幕时结束，依靠字幕的观众可能难以跟上随后的对话。",
+    "Pockitle Cue 支持为有剧本的演出预先准备字幕；Pockitle Live 支持为现场语音生成字幕及所选文字翻译。",
+    "规划座谈时，也要考虑观众席的问题；事先测试麦克风、音频和所选语言。",
+    "即时字幕及机器翻译可能出错或延迟；应按活动和观众需要考虑专业字幕与口译服务。"
+  ],
+  "faq": [
+    {
+      "question": "Pockitle Live 可以为演后座谈提供字幕吗？",
+      "answer": "可以。Pockitle Live 适用于演后座谈、艺术家对谈和问答等现场说话，可向观众手机及场地屏幕提供字幕和所选文字翻译。语言和输出数量取决于活动设置及方案。[了解 Pockitle Live](https://surtitlelive.com/pockitle-live)。"
+    },
+    {
+      "question": "观众可以用不同语言阅读讨论内容吗？",
+      "answer": "观众可以从活动提供的字幕语言中选择；场馆也可以在公共屏幕上显示其中一种。可用语言及输出数量取决于设置和方案。[查看观众及投影指南](https://surtitlelive.com/guides/pockitle-live-audience-output)。"
+    },
+    {
+      "question": "观众可以用任何语言提问吗？",
+      "answer": "应预先规划口语语言，并确认活动设置支持什么。可作字幕翻译的语言未必可作为口语输入。若问题使用了设置以外的语言，口译员可协助让其他人理解；活动前应测试实际语言和音频。[比较口语及字幕语言支持](https://surtitlelive.com/multilingual-live-captions)。"
+    },
+    {
+      "question": "Pockitle Live 可以取代专业口译员或字幕员吗？",
+      "answer": "不能。Pockitle Live 提供文字字幕和翻译，不提供口译语音。自动字幕和翻译可能出错或延迟；根据观众和讨论内容，可能需要专业口译员或字幕员。"
+    },
+    {
+      "question": "字幕员可以输入文字，而不使用麦克风吗？",
+      "answer": "可以。Pockitle Live 除了麦克风流程，也支持文字和速录输入。团队应选择并测试适合活动的流程。[阅读快速入门指南](https://surtitlelive.com/guides/pockitle-live-quick-start)。"
+    },
+    {
+      "question": "可以在演出时用 Pockitle Cue，座谈时用 Pockitle Live 吗？",
+      "answer": "可以。Pockitle Cue 用于预先准备及审阅、由操作员在演出期间按提示播放的字幕；Pockitle Live 用于现场语音。活动前应规划并测试两套流程之间的转换，并为座谈安排语言、音频和观众使用方式。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "演后座谈",
+      "definition": "演出结束后，观众与创作团队之间的交流。"
+    },
+    {
+      "term": "舞台字幕",
+      "definition": "事先准备好，并在演出过程中按时机显示的文字。"
+    },
+    {
+      "term": "实时字幕",
+      "definition": "活动进行时，以文字形式呈现现场说话内容的字幕。"
+    },
+    {
+      "term": "翻译字幕",
+      "definition": "将原语言内容以另一种语言的文字呈现的字幕。"
+    },
+    {
+      "term": "速录输入",
+      "definition": "字幕员使用速录方式输入原文的做法。"
+    }
+  ]
+}

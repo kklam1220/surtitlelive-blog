@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "pl",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.216Z",
+  "sectionTitles": {
+    "keyTakeaways": "Najważniejsze wnioski",
+    "faq": "Często zadawane pytania",
+    "glossary": "Słowniczek"
+  },
+  "keyTakeaways": [
+    "Rozmowy po spektaklu dają widzom okazję do dzielenia się doświadczeniami i interpretacjami, które mogą pogłębić rozumienie własnej pracy przez zespół teatralny.",
+    "Gdy napisy kończą się wraz z ukłonami, widzom, którzy z nich korzystali, może być trudno śledzić późniejszą rozmowę.",
+    "Pockitle Cue obsługuje przygotowane napisy do spektakli opartych na scenariuszu. Pockitle Live obsługuje napisy na żywo i wybrane tłumaczenia pisemne wypowiedzi bez scenariusza.",
+    "Dobrze przygotowana rozmowa uwzględnia zarówno pytania publiczności, jak i osoby mówiące na scenie. Mikrofony, sygnał audio i wybrane języki należy przetestować z wyprzedzeniem.",
+    "Napisy na żywo i tłumaczenia maszynowe mogą zawierać błędy lub pojawiać się z opóźnieniem. Warto rozważyć profesjonalne napisy i tłumaczenie ustne, odpowiednio do wydarzenia i publiczności."
+  ],
+  "faq": [
+    {
+      "question": "Czy Pockitle Live może zapewnić napisy podczas rozmowy po spektaklu?",
+      "answer": "Tak. Pockitle Live jest przeznaczony do mowy na żywo, w tym do rozmów po spektaklach, spotkań z artystami oraz sesji pytań i odpowiedzi. Może udostępniać napisy i wybrane tłumaczenia pisemne na telefonach widzów i ekranie w obiekcie. Języki i sposoby wyświetlania zależą od konfiguracji wydarzenia i planu. [Poznaj Pockitle Live](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "Czy widzowie mogą czytać zapis rozmowy w różnych językach?",
+      "answer": "Widzowie mogą wybierać spośród języków napisów udostępnionych na danym wydarzeniu. Obiekt może także pokazywać wybrany język napisów na wspólnym ekranie. Dostępne języki i liczba wyjść zależą od konfiguracji i planu. [Zobacz przewodnik po widoku dla publiczności i projekcji](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "Czy osoba z publiczności może zadać pytanie w dowolnym języku?",
+      "answer": "Zaplanuj języki mówione z wyprzedzeniem i sprawdź, co obsługuje konfiguracja wydarzenia. Język oferowany w napisach jako tłumaczenie niekoniecznie jest dostępny jako język mowy wejściowej. Jeśli pytanie padnie w języku spoza przygotowanej konfiguracji, w udostępnieniu go reszcie sali może pomóc tłumacz ustny. Przed wydarzeniem przetestuj języki i dźwięk, które będą rzeczywiście używane. [Porównaj obsługę języków mówionych i języków napisów](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "Czy Pockitle Live zastępuje zawodowego tłumacza ustnego lub osobę profesjonalnie tworzącą napisy?",
+      "answer": "Nie. Pockitle Live zapewnia napisy i tłumaczenia w formie pisemnej; nie zapewnia tłumaczenia w formie dźwiękowej. Automatyczne napisy i tłumaczenia mogą zawierać błędy lub pojawiać się z opóźnieniem. Zależnie od publiczności i rozmowy może być potrzebny zawodowy tłumacz ustny lub osoba profesjonalnie tworząca napisy."
+    },
+    {
+      "question": "Czy osoba tworząca napisy może wprowadzać tekst zamiast korzystać z mikrofonu?",
+      "answer": "Tak. Oprócz pracy z mikrofonem Pockitle Live obsługuje wprowadzanie tekstu z klawiatury i wprowadzanie stenotypowe. Zespół powinien wybrać i przetestować sposób pracy odpowiedni dla wydarzenia. [Przeczytaj przewodnik szybkiego startu Pockitle Live](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "Czy możemy użyć Pockitle Cue podczas spektaklu, a Pockitle Live podczas rozmowy?",
+      "answer": "Tak. Pockitle Cue jest przeznaczony do przygotowanych i sprawdzonych napisów, które operator uruchamia podczas spektaklu. Pockitle Live jest przeznaczony do mowy powstającej na bieżąco. Zaplanuj i przetestuj przejście między tymi dwoma sposobami pracy przed wydarzeniem; rozmowa powinna mieć własne ustalenia dotyczące języków, dźwięku i dostępu dla publiczności."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Spotkanie po spektaklu",
+      "definition": "Rozmowa widzów i twórców po zakończeniu przedstawienia."
+    },
+    {
+      "term": "Napisy teatralne",
+      "definition": "Tekst przygotowany przed spektaklem i wyświetlany podczas przedstawienia."
+    },
+    {
+      "term": "Napisy na żywo",
+      "definition": "Tekst udostępniający wypowiedzi do czytania w trakcie wydarzenia."
+    },
+    {
+      "term": "Napisy tłumaczone",
+      "definition": "Napisy zapisane w języku innym niż język oryginału."
+    },
+    {
+      "term": "Wprowadzanie stenograficzne",
+      "definition": "Wprowadzanie tekstu napisów za pomocą systemu stenograficznego."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "vi",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.223Z",
+  "sectionTitles": {
+    "keyTakeaways": "Điểm chính",
+    "faq": "Câu hỏi thường gặp",
+    "glossary": "Thuật ngữ"
+  },
+  "keyTakeaways": [
+    "Các buổi trò chuyện sau buổi diễn mang lại cho khán giả cơ hội chia sẻ trải nghiệm và cách diễn giải, giúp đoàn kịch hiểu sâu sắc hơn về chính tác phẩm của mình.",
+    "Khi phụ đề sân khấu dừng lại ở màn chào khán giả cuối vở, những khán giả dựa vào phụ đề có thể gặp khó khăn trong việc theo dõi cuộc trò chuyện tiếp theo.",
+    "Pockitle Cue hỗ trợ phụ đề sân khấu chuẩn bị sẵn cho các buổi diễn có kịch bản. Pockitle Live hỗ trợ phụ đề trực tiếp và bản dịch văn bản theo ngôn ngữ đã chọn cho lời nói không có kịch bản.",
+    "Một cách tổ chức trò chuyện hiệu quả cần tính đến cả câu hỏi của khán giả lẫn diễn giả trên sân khấu. Hãy kiểm tra trước micrô, nguồn âm thanh và các ngôn ngữ đã chọn.",
+    "Phụ đề trực tiếp và dịch máy có thể có lỗi hoặc độ trễ. Hãy cân nhắc sử dụng dịch vụ làm phụ đề và phiên dịch chuyên nghiệp tùy theo sự kiện và đối tượng khán giả."
+  ],
+  "faq": [
+    {
+      "question": "Pockitle Live có thể cung cấp phụ đề cho buổi trò chuyện sau buổi diễn không?",
+      "answer": "Có. Pockitle Live được thiết kế cho lời nói trực tiếp, bao gồm các buổi trò chuyện sau buổi diễn, giao lưu nghệ sĩ và hỏi đáp. Công cụ có thể cung cấp phụ đề cùng bản dịch văn bản theo ngôn ngữ đã chọn cho điện thoại của khán giả và màn hình tại địa điểm. Các ngôn ngữ và đầu ra khả dụng phụ thuộc vào cấu hình sự kiện và gói dịch vụ. [Khám phá Pockitle Live](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "Khán giả có thể đọc nội dung trò chuyện bằng nhiều ngôn ngữ khác nhau không?",
+      "answer": "Khán giả có thể chọn trong số các ngôn ngữ phụ đề được mở cho sự kiện. Địa điểm tổ chức cũng có thể hiển thị một ngôn ngữ phụ đề đã chọn trên màn hình chung. Các ngôn ngữ sẵn có và số lượng đầu ra phụ thuộc vào cấu hình và gói dịch vụ. [Xem hướng dẫn dành cho khán giả và trình chiếu](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "Khán giả có thể đặt câu hỏi bằng bất kỳ ngôn ngữ nào không?",
+      "answer": "Hãy lên kế hoạch trước cho các ngôn ngữ nói và kiểm tra xem cấu hình sự kiện hỗ trợ những ngôn ngữ nào. Một ngôn ngữ được cung cấp dưới dạng phụ đề dịch không nhất thiết có sẵn làm đầu vào cho lời nói trực tiếp. Nếu có câu hỏi được đặt bằng ngôn ngữ ngoài cấu hình đã chuẩn bị, phiên dịch viên có thể giúp cả khán phòng hiểu được nội dung đó. Hãy kiểm tra ngôn ngữ và âm thanh thực tế trước sự kiện. [So sánh hỗ trợ ngôn ngữ nói và ngôn ngữ phụ đề](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "Pockitle Live có thay thế phiên dịch viên hoặc người làm phụ đề chuyên nghiệp không?",
+      "answer": "Không. Pockitle Live cung cấp phụ đề và bản dịch dạng văn bản; công cụ không cung cấp âm thanh phiên dịch. Phụ đề và bản dịch tự động có thể có lỗi hoặc độ trễ. Tùy vào khán giả và tính chất cuộc trò chuyện, phiên dịch viên hoặc người làm phụ đề chuyên nghiệp vẫn có thể cần thiết."
+    },
+    {
+      "question": "Người làm phụ đề có thể nhập văn bản thay vì dùng đầu vào micrô không?",
+      "answer": "Có. Pockitle Live hỗ trợ nhập văn bản và tốc ký bên cạnh quy trình dùng micrô. Ê-kíp nên chọn và kiểm tra quy trình phù hợp nhất với sự kiện. [Đọc hướng dẫn bắt đầu nhanh Pockitle Live](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "Chúng tôi có thể dùng Pockitle Cue cho buổi diễn và Pockitle Live cho buổi trò chuyện không?",
+      "answer": "Có. Pockitle Cue được thiết kế cho phụ đề sân khấu đã được chuẩn bị và rà soát để người vận hành điều khiển hiển thị trong buổi diễn. Pockitle Live được thiết kế cho lời nói diễn ra trực tiếp. Hãy lên kế hoạch và kiểm tra bước chuyển đổi giữa hai quy trình trước sự kiện; buổi trò chuyện nên có cấu hình ngôn ngữ, âm thanh và quyền truy cập khán giả riêng."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Buổi trò chuyện sau vở diễn",
+      "definition": "Cuộc trao đổi giữa khán giả và những người sáng tạo sau buổi diễn."
+    },
+    {
+      "term": "Phụ đề sân khấu",
+      "definition": "Văn bản được chuẩn bị trước và hiển thị theo từng thời điểm của buổi diễn."
+    },
+    {
+      "term": "Phụ đề trực tiếp",
+      "definition": "Văn bản thể hiện lời nói khi sự kiện đang diễn ra."
+    },
+    {
+      "term": "Phụ đề dịch",
+      "definition": "Phụ đề chuyển nội dung từ ngôn ngữ nguồn sang một ngôn ngữ khác dưới dạng văn bản."
+    },
+    {
+      "term": "Nhập liệu tốc ký",
+      "definition": "Cách người làm phụ đề nhập văn bản nguồn bằng phương pháp tốc ký."
+    }
+  ]
+}

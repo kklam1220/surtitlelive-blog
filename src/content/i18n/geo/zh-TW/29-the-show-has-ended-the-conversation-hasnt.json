@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "zh-TW",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.225Z",
+  "sectionTitles": {
+    "keyTakeaways": "重點摘要",
+    "faq": "常見問題",
+    "glossary": "詞彙表"
+  },
+  "keyTakeaways": [
+    "演後座談讓觀眾分享經歷與理解，也可能加深劇團對自身作品的認識。",
+    "如果字幕在謝幕時結束，依靠字幕的觀眾可能難以跟上隨後的對話。",
+    "Pockitle Cue 支援有劇本演出的預備字幕；Pockitle Live 支援即時說話的字幕及所選文字翻譯。",
+    "規劃座談時，也要考慮觀眾席的問題；事先測試麥克風、音訊和所選語言。",
+    "即時字幕及機器翻譯可能出錯或延遲；應按活動和觀眾需要考慮專業字幕與傳譯服務。"
+  ],
+  "faq": [
+    {
+      "question": "Pockitle Live 可以為演後座談提供字幕嗎？",
+      "answer": "可以。Pockitle Live 適用於演後座談、藝術家對談和問答等現場說話，可向觀眾手機及場地螢幕提供字幕和所選文字翻譯。語言和輸出數量取決於活動設定及方案。[了解 Pockitle Live](https://surtitlelive.com/pockitle-live)。"
+    },
+    {
+      "question": "觀眾可以用不同語言閱讀討論內容嗎？",
+      "answer": "觀眾可以從活動提供的字幕語言中選擇；場地亦可在共用螢幕顯示其中一種。可用語言及輸出數量取決於設定和方案。[查看觀眾及投影指南](https://surtitlelive.com/guides/pockitle-live-audience-output)。"
+    },
+    {
+      "question": "觀眾可以用任何語言提問嗎？",
+      "answer": "應預先規劃口語語言，並確認活動設定支援甚麼。可作字幕翻譯的語言未必可作口語輸入。若問題使用了設定以外的語言，傳譯員可協助讓其他人理解；活動前應測試實際語言和音訊。[比較口語及字幕語言支援](https://surtitlelive.com/multilingual-live-captions)。"
+    },
+    {
+      "question": "Pockitle Live 可以取代專業傳譯員或字幕員嗎？",
+      "answer": "不能。Pockitle Live 提供文字字幕和翻譯，不提供口譯聲音。自動字幕和翻譯可能出錯或延遲；視乎觀眾和討論內容，可能需要專業傳譯員或字幕員。"
+    },
+    {
+      "question": "字幕員可以輸入文字，而不使用麥克風嗎？",
+      "answer": "可以。Pockitle Live 除了麥克風流程，也支援文字和速錄輸入。團隊應選擇並測試適合活動的流程。[閱讀快速入門指南](https://surtitlelive.com/guides/pockitle-live-quick-start)。"
+    },
+    {
+      "question": "可以在演出時用 Pockitle Cue，座談時用 Pockitle Live 嗎？",
+      "answer": "可以。Pockitle Cue 用於預先準備及審閱、由操作員在演出期間提示的字幕；Pockitle Live 用於現場說話。活動前應規劃並測試兩套流程之間的轉換，並為座談安排語言、音訊和觀眾使用方式。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "演後座談",
+      "definition": "演出結束後，觀眾與創作團隊之間的交流。"
+    },
+    {
+      "term": "舞台字幕",
+      "definition": "事先準備好，並在演出期間按時機顯示的文字。"
+    },
+    {
+      "term": "即時字幕",
+      "definition": "活動進行時，以文字形式呈現現場說話內容的字幕。"
+    },
+    {
+      "term": "翻譯字幕",
+      "definition": "將原語言內容以另一種語言的文字呈現的字幕。"
+    },
+    {
+      "term": "速錄輸入",
+      "definition": "字幕員使用速錄方式輸入原文的做法。"
+    }
+  ]
+}

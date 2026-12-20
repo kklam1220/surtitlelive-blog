@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "tr",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.221Z",
+  "sectionTitles": {
+    "keyTakeaways": "Öne Çıkanlar",
+    "faq": "Sık Sorulan Sorular",
+    "glossary": "Terimler sözlüğü"
+  },
+  "keyTakeaways": [
+    "Oyun sonrası söyleşiler, seyirciye bir tiyatro topluluğunun kendi eserine dair anlayışını derinleştirebilecek deneyim ve yorumları paylaşma fırsatı verir.",
+    "Üst yazılar selamla birlikte bittiğinde, onlara ihtiyaç duyan seyirciler ardından gelen sohbeti takip etmekte zorlanabilir.",
+    "Pockitle Cue, metne dayalı gösteriler için önceden hazırlanan üst yazıları destekler. Pockitle Live, metinsiz konuşmalar için canlı altyazıları ve seçilen dillerde yazılı çevirileri destekler.",
+    "İyi bir söyleşi düzeni, sahnedeki konuşmacılar kadar seyirci sorularını da hesaba katar. Mikrofonları, ses kaynağını ve seçilen dilleri önceden deneyin.",
+    "Canlı altyazılar ve makine çevirileri hata içerebilir ya da gecikebilir. Etkinliğe ve seyirciye göre profesyonel altyazı ve sözlü çeviri hizmetlerini değerlendirin."
+  ],
+  "faq": [
+    {
+      "question": "Pockitle Live oyun sonrası söyleşi için altyazı sağlayabilir mi?",
+      "answer": "Evet. Pockitle Live; oyun sonrası söyleşiler, sanatçı sohbetleri ve soru-cevap oturumları dâhil olmak üzere canlı konuşmalar için tasarlandı. Seyirci telefonlarına ve mekândaki bir ekrana altyazı ve seçilen dillerde yazılı çeviri sunabilir. Diller ve çıkışlar etkinlik kurulumuna ve plana bağlıdır. [Pockitle Live’ı keşfedin](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "Seyirciler söyleşiyi farklı dillerde okuyabilir mi?",
+      "answer": "Seyirciler, etkinlik için sunulan altyazı dilleri arasından seçim yapabilir. Mekân da seçilen bir altyazı dilini ortak ekranda gösterebilir. Kullanılabilen diller ve çıkış sayısı kuruluma ve plana bağlıdır. [Seyirci görünümü ve projeksiyon kılavuzuna bakın](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "Bir seyirci herhangi bir dilde soru sorabilir mi?",
+      "answer": "Konuşma dillerini önceden planlayın ve etkinlik kurulumunun neleri desteklediğini kontrol edin. Çeviri altyazısı olarak sunulan bir dil, konuşma girişi olarak kullanılamıyor olabilir. Hazırlanan kurulumun dışındaki bir dilde soru sorulursa bir sözlü çevirmen, sorunun salonun geri kalanı için anlaşılır olmasına yardımcı olabilir. Etkinlikten önce gerçekten kullanılacak dilleri ve sesi deneyin. [Konuşma ve altyazı dili desteğini karşılaştırın](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "Pockitle Live profesyonel bir sözlü çevirmenin ya da altyazı uzmanının yerini alır mı?",
+      "answer": "Hayır. Pockitle Live yazılı altyazı ve çeviri sağlar; sesli çeviri sağlamaz. Otomatik altyazılar ve çeviriler hata içerebilir ya da gecikebilir. Seyirciye ve söyleşiye bağlı olarak profesyonel bir sözlü çevirmen ya da altyazı uzmanı gerekebilir."
+    },
+    {
+      "question": "Bir altyazı uzmanı mikrofon girişi kullanmak yerine metin girebilir mi?",
+      "answer": "Evet. Pockitle Live, mikrofonlu çalışma biçiminin yanı sıra metin ve stenografi girişini de destekler. Ekip, etkinliğe uygun çalışma biçimini seçmeli ve denemelidir. [Pockitle Live hızlı başlangıç kılavuzunu okuyun](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "Gösteri için Pockitle Cue’yu, söyleşi için Pockitle Live’ı kullanabilir miyiz?",
+      "answer": "Evet. Pockitle Cue, bir operatörün gösteri sırasında sırası geldikçe verdiği, önceden hazırlanmış ve gözden geçirilmiş üst yazılar için tasarlandı. Pockitle Live ise o anda yapılan konuşmalar için tasarlandı. İki çalışma biçimi arasındaki geçişi etkinlikten önce planlayın ve deneyin; söyleşinin kendine ait dil, ses ve seyirci erişimi düzenlemeleri olmalıdır."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Oyun sonrası söyleşi",
+      "definition": "Gösteriden sonra seyircilerle yapımın yaratıcıları arasında gerçekleşen konuşma."
+    },
+    {
+      "term": "Üst yazı",
+      "definition": "Gösteri için önceden hazırlanıp performans sırasında uygun anlarda gösterilen metin."
+    },
+    {
+      "term": "Canlı altyazı",
+      "definition": "Bir etkinlik sürerken konuşmaları yazı olarak gösteren altyazı."
+    },
+    {
+      "term": "Çevrilmiş altyazı",
+      "definition": "Kaynak dildeki içeriği başka bir dilde yazılı olarak sunan altyazı."
+    },
+    {
+      "term": "Stenografiyle metin girişi",
+      "definition": "Altyazı uzmanının kaynak metni stenografi yöntemiyle girmesi."
+    }
+  ]
+}

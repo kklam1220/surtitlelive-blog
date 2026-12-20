@@ -32,6 +32,27 @@ const locales = fs
   .filter((entry) => entry.isDirectory())
   .map((entry) => entry.name);
 
+test("Blog29 renders localized glossary and matching visible FAQ structured data", () => {
+  const slug = "29-the-show-has-ended-the-conversation-hasnt";
+  for (const locale of ["en", ...locales]) {
+    const geo = JSON.parse(fs.readFileSync(path.join(blogRoot, "src/content/i18n/geo", locale, `${slug}.json`), "utf8"));
+    const html = fs.readFileSync(path.join(blogRoot, "dist", ...(locale === "en" ? [] : [locale]), slug, "index.html"), "utf8");
+    assert.equal(geo.faq.length, 6, locale);
+    assert.equal(geo.glossary.length, 5, locale);
+    const scripts = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+      .flatMap((m) => { const value = JSON.parse(m[1]); return Array.isArray(value) ? value : [value]; });
+    const faq = scripts.find((v) => v["@type"] === "FAQPage");
+    assert.ok(faq, `${locale}: missing FAQPage`);
+    assert.deepEqual(faq.mainEntity.map((item) => item.name), geo.faq.map((item) => item.question), locale);
+    const expectedAnswers = geo.faq.map(({ answer }) => answer.includes("](") ? sanitizeLocalizedBlogHtml(marked.parseInline(answer)) : answer);
+    assert.deepEqual(faq.mainEntity.map((item) => item.acceptedAnswer.text), expectedAnswers, locale);
+    const text = sanitizeHtml(html, { allowedTags: [], allowedAttributes: {} });
+    for (const { question } of geo.faq) assert.ok(text.includes(question), `${locale}: missing visible question ${question}`);
+    for (const answer of expectedAnswers) assert.ok(text.includes(sanitizeHtml(answer, { allowedTags: [], allowedAttributes: {} })), `${locale}: missing visible answer`);
+    for (const { term } of geo.glossary) assert.ok(text.includes(term), `${locale}: missing visible glossary term ${term}`);
+  }
+});
+
 test("QLab articles do not recommend the retired browser bridge", () => {
   const retired = /qlab-asm-viewer-sync-beta|127\.0\.0\.1:37621|Start Local Bridge|loopback bridge|Connect local bridge|Allow QLab control|QLab enabled/i;
   const sourceRoot = path.join(blogRoot, "src/content/blog");

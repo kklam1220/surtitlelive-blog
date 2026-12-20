@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "locale": "fr",
+  "slug": "29-the-show-has-ended-the-conversation-hasnt",
+  "sourceHash": "6540959dc39b7f50d013f5f468c3ca7d179d9c18ac69e8225243b7c7090a163b",
+  "generatedAt": "2026-12-20T03:58:39.211Z",
+  "sectionTitles": {
+    "keyTakeaways": "À retenir",
+    "faq": "Questions fréquentes",
+    "glossary": "Glossaire"
+  },
+  "keyTakeaways": [
+    "Les rencontres après spectacle permettent au public de partager des expériences et des lectures qui enrichissent la compréhension de la compagnie.",
+    "Lorsque les surtitres s’arrêtent aux saluts, les personnes qui en dépendent peuvent avoir du mal à suivre la discussion.",
+    "Pockitle Cue prend en charge les surtitres préparés ; Pockitle Live propose des sous-titres en direct et des traductions écrites sélectionnées.",
+    "Prévoyez les questions du public et testez les microphones, le son et les langues choisies.",
+    "Les sous-titres et traductions automatiques peuvent comporter des erreurs ou des délais ; prévoyez les professionnels adaptés au public et à l’événement."
+  ],
+  "faq": [
+    {
+      "question": "Pockitle Live peut-il sous-titrer une rencontre après spectacle ?",
+      "answer": "Oui. Il est conçu pour la parole en direct, notamment les rencontres et questions-réponses, avec sous-titres et traductions écrites sélectionnées sur téléphone et écran. Les langues et sorties dépendent de la configuration et de l’offre. [Découvrir Pockitle Live](https://surtitlelive.com/pockitle-live)."
+    },
+    {
+      "question": "Le public peut-il lire dans différentes langues ?",
+      "answer": "Chaque spectateur peut choisir parmi les langues proposées ; une langue sélectionnée peut être affichée sur un écran collectif. Le nombre de sorties dépend de la configuration et de l’offre. [Guide du public et de la projection](https://surtitlelive.com/guides/pockitle-live-audience-output)."
+    },
+    {
+      "question": "Peut-on poser une question dans n’importe quelle langue ?",
+      "answer": "Prévoyez les langues parlées et vérifiez la configuration. Une langue de traduction écrite n’est pas nécessairement disponible comme langue parlée en entrée. Pour une langue non prévue, un interprète peut aider. Testez les langues et le son. [Comparer les langues parlées et de sous-titrage](https://surtitlelive.com/multilingual-live-captions)."
+    },
+    {
+      "question": "Pockitle Live remplace-t-il un interprète ou un sous-titreur professionnel ?",
+      "answer": "Non. Il produit du texte, pas une interprétation vocale. Les sous-titres et traductions automatiques peuvent comporter des erreurs ou des délais. Selon le public et le sujet, des professionnels peuvent être nécessaires."
+    },
+    {
+      "question": "Un sous-titreur peut-il saisir le texte sans microphone ?",
+      "answer": "Oui. Pockitle Live accepte la saisie de texte et la sténotypie en plus du microphone. Choisissez et testez la méthode adaptée. [Guide de démarrage](https://surtitlelive.com/guides/pockitle-live-quick-start)."
+    },
+    {
+      "question": "Peut-on utiliser Pockitle Cue pour la pièce et Pockitle Live pour la discussion ?",
+      "answer": "Oui. Pockitle Cue sert aux surtitres préparés et déclenchés par un opérateur ; Pockitle Live sert à la parole en direct. Planifiez et testez le passage entre les deux, ainsi que les langues, le son et l’accès du public."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Rencontre après le spectacle",
+      "definition": "Un échange entre les artistes et le public à l’issue d’une représentation."
+    },
+    {
+      "term": "Surtitres",
+      "definition": "Texte affiché pendant une représentation pour aider le public à suivre les paroles prononcées ou chantées."
+    },
+    {
+      "term": "Sous-titres en direct",
+      "definition": "Texte produit au fil de la parole pour permettre au public de la lire."
+    },
+    {
+      "term": "Traduction des sous-titres",
+      "definition": "Transposition écrite des sous-titres dans une autre langue."
+    },
+    {
+      "term": "Saisie par sténotypie",
+      "definition": "Méthode permettant à une personne chargée du sous-titrage de saisir du texte en direct au moyen d’un système de sténotypie."
+    }
+  ]
+}
