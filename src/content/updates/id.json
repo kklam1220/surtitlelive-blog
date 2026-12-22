@@ -16,6 +16,34 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
+      "versions": [
+        {
+          "version": "v261221.01",
+          "releaseDate": "2026-12-22",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini meningkatkan Writing, pemulihan Viewer penonton, dan kontrol pertunjukan.",
+          "new": [
+            "Menambahkan 20 pemantik penulisan Poetics dan empat panduan lakon klasik di Pockitle Writing."
+          ],
+          "improved": [
+            "Meningkatkan navigasi adegan di Pockitle Writing dengan akses yang lebih jelas ke babak dan adegan.",
+            "Meningkatkan saran nama karakter saat menulis dialog, termasuk nama dengan aksen.",
+            "Membuat pemulihan Viewer penonton lebih andal setelah gangguan koneksi.",
+            "Memperjelas bahwa memperpanjang deployment mempertahankan tautan Viewer dan ASM serta kode QR yang ada."
+          ],
+          "fixed": [
+            "Memperbaiki masalah kontrol ASM saat pemulihan standby, jeda, dan Show berakhir otomatis.",
+            "Memperbaiki kasus ketika Viewer penonton dapat menampilkan keadaan lama setelah tersambung kembali.",
+            "Memperbaiki masalah penulisan dialog berkelanjutan, revisi, dan pembatalan di Pockitle Writing.",
+            "Memperbaiki kasus ketika perpindahan kartu Board mungkin tidak tersimpan di Pockitle Writing.",
+            "Memperbaiki beberapa klasifikasi pembicara dan dialog dalam naskah Word beranotasi."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-13",
       "endDate": "2026-12-19",
       "versions": [

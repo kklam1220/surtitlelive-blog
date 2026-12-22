@@ -16,6 +16,34 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
+      "versions": [
+        {
+          "version": "v261221.01",
+          "releaseDate": "2026-12-22",
+          "product": "Pockitle",
+          "summary": "This update improves Writing, audience recovery and Show controls.",
+          "new": [
+            "Added 20 Poetics prompts and four classic play guides in Pockitle Writing."
+          ],
+          "improved": [
+            "Improved scene navigation in Pockitle Writing, with clearer access to acts and scenes.",
+            "Improved character-name suggestions while writing dialogue, including names with accents.",
+            "Made audience Viewer recovery more reliable after connection interruptions.",
+            "Clarified that extending a deployment keeps its existing Viewer and ASM links and QR code."
+          ],
+          "fixed": [
+            "Fixed issues affecting ASM control during standby recovery, breaks and automatic Show ending.",
+            "Fixed cases where the audience Viewer could show an outdated display state after reconnecting.",
+            "Fixed issues affecting continuous dialogue writing, revisions and undo in Pockitle Writing.",
+            "Fixed a case where Board card movements might not be preserved in Pockitle Writing.",
+            "Fixed certain speaker and dialogue classifications in annotated Word scripts."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-13",
       "endDate": "2026-12-19",
       "versions": [

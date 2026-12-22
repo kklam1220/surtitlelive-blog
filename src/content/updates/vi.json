@@ -16,6 +16,34 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
+      "versions": [
+        {
+          "version": "v261221.01",
+          "releaseDate": "2026-12-22",
+          "product": "Pockitle",
+          "summary": "Bản cập nhật này cải thiện Writing, khả năng khôi phục Viewer và điều khiển buổi diễn.",
+          "new": [
+            "Thêm 20 gợi ý viết về thi pháp và bốn hướng dẫn về các vở kịch kinh điển trong Pockitle Writing."
+          ],
+          "improved": [
+            "Cải thiện điều hướng cảnh trong Pockitle Writing, giúp truy cập hồi và cảnh rõ ràng hơn.",
+            "Cải thiện gợi ý tên nhân vật khi viết lời thoại, bao gồm tên có dấu.",
+            "Giúp Viewer của khán giả khôi phục ổn định hơn sau khi mất kết nối.",
+            "Làm rõ rằng việc gia hạn triển khai vẫn giữ nguyên liên kết Viewer, ASM và mã QR hiện có."
+          ],
+          "fixed": [
+            "Sửa lỗi điều khiển ASM trong quá trình khôi phục chế độ chờ, nghỉ giải lao và tự động kết thúc buổi diễn.",
+            "Sửa trường hợp Viewer của khán giả có thể hiển thị trạng thái cũ sau khi kết nối lại.",
+            "Sửa lỗi ảnh hưởng đến việc viết lời thoại liên tục, chỉnh sửa và hoàn tác trong Pockitle Writing.",
+            "Sửa trường hợp việc di chuyển thẻ Board có thể không được lưu trong Pockitle Writing.",
+            "Sửa một số phân loại người nói và lời thoại trong kịch bản Word có chú thích."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-13",
       "endDate": "2026-12-19",
       "versions": [

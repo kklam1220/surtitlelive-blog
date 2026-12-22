@@ -16,6 +16,34 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
+      "versions": [
+        {
+          "version": "v261221.01",
+          "releaseDate": "2026-12-22",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme Writing’i, izleyici Viewer’ın toparlanmasını ve gösteri kontrollerini iyileştirir.",
+          "new": [
+            "Pockitle Writing’e 20 Poetics yazma önerisi ve dört klasik oyun rehberi eklendi."
+          ],
+          "improved": [
+            "Pockitle Writing’de sahne gezintisi iyileştirilerek perdelere ve sahnelere erişim kolaylaştırıldı.",
+            "Diyalog yazarken karakter adı önerileri, aksanlı adlar dahil iyileştirildi.",
+            "Bağlantı kesintilerinden sonra izleyici Viewer’ın toparlanması daha güvenilir hale getirildi.",
+            "Dağıtım süresi uzatıldığında mevcut Viewer ve ASM bağlantıları ile QR kodunun korunduğu açıklandı."
+          ],
+          "fixed": [
+            "Bekleme durumundan toparlanma, aralar ve gösterinin otomatik bitişi sırasında ASM kontrolünü etkileyen sorunlar giderildi.",
+            "Yeniden bağlandıktan sonra izleyici Viewer’ın eski görüntüleme durumunu gösterebilmesi giderildi.",
+            "Pockitle Writing’de kesintisiz diyalog yazma, revizyon ve geri alma sorunları giderildi.",
+            "Pockitle Writing’de Board kartı hareketlerinin korunmayabilmesi sorunu giderildi.",
+            "Açıklamalı Word metinlerinde bazı konuşmacı ve diyalog sınıflandırmaları düzeltildi."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-13",
       "endDate": "2026-12-19",
       "versions": [

@@ -16,6 +16,34 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
+      "versions": [
+        {
+          "version": "v261221.01",
+          "releaseDate": "2026-12-22",
+          "product": "Pockitle",
+          "summary": "Dieses Update verbessert Writing, die Wiederherstellung des Zuschauer-Viewers und die Showsteuerung.",
+          "new": [
+            "20 Poetik-Schreibimpulse und vier Leitfäden zu klassischen Theaterstücken in Pockitle Writing hinzugefügt."
+          ],
+          "improved": [
+            "Die Szenennavigation in Pockitle Writing bietet übersichtlicheren Zugriff auf Akte und Szenen.",
+            "Figurennamen-Vorschläge beim Schreiben von Dialogen wurden verbessert, auch für Namen mit Akzenten.",
+            "Der Zuschauer-Viewer stellt die Verbindung nach Unterbrechungen zuverlässiger wieder her.",
+            "Es wird klargestellt, dass beim Verlängern einer Bereitstellung bestehende Viewer- und ASM-Links sowie der QR-Code erhalten bleiben."
+          ],
+          "fixed": [
+            "Probleme mit der ASM-Steuerung bei Standby-Wiederherstellung, Pausen und automatischem Showende wurden behoben.",
+            "Fälle wurden behoben, in denen der Zuschauer-Viewer nach erneuter Verbindung einen veralteten Anzeigestatus zeigen konnte.",
+            "Probleme beim fortlaufenden Schreiben von Dialogen, bei Überarbeitungen und beim Rückgängigmachen in Pockitle Writing wurden behoben.",
+            "Ein Problem wurde behoben, bei dem Bewegungen von Board-Karten in Pockitle Writing möglicherweise nicht erhalten blieben.",
+            "Bestimmte Sprecher- und Dialogzuordnungen in annotierten Word-Skripten wurden korrigiert."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-13",
       "endDate": "2026-12-19",
       "versions": [

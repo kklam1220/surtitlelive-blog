@@ -16,6 +16,34 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-26",
+      "versions": [
+        {
+          "version": "v261221.01",
+          "releaseDate": "2026-12-22",
+          "product": "Pockitle",
+          "summary": "此次更新改善 Writing、觀眾端恢復及演出控制。",
+          "new": [
+            "在 Pockitle Writing 新增 20 個詩學寫作提示及四部經典劇作指南。"
+          ],
+          "improved": [
+            "改善 Pockitle Writing 的場景導覽，更容易查找幕與場。",
+            "改善寫對白時的人物名稱建議，包括帶重音符號的名稱。",
+            "改善連線中斷後觀眾 Viewer 的恢復能力。",
+            "說明延長部署後，原有 Viewer、ASM 連結及 QR code 維持不變。"
+          ],
+          "fixed": [
+            "修正 ASM 在備援恢復、休息及演出自動結束期間的控制問題。",
+            "修正觀眾 Viewer 重新連線後可能顯示過期狀態的情況。",
+            "修正 Pockitle Writing 中連續撰寫對白、修訂及復原操作的問題。",
+            "修正 Pockitle Writing 的 Board 卡片移動可能未被保留的情況。",
+            "修正帶註解 Word 劇本中部分說話者及對白的分類。"
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-13",
       "endDate": "2026-12-19",
       "versions": [
