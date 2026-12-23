@@ -31,7 +31,7 @@
             "Word içe aktarma; açılış diyaloglarını, sahne yönlendirmelerini, sahne bilgilerini ve grup repliklerini daha iyi korur."
           ],
           "fixed": [
-            "Bağlantı düzelirken Viewer veya ASM’nin mevcut gösteriyi ya da cue’yu kaybedebilmesi sorunu giderildi.",
+            "Bağlantı düzelirken Viewer veya ASM’nin mevcut gösteriyi ya da altyazı konumunu kaybedebilmesi sorunu giderildi.",
             "Editor’da eski bir sayfanın daha yeni değişikliklerin üzerine yazabilmesi sorunu giderildi.",
             "Kısa bir bağlantı kesintisinin kullanıcıların oturumunu kapatabilmesi sorunu giderildi."
           ]

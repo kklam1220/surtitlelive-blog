@@ -31,7 +31,7 @@
             "Cải thiện nhập kịch bản Word để giữ tốt hơn lời thoại mở đầu, chỉ dẫn sân khấu, thông tin cảnh và lời thoại nhóm."
           ],
           "fixed": [
-            "Sửa trường hợp Viewer hoặc ASM có thể mất buổi diễn hoặc cue hiện tại khi khôi phục kết nối.",
+            "Sửa trường hợp Viewer hoặc ASM có thể mất buổi diễn hoặc vị trí phụ đề hiện tại khi khôi phục kết nối.",
             "Sửa lỗi trong Editor khiến trang cũ có thể ghi đè thay đổi mới hơn.",
             "Sửa trường hợp gián đoạn kết nối ngắn có thể khiến người dùng bị đăng xuất."
           ]

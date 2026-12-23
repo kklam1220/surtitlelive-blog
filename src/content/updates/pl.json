@@ -31,7 +31,7 @@
             "Import Word lepiej zachowuje początkowe dialogi, didaskalia, informacje o scenach i kwestie grupowe."
           ],
           "fixed": [
-            "Naprawiono przypadki, w których Viewer lub ASM mogły utracić bieżące przedstawienie lub cue podczas przywracania połączenia.",
+            "Naprawiono przypadki, w których Viewer lub ASM mogły utracić bieżące przedstawienie lub pozycję napisów podczas przywracania połączenia.",
             "Naprawiono problem Editora, w którym nieaktualna strona mogła nadpisać nowsze zmiany.",
             "Naprawiono przypadki, w których krótkie przerwanie połączenia mogło wylogować użytkowników."
           ]

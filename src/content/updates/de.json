@@ -31,7 +31,7 @@
             "Der Word-Import erhält Eröffnungsdialoge, Regieanweisungen, Szeneninformationen und Gruppensprechtexte besser."
           ],
           "fixed": [
-            "Fälle wurden behoben, in denen Viewer oder ASM bei der Verbindungswiederherstellung die aktuelle Show oder den aktuellen Cue verlieren konnten.",
+            "Fälle wurden behoben, in denen Viewer oder ASM bei der Verbindungswiederherstellung die aktuelle Show oder Untertitelposition verlieren konnten.",
             "Ein Editor-Problem wurde behoben, bei dem eine veraltete Seite neuere Änderungen überschreiben konnte.",
             "Fälle wurden behoben, in denen eine kurze Verbindungsunterbrechung Benutzer abmelden konnte."
           ]

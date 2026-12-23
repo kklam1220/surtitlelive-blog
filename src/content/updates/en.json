@@ -31,7 +31,7 @@
             "Improved Word script import to better preserve opening dialogue, stage directions, scene information and group cues."
           ],
           "fixed": [
-            "Fixed cases where the Viewer or ASM could lose the current Show or cue during connection recovery.",
+            "Fixed cases where the Viewer or ASM could lose the current Show or subtitle position during connection recovery.",
             "Fixed an Editor issue where an outdated page could overwrite newer changes.",
             "Fixed cases where a brief connection interruption could sign users out."
           ]

@@ -31,7 +31,7 @@
             "L’import Word conserve mieux les dialogues d’ouverture, les didascalies, les informations de scène et les répliques de groupe."
           ],
           "fixed": [
-            "Correction de cas où le Viewer ou l’ASM pouvait perdre le spectacle ou le repère en cours lors de la reconnexion.",
+            "Correction de cas où le Viewer ou l’ASM pouvait perdre le spectacle en cours ou la position des sous-titres lors de la reconnexion.",
             "Correction d’un problème de l’Éditeur où une page périmée pouvait écraser des modifications plus récentes.",
             "Correction de cas où une brève interruption de connexion pouvait déconnecter les utilisateurs."
           ]

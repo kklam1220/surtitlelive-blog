@@ -31,7 +31,7 @@
             "La importación de Word conserva mejor los diálogos iniciales, las acotaciones, la información de escena y las intervenciones grupales."
           ],
           "fixed": [
-            "Se corrigieron casos en los que Viewer o ASM podían perder la función o el cue actuales durante la recuperación de la conexión.",
+            "Se corrigieron casos en los que Viewer o ASM podían perder la función o la posición de subtítulos actuales durante la recuperación de la conexión.",
             "Se corrigió un problema del Editor por el que una página desactualizada podía sobrescribir cambios más recientes.",
             "Se corrigieron casos en los que una breve interrupción de conexión podía cerrar la sesión de los usuarios."
           ]

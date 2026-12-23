@@ -31,7 +31,7 @@
             "L’importazione Word conserva meglio i dialoghi iniziali, le didascalie, le informazioni sulle scene e le battute di gruppo."
           ],
           "fixed": [
-            "Risolti casi in cui il Viewer o ASM potevano perdere lo spettacolo o il cue corrente durante il ripristino della connessione.",
+            "Risolti casi in cui il Viewer o ASM potevano perdere lo spettacolo o la posizione dei sottotitoli correnti durante il ripristino della connessione.",
             "Risolto un problema dell’Editor per cui una pagina non aggiornata poteva sovrascrivere modifiche più recenti.",
             "Risolti casi in cui una breve interruzione della connessione poteva disconnettere gli utenti."
           ]

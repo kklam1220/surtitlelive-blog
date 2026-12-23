@@ -31,7 +31,7 @@
             "Meningkatkan impor naskah Word agar lebih baik dalam mempertahankan dialog pembuka, arahan panggung, informasi adegan, dan cue kelompok."
           ],
           "fixed": [
-            "Memperbaiki kasus saat Viewer atau ASM dapat kehilangan Show atau cue saat pemulihan koneksi.",
+            "Memperbaiki kasus saat Viewer atau ASM dapat kehilangan Show atau posisi subtitle saat pemulihan koneksi.",
             "Memperbaiki masalah Editor ketika halaman lama dapat menimpa perubahan yang lebih baru.",
             "Memperbaiki kasus ketika gangguan koneksi singkat dapat mengeluarkan pengguna dari sesi."
           ]
