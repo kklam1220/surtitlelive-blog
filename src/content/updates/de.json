@@ -20,6 +20,23 @@
       "endDate": "2026-12-26",
       "versions": [
         {
+          "version": "v261223.01",
+          "releaseDate": "2026-12-23",
+          "product": "Pockitle",
+          "summary": "Dieses Update verbessert den Editor, den Viewer-Zugriff und den Import von Word-Skripten.",
+          "new": [],
+          "improved": [
+            "Das gleichzeitige Löschen ausgewählter Zeilen im Editor ist zuverlässiger.",
+            "Der Viewer-Zugriff für Zuschauer im gemeinsamen WLAN der Spielstätte wurde verbessert.",
+            "Der Word-Import erhält Eröffnungsdialoge, Regieanweisungen, Szeneninformationen und Gruppensprechtexte besser."
+          ],
+          "fixed": [
+            "Fälle wurden behoben, in denen Viewer oder ASM bei der Verbindungswiederherstellung die aktuelle Show oder den aktuellen Cue verlieren konnten.",
+            "Ein Editor-Problem wurde behoben, bei dem eine veraltete Seite neuere Änderungen überschreiben konnte.",
+            "Fälle wurden behoben, in denen eine kurze Verbindungsunterbrechung Benutzer abmelden konnte."
+          ]
+        },
+        {
           "version": "v261221.01",
           "releaseDate": "2026-12-22",
           "product": "Pockitle",

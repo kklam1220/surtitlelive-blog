@@ -186,7 +186,7 @@ test("localization rejects source identity and known-issue structure drift befor
 test("reviewed dependency security fixes cover every locked copy", () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(blogRoot, "package.json"), "utf8"));
   const lock = JSON.parse(fs.readFileSync(path.join(blogRoot, "package-lock.json"), "utf8"));
-  for (const [name, version] of Object.entries({ devalue: "5.9.4", dompurify: "3.5.0", semver: "7.8.6" })) {
+  for (const [name, version] of Object.entries({ devalue: "5.9.4", dompurify: "3.5.0", semver: "7.8.6", "es-toolkit": "1.54.0" })) {
     assert.equal(manifest.overrides?.[name], version, `${name} must preserve the reviewed security pin`);
     const copies = Object.entries(lock.packages).filter(([packagePath]) =>
       packagePath.endsWith(`node_modules/${name}`),
@@ -198,10 +198,14 @@ test("reviewed dependency security fixes cover every locked copy", () => {
   }
   assert.equal(require("dompurify").version, "3.5.0", "installed browser sanitizer must match the reviewed lock");
   assert.equal(require("semver/package.json").version, "7.8.6", "installed semver must match the reviewed lock");
-  assert.equal(manifest.dependencies["sanitize-html"], "2.18.1");
+  assert.equal(manifest.overrides["domutils@>=4 <5"], "4.1.2");
+  const productionDomutils = Object.entries(lock.packages).filter(([p, entry]) => p.endsWith("node_modules/domutils") && !entry.dev);
+  assert.ok(productionDomutils.length > 0);
+  for (const [p, entry] of productionDomutils) assert.equal(entry.version, "4.1.2", p);
+  assert.equal(manifest.dependencies["sanitize-html"], "2.19.0");
   assert.equal(manifest.overrides.vite, "8.3.5");
   assert.equal(manifest.overrides.postcss, "8.5.27");
-  for (const [name, version] of Object.entries({ "sanitize-html": "2.18.1", vite: "8.3.5", postcss: "8.5.27" })) {
+  for (const [name, version] of Object.entries({ "sanitize-html": "2.19.0", vite: "8.3.5", postcss: "8.5.27" })) {
     const copies = Object.entries(lock.packages).filter(([packagePath]) =>
       packagePath.endsWith(`node_modules/${name}`),
     );
@@ -223,6 +227,13 @@ test("sanitizer keeps noscript discard intact across an implied ancestor close",
 });
 
 test("sanitizer rejects namespaced SMIL URL mutation and meta-refresh script schemes", () => {
+  for (const name of ["xlink:href:x", "href:x"]) {
+    const cleaned = sanitizeHtml(`<svg><animate attributeName="${name}" values="javascript:probe()"></animate></svg>`, {
+      allowedTags: ["svg", "animate"], allowedAttributes: { animate: ["attributeName", "values"] },
+      parser: { lowerCaseAttributeNames: false },
+    });
+    assert.doesNotMatch(cleaned, /javascript:/i);
+  }
   for (const tag of ["svg:animate", "xlink:set"]) {
     const sanitized = sanitizeHtml(`<svg><a href="#safe"><${tag} attributeName="href" values="#safe;javascript:probe()"/><text>Label</text></a></svg>`, {
       allowedTags: ["svg", "a", "text", tag],

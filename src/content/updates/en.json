@@ -20,6 +20,23 @@
       "endDate": "2026-12-26",
       "versions": [
         {
+          "version": "v261223.01",
+          "releaseDate": "2026-12-23",
+          "product": "Pockitle",
+          "summary": "This update improves the Editor, Viewer access and Word script import.",
+          "new": [],
+          "improved": [
+            "Made the Editor’s batch deletion more reliable when deleting selected lines.",
+            "Improved Viewer access for audiences sharing the same venue Wi-Fi.",
+            "Improved Word script import to better preserve opening dialogue, stage directions, scene information and group cues."
+          ],
+          "fixed": [
+            "Fixed cases where the Viewer or ASM could lose the current Show or cue during connection recovery.",
+            "Fixed an Editor issue where an outdated page could overwrite newer changes.",
+            "Fixed cases where a brief connection interruption could sign users out."
+          ]
+        },
+        {
           "version": "v261221.01",
           "releaseDate": "2026-12-22",
           "product": "Pockitle",

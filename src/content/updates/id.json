@@ -20,6 +20,23 @@
       "endDate": "2026-12-26",
       "versions": [
         {
+          "version": "v261223.01",
+          "releaseDate": "2026-12-23",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini meningkatkan Editor, akses Viewer, dan impor naskah Word.",
+          "new": [],
+          "improved": [
+            "Meningkatkan keandalan penghapusan massal baris terpilih di Editor.",
+            "Meningkatkan akses Viewer bagi penonton yang berbagi Wi-Fi tempat pertunjukan.",
+            "Meningkatkan impor naskah Word agar lebih baik dalam mempertahankan dialog pembuka, arahan panggung, informasi adegan, dan cue kelompok."
+          ],
+          "fixed": [
+            "Memperbaiki kasus saat Viewer atau ASM dapat kehilangan Show atau cue saat pemulihan koneksi.",
+            "Memperbaiki masalah Editor ketika halaman lama dapat menimpa perubahan yang lebih baru.",
+            "Memperbaiki kasus ketika gangguan koneksi singkat dapat mengeluarkan pengguna dari sesi."
+          ]
+        },
+        {
           "version": "v261221.01",
           "releaseDate": "2026-12-22",
           "product": "Pockitle",

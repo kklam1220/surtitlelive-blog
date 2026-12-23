@@ -20,6 +20,23 @@
       "endDate": "2026-12-26",
       "versions": [
         {
+          "version": "v261223.01",
+          "releaseDate": "2026-12-23",
+          "product": "Pockitle",
+          "summary": "此次更新改善 Editor、觀眾 Viewer 存取及 Word 劇本匯入。",
+          "new": [],
+          "improved": [
+            "改善 Editor 刪除所選行時的批次刪除可靠性。",
+            "改善共用場地 Wi-Fi 的觀眾存取 Viewer 的體驗。",
+            "改善 Word 劇本匯入，更好地保留開場對白、舞台指示、場景資訊及群體提示。"
+          ],
+          "fixed": [
+            "修正 Viewer 或 ASM 在連線恢復期間可能遺失目前演出或提示的情況。",
+            "修正 Editor 中過期頁面可能覆蓋較新變更的問題。",
+            "修正短暫連線中斷可能導致使用者登出的情況。"
+          ]
+        },
+        {
           "version": "v261221.01",
           "releaseDate": "2026-12-22",
           "product": "Pockitle",
