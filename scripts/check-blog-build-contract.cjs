@@ -4,7 +4,6 @@ const assert = require("node:assert/strict");
 const { execFileSync } = require("node:child_process");
 const {
   PUBLIC_EMAIL_OUTPUT_PATHS,
-  SAFE_PUBLIC_EMAIL_HTML,
   rewritePublicEmailDocument,
 } = require("./rewrite-public-email-links.cjs");
 
@@ -378,6 +377,14 @@ for (const filePath of imageFiles) {
   }
 }
 
+const inspectorPages = htmlFiles.filter(file => path.basename(path.dirname(file)) === "13-quick-qlab-subtitles-from-excel-txt");
+assert.equal(inspectorPages.length, 18);
+for (const file of inspectorPages) {
+  assertFileHasMatch(path.relative(distDir, file), /src="\/blog\/_astro\/blog-13-4\.webp"/, "Missing animated WebP");
+}
+assertNoMatch(htmlFiles, /src="[^"]*blog-13-4\.gif"/, "Legacy QLab GIF in article HTML");
+assertNoMatch(htmlFiles, /src="\/blog\/_astro\/blog-(?:10-1|20-[12]|24-language-access-infographic|26-line-discussion|29-audience)\.[^"]*\.png"/,
+  "An oversized original PNG was served instead of its optimized variant.");
 assertImageMagic(
   path.join('_astro', 'blog-13-4.webp'),
   isWebpMagic,
@@ -421,7 +428,7 @@ assertNoMatch(
 
 assertNoMatch(
   htmlFiles,
-  /info@surtitlelive\.com|mailto:info@surtitlelive\.com|\/cdn-cgi\/l\/email-protection|data-cfemail/i,
+  /info@(?:surtitlelive|pockitle)\.com|\/cdn-cgi\/l\/email-protection|data-cfemail/i,
   "Detected an email address that Cloudflare can rewrite into an internal /cdn-cgi 404.",
 );
 
@@ -442,28 +449,23 @@ for (const unsafeFixture of [
     /obsolete public email/,
   );
 }
-const publicEmailPlaceholderPattern = new RegExp(
-  SAFE_PUBLIC_EMAIL_HTML.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
-  "g",
-);
-
 for (const relativePath of PUBLIC_EMAIL_OUTPUT_PATHS) {
-  assertFileMatchCount(
-    relativePath,
-    publicEmailPlaceholderPattern,
-    0,
-    "Archived Fringe articles must not contain obsolete public email placeholders.",
-  );
-  assertFileMatchCount(
-    relativePath,
-    /info \[at\] surtitlelive \[dot\] com/g,
-    0,
-    "Archived Fringe articles must not contain obsolete public email fallbacks.",
-  );
+  const steno = relativePath.includes("25-pockitle-live-stenotype-input-plover");
+  const html = fs.readFileSync(path.join(distDir, relativePath), "utf8");
+  if (!steno) {
+    assert.doesNotMatch(html, /data-stl-email-local|info \[at\] surtitlelive \[dot\] com/, relativePath);
+    continue;
+  }
+  const expected = '<span class="stl-public-email" data-stl-email-local="info" data-stl-email-domain-parts="pockitle,com">info [at] pockitle [dot] com</span>';
+  assert.equal(html.split(expected).length - 1, 2, relativePath + " must retain both readable email fallbacks");
+  const schemas = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)]
+    .flatMap(match => JSON.parse(match[1]));
+  const faq = schemas.find(schema => schema["@type"] === "FAQPage");
+  assert.ok(faq?.mainEntity.some(item => item.acceptedAnswer.text.includes("mailto:info@pockitle.com")), relativePath);
   assertFileHasMatch(
     relativePath,
     /<script type="module" src="\/blog\/_astro\/BlogPost[^" ]+\.js"><\/script>/,
-    "Fringe Support article is missing the client-side clickable email restoration.",
+    "Missing the client-side clickable email restoration.",
   );
 }
 
@@ -475,8 +477,8 @@ assertHasMatch(
 
 assertNoMatch(
   htmlFiles.filter((file) => !publicEmailOutputFiles.has(file)),
-  /<span class="stl-public-email" data-stl-email-local="info" data-stl-email-domain-parts="surtitlelive,com">/,
-  "Detected the Fringe Support public email placeholder in an unrelated blog output.",
+  /<span class="stl-public-email" data-stl-email-local="info" data-stl-email-domain-parts="(?:surtitlelive|pockitle),com">/,
+  "Detected a public email placeholder in an unrelated blog output.",
 );
 
 if (/https:\/\/blog\.surtitlelive\.com\/sitemap-index\.xml/.test(sitemapText)) {

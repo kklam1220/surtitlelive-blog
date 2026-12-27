@@ -1,3 +1,4 @@
+import { getImage } from "astro:assets";
 import type { ImageMetadata } from "astro";
 
 import blog11 from "../content/blog/blog-1-1.jpg";
@@ -22,8 +23,6 @@ import favicon192 from "../content/blog/favicon-192.png";
 import scriptParsingTheatreSubtitles from "../content/blog/script-parsing-theatre-subtitles.png";
 import blog131 from "../content/blog/blog-13-1.png";
 import blog132 from "../content/blog/blog-13-2.png";
-// Content still references these GIF names; the map serves the much smaller animated WebP instead.
-import blog134 from "../content/blog/blog-13-4.webp";
 import blog15Hero from "../content/blog/blog-15.png";
 import blog16Hero from "../content/blog/blog-16.png";
 import blog17Hero from "../content/blog/blog-17.png";
@@ -92,7 +91,6 @@ const BLOG_IMAGES: Record<string, ImageMetadata> = {
   "blog-14.png": blog14Hero,
   "blog-13-1.png": blog131,
   "blog-13-2.png": blog132,
-  "blog-13-4.gif": blog134,
   "blog-15.png": blog15Hero,
   "blog-16.png": blog16Hero,
   "blog-17.png": blog17Hero,
@@ -105,6 +103,7 @@ const BLOG_IMAGES: Record<string, ImageMetadata> = {
   "blog-20-3.jpg": blog203,
   "blog-21.png": blog21Hero,
   "blog-21-macbeth-source-excerpt.png": blog21MacbethSourceExcerpt,
+  // Some editions still use the legacy GIF filename for this animation.
   "blog-21-accessibility-caption-editor.gif": blog21CaptionEditor,
   "blog-22-pavilion.jpg": blog22Pavilion,
   "blog-22-pavilion-audience.jpg": blog22PavilionAudience,
@@ -165,7 +164,7 @@ export function resolveBlogImageUrl(src?: string | null): string | undefined {
   return resolveBlogImage(src)?.src;
 }
 
-export function rewriteLocalizedBlogImageReferences(markdown: string): string {
+export async function rewriteLocalizedBlogImageReferences(markdown: string): Promise<string> {
   const importedImages = new Map<string, string>();
   let rewritten = markdown.replace(
     /^[ \t]*import\s+([A-Za-z_$][\w$]*)\s+from\s+["'](\.\/[^"']+\.(?:avif|gif|jpe?g|png|webp))["'];?[ \t]*(?:\r?\n){1,2}/gim,
@@ -202,5 +201,12 @@ export function rewriteLocalizedBlogImageReferences(markdown: string): string {
     },
   );
 
+  // Localized Markdown bypasses Astro's Markdown image renderer. Only transform
+  // registered still images, preserving the original dimensions and animation.
+  for (const image of Object.values(BLOG_IMAGES)) {
+    if (image.format !== "png" || !rewritten.includes(image.src)) continue;
+    const optimized = await getImage({ src: image, format: "webp", quality: 85 });
+    rewritten = rewritten.replaceAll(image.src, optimized.src);
+  }
   return rewritten;
 }

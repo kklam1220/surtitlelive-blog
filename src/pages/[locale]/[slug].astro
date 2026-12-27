@@ -73,7 +73,7 @@ const markedInstance = new Marked({
 });
 
 const sanitizedHtml = sanitizeLocalizedBlogHtml(
-  await markedInstance.parse(rewriteLocalizedBlogImageReferences(post.body || "")),
+  await markedInstance.parse(await rewriteLocalizedBlogImageReferences(post.body || "")),
 );
 const html = insertReviewedArticleMedia(sanitizedHtml, post.slug);
 const geoBlock = readGeoBlock(locale, post.slug);

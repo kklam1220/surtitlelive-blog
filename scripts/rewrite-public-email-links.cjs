@@ -5,6 +5,7 @@ const path = require("node:path");
 
 const distDir = path.resolve(__dirname, "..", "dist");
 const FRINGE_SUPPORT_SLUG = "14-fringe-theatre-accessibility-captions-surtitles-support-2026";
+const STENO_SLUG = "25-pockitle-live-stenotype-input-plover";
 const PUBLIC_EMAIL_LOCALES = [
   "",
   "ar",
@@ -25,29 +26,36 @@ const PUBLIC_EMAIL_LOCALES = [
   "zh-CN",
   "zh-TW",
 ];
-const PUBLIC_EMAIL_OUTPUT_PATHS = PUBLIC_EMAIL_LOCALES.map((locale) =>
-  path.join(...[locale, FRINGE_SUPPORT_SLUG, "index.html"].filter(Boolean)),
+const PUBLIC_EMAIL_OUTPUT_PATHS = PUBLIC_EMAIL_LOCALES.flatMap((locale) =>
+  [FRINGE_SUPPORT_SLUG, STENO_SLUG].map(slug => path.join(locale, slug, "index.html")),
 );
-const SAFE_PUBLIC_EMAIL_HTML = [
-  '<span class="stl-public-email"',
-  ' data-stl-email-local="info"',
-  ' data-stl-email-domain-parts="surtitlelive,com">',
-  "info [at] surtitlelive [dot] com</span>",
-].join("");
-const UNSAFE_PUBLIC_EMAIL_LINK = '<a href="mailto:info@surtitlelive.com">info@surtitlelive.com</a>';
 
 function countOccurrences(source, value) {
   return source.split(value).length - 1;
 }
 
 function rewritePublicEmailDocument(source, relativePath) {
-  const replacements = countOccurrences(source, UNSAFE_PUBLIC_EMAIL_LINK);
-  if (replacements !== 0 || /info@surtitlelive\.com|mailto:info@surtitlelive\.com/i.test(source)) {
+  if (path.basename(path.dirname(relativePath)) !== STENO_SLUG) {
+    if (/info@surtitlelive\.com/i.test(source)) {
+      throw new Error("Found an obsolete public email in the archived Fringe article: " + relativePath);
+    }
+    return { replacements: 0, rewritten: source };
+  }
+  const link = '<a href="mailto:info@pockitle.com">info@pockitle.com</a>';
+  const placeholder = '<span class="stl-public-email" data-stl-email-local="info" data-stl-email-domain-parts="pockitle,com">info [at] pockitle [dot] com</span>';
+  const replacements = countOccurrences(source, link);
+  if (replacements !== 2) {
     throw new Error(
-      `Found an obsolete public email in the archived Fringe article: ${relativePath}.`,
+      `Expected exactly two public email links in ${relativePath}; found ${replacements}.`,
     );
   }
-  return { replacements, rewritten: source };
+
+  const rewritten = source.replaceAll(link, placeholder);
+  if (/info@(?:surtitlelive|pockitle)\.com/i.test(rewritten)) {
+    throw new Error('Found a public email outside the reviewed article links in ' + relativePath);
+  }
+
+  return { replacements, rewritten };
 }
 
 function rewritePublicEmailLinks() {
@@ -61,7 +69,7 @@ function rewritePublicEmailLinks() {
   for (const relativePath of PUBLIC_EMAIL_OUTPUT_PATHS) {
     const filePath = path.join(distDir, relativePath);
     if (!fs.existsSync(filePath)) {
-      throw new Error(`Missing expected Fringe Support output: ${relativePath}`);
+      throw new Error(`Missing expected public email output: ${relativePath}`);
     }
 
     const source = fs.readFileSync(filePath, "utf8");
@@ -83,7 +91,6 @@ if (require.main === module) {
 
 module.exports = {
   PUBLIC_EMAIL_OUTPUT_PATHS,
-  SAFE_PUBLIC_EMAIL_HTML,
   rewritePublicEmailDocument,
   rewritePublicEmailLinks,
 };

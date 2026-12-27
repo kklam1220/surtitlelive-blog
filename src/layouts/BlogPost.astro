@@ -110,7 +110,8 @@ const fullSchema = [
 	JSON.parse(schema),
 	...(generatedFaqSchema && generatedFaqSchema.mainEntity.length > 0 ? [generatedFaqSchema] : []),
 ];
-const serializedSchema = serializeJsonLd(fullSchema);
+// Preserve the FAQ address for JSON readers without emitting a literal email in HTML.
+const serializedSchema = serializeJsonLd(fullSchema).replaceAll('info@pockitle.com', 'info\\u0040pockitle.com');
 ---
 
 <html lang={lang} dir={localeMeta.dir}>
