@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "Questo aggiornamento migliora gli spettacoli dal vivo, l’Editor e gli indirizzi del pubblico.",
+          "new": [],
+          "improved": [
+            "Aggiunta una verifica della disponibilità quando si sceglie un nuovo indirizzo del pubblico.",
+            "Migliorata la gestione di sottotitoli e traduzioni dal vivo, comprese le traduzioni ricevute in più parti.",
+            "La posizione del sottotitolo corrente nella proiezione Live rimane più stabile quando il testo va a capo.",
+            "Migliorata l’importazione Word per nomi dei personaggi, dialoghi iniziali, didascalie e righe citate.",
+            "I nomi delle lingue vengono mostrati nella lingua dell’interfaccia selezionata in più sezioni di Pockitle.",
+            "Migliorato il ripristino della connessione di controllo QLab per Pockitle Cue for Mac.",
+            "Modifica degli indirizzi del pubblico: gli indirizzi con e senza trattino sono ora distinti. Link e codici QR già emessi mantengono l’indirizzo salvato, ma un indirizzo digitato con trattini diversi potrebbe non funzionare più."
+          ],
+          "fixed": [
+            "Risolti casi in cui le modifiche dell’Editor in attesa potevano andare perse lasciando la pagina.",
+            "Risolto un problema per cui l’unione di righe poteva rimuovere i blocchi di riga di un altro collaboratore.",
+            "Risolti casi in cui il riavvio poteva fallire dopo lo sblocco di uno Show protetto da password.",
+            "Risolti casi in cui i sottotitoli dal vivo potevano ripetersi o perdere la fine di una frase quando uno spettacolo veniva messo in pausa o terminava.",
+            "Risolto un problema per cui Avvia distribuzione poteva rimanere disabilitato dopo che un’esportazione era pronta.",
+            "Risolti casi in cui un indirizzo del pubblico attivo poteva essere rilasciato dopo un upgrade dell’account, invalidando il codice QR."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [

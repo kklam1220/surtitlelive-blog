@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "Esta actualización mejora las funciones en directo, el Editor y las direcciones del público.",
+          "new": [],
+          "improved": [
+            "Se añadió una comprobación de disponibilidad al elegir una nueva dirección del público.",
+            "Se mejoró el tratamiento de subtítulos y traducciones en directo, incluidas las traducciones recibidas en varias partes.",
+            "La posición del subtítulo actual en la proyección Live es más estable cuando el texto cambia de línea.",
+            "Se mejoró la importación de Word para nombres de personajes, diálogos iniciales, acotaciones y líneas citadas.",
+            "Los nombres de idiomas se muestran en el idioma de la interfaz elegida en más secciones de Pockitle.",
+            "Se mejoró la recuperación de la conexión de control QLab para Pockitle Cue for Mac.",
+            "Cambio en las direcciones del público: las direcciones con y sin guion ahora son distintas. Los enlaces y códigos QR ya emitidos conservan su dirección guardada, pero una dirección escrita manualmente con guiones diferentes podría dejar de funcionar."
+          ],
+          "fixed": [
+            "Se corrigieron casos en los que los cambios pendientes del Editor podían perderse al salir de la página.",
+            "Se corrigió un problema por el que combinar líneas podía eliminar los bloqueos de fila de otro colaborador.",
+            "Se corrigieron casos en los que el reinicio podía fallar tras desbloquear una función protegida por contraseña.",
+            "Se corrigieron casos en los que los subtítulos en directo podían repetirse o perder el final de una frase al pausar o terminar una función.",
+            "Se corrigió un problema por el que Iniciar despliegue podía permanecer deshabilitado tras estar lista una exportación.",
+            "Se corrigieron casos en los que una dirección activa del público podía liberarse tras mejorar la cuenta, invalidando su código QR."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [

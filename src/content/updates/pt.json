@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "Esta atualização melhora espetáculos ao vivo, o Editor e endereços do público.",
+          "new": [],
+          "improved": [
+            "Adicionada uma verificação de disponibilidade ao escolher um novo endereço do público.",
+            "Melhorado o processamento de legendas e traduções ao vivo, inclusive traduções recebidas em várias partes.",
+            "A posição da legenda atual na projeção Live fica mais estável quando o texto quebra de linha.",
+            "Melhorada a importação de Word para nomes de personagens, diálogos iniciais, rubricas e linhas citadas.",
+            "Nomes de idiomas são exibidos no idioma da interface selecionado em mais áreas do Pockitle.",
+            "Melhorada a recuperação da conexão de controle QLab no Pockitle Cue for Mac.",
+            "Alteração nos endereços do público: endereços com e sem hífen agora são distintos. Links e códigos QR já emitidos mantêm o endereço salvo, mas um endereço digitado com hífens diferentes pode deixar de funcionar."
+          ],
+          "fixed": [
+            "Corrigidos casos em que alterações pendentes no Editor podiam ser perdidas ao sair da página.",
+            "Corrigido um problema em que a união de linhas podia remover bloqueios de linha de outro colaborador.",
+            "Corrigidos casos em que a reinicialização podia falhar após desbloquear um Show protegido por senha.",
+            "Corrigidos casos em que legendas ao vivo podiam se repetir ou perder o fim de uma frase ao pausar ou encerrar um espetáculo.",
+            "Corrigido um problema em que Iniciar implantação podia permanecer desativado após uma exportação estar pronta.",
+            "Corrigidos casos em que um endereço ativo do público podia ser liberado após uma atualização da conta, invalidando seu código QR."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [

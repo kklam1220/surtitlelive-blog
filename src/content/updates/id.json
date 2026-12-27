@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini meningkatkan pertunjukan langsung, Editor, dan alamat penonton.",
+          "new": [],
+          "improved": [
+            "Menambahkan pemeriksaan ketersediaan saat memilih alamat penonton baru.",
+            "Meningkatkan penanganan caption dan terjemahan langsung, termasuk terjemahan yang diterima dalam beberapa bagian.",
+            "Posisi caption saat ini pada proyeksi Live lebih stabil saat teks berpindah baris.",
+            "Meningkatkan impor Word untuk nama karakter, dialog pembuka, arahan panggung, dan baris kutipan.",
+            "Nama bahasa ditampilkan dalam bahasa antarmuka yang dipilih di lebih banyak bagian Pockitle.",
+            "Meningkatkan pemulihan koneksi kontrol QLab untuk Pockitle Cue for Mac.",
+            "Perubahan alamat penonton: alamat dengan dan tanpa tanda hubung kini berbeda. Tautan dan kode QR yang sudah diterbitkan mempertahankan alamat tersimpan, tetapi alamat yang diketik dengan tanda hubung berbeda mungkin tidak lagi dapat dibuka."
+          ],
+          "fixed": [
+            "Memperbaiki kasus ketika perubahan Editor yang belum tersimpan dapat hilang saat meninggalkan halaman.",
+            "Memperbaiki masalah ketika penggabungan baris dapat menghapus kunci baris milik kolaborator lain.",
+            "Memperbaiki kasus ketika restart dapat gagal setelah membuka Show yang dilindungi kata sandi.",
+            "Memperbaiki kasus ketika caption langsung dapat berulang atau kehilangan akhir kalimat saat pertunjukan dijeda atau diakhiri.",
+            "Memperbaiki masalah ketika Mulai deployment dapat tetap nonaktif setelah ekspor siap.",
+            "Memperbaiki kasus ketika alamat penonton aktif dapat dilepaskan setelah peningkatan akun sehingga kode QR tidak berlaku."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [

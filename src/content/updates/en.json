@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "This update improves live shows, the Editor and audience addresses.",
+          "new": [],
+          "improved": [
+            "Added an availability check when choosing a new audience address.",
+            "Improved live caption and translation handling, including translations received in multiple parts.",
+            "Kept the current caption’s position more stable in Live projection as text wraps.",
+            "Improved Word script import for character names, opening dialogue, stage directions and quoted lines.",
+            "Displayed language names in the selected interface language across more of Pockitle.",
+            "Improved QLab control-connection recovery for Pockitle Cue for Mac.",
+            "Audience address change: Addresses with and without a hyphen are now distinct. Existing issued links and QR codes retain their saved address, but a manually typed address with different hyphens may no longer resolve."
+          ],
+          "fixed": [
+            "Fixed cases where pending Editor changes could be lost when leaving the page.",
+            "Fixed an issue where merging lines could remove another collaborator’s row locks.",
+            "Fixed cases where a restart could fail after unlocking a password-protected Show.",
+            "Fixed cases where live captions could repeat or lose the end of a sentence when a performance paused or ended.",
+            "Fixed an issue where Start deployment could remain disabled after an export was ready.",
+            "Fixed cases where a live audience address could be released after an account upgrade, invalidating its QR code."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [

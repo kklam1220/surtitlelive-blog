@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "Dieses Update verbessert Live-Shows, den Editor und Publikumsadressen.",
+          "new": [],
+          "improved": [
+            "Bei der Wahl einer neuen Publikumsadresse wird deren Verfügbarkeit geprüft.",
+            "Die Verarbeitung von Live-Untertiteln und Übersetzungen wurde verbessert, einschließlich mehrteilig eintreffender Übersetzungen.",
+            "Die Position des aktuellen Untertitels in der Live-Projektion bleibt bei Zeilenumbrüchen stabiler.",
+            "Der Word-Import für Figurennamen, Eröffnungsdialoge, Regieanweisungen und zitierte Zeilen wurde verbessert.",
+            "Sprachnamen werden in weiteren Bereichen von Pockitle in der gewählten Oberflächensprache angezeigt.",
+            "Die Wiederherstellung der QLab-Steuerungsverbindung für Pockitle Cue for Mac wurde verbessert.",
+            "Änderung der Publikumsadresse: Adressen mit und ohne Bindestrich gelten nun als verschieden. Bereits ausgegebene Links und QR-Codes behalten ihre gespeicherte Adresse; eine manuell mit anderen Bindestrichen eingegebene Adresse funktioniert möglicherweise nicht mehr."
+          ],
+          "fixed": [
+            "Fälle wurden behoben, in denen ausstehende Editor-Änderungen beim Verlassen der Seite verloren gehen konnten.",
+            "Ein Problem wurde behoben, bei dem das Zusammenführen von Zeilen die Zeilensperren anderer Mitwirkender entfernen konnte.",
+            "Fälle wurden behoben, in denen ein Neustart nach dem Entsperren einer passwortgeschützten Show fehlschlagen konnte.",
+            "Fälle wurden behoben, in denen Live-Untertitel beim Pausieren oder Beenden einer Vorstellung wiederholt wurden oder ein Satzende verloren ging.",
+            "Ein Problem wurde behoben, bei dem „Bereitstellung starten“ nach einem fertigen Export deaktiviert bleiben konnte.",
+            "Fälle wurden behoben, in denen eine aktive Publikumsadresse nach einem Konto-Upgrade freigegeben und ihr QR-Code ungültig werden konnte."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [

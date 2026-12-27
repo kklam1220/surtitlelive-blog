@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "Bản cập nhật này cải thiện buổi diễn trực tiếp, Editor và địa chỉ khán giả.",
+          "new": [],
+          "improved": [
+            "Thêm kiểm tra tính khả dụng khi chọn địa chỉ khán giả mới.",
+            "Cải thiện xử lý phụ đề và bản dịch trực tiếp, bao gồm bản dịch nhận thành nhiều phần.",
+            "Giữ vị trí phụ đề hiện tại ổn định hơn trên trình chiếu Live khi văn bản xuống dòng.",
+            "Cải thiện nhập Word đối với tên nhân vật, lời thoại mở đầu, chỉ dẫn sân khấu và dòng trích dẫn.",
+            "Hiển thị tên ngôn ngữ theo ngôn ngữ giao diện đã chọn tại nhiều khu vực hơn của Pockitle.",
+            "Cải thiện khôi phục kết nối điều khiển QLab cho Pockitle Cue for Mac.",
+            "Thay đổi địa chỉ khán giả: địa chỉ có và không có dấu gạch nối hiện được coi là khác nhau. Liên kết và mã QR đã phát hành giữ địa chỉ đã lưu, nhưng địa chỉ nhập tay với dấu gạch nối khác có thể không còn truy cập được."
+          ],
+          "fixed": [
+            "Sửa trường hợp các thay đổi đang chờ lưu trong Editor có thể bị mất khi rời trang.",
+            "Sửa lỗi việc gộp dòng có thể xóa khóa dòng của cộng tác viên khác.",
+            "Sửa trường hợp khởi động lại có thể thất bại sau khi mở khóa Show được bảo vệ bằng mật khẩu.",
+            "Sửa trường hợp phụ đề trực tiếp có thể lặp lại hoặc mất cuối câu khi tạm dừng hoặc kết thúc buổi diễn.",
+            "Sửa lỗi nút Bắt đầu triển khai có thể vẫn bị vô hiệu sau khi bản xuất đã sẵn sàng.",
+            "Sửa trường hợp địa chỉ khán giả đang hoạt động có thể bị giải phóng sau khi nâng cấp tài khoản, khiến mã QR không còn hiệu lực."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [

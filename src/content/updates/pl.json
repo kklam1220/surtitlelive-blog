@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "Ta aktualizacja ulepsza występy na żywo, Editor i adresy widzów.",
+          "new": [],
+          "improved": [
+            "Dodano sprawdzanie dostępności podczas wyboru nowego adresu widzów.",
+            "Ulepszono obsługę napisów i tłumaczeń na żywo, w tym tłumaczeń otrzymywanych w kilku częściach.",
+            "Pozycja bieżącego napisu w projekcji Live pozostaje stabilniejsza podczas zawijania tekstu.",
+            "Ulepszono import Word dla nazw postaci, początkowych dialogów, didaskaliów i cytowanych wierszy.",
+            "Nazwy języków są wyświetlane w wybranym języku interfejsu w większej liczbie obszarów Pockitle.",
+            "Ulepszono przywracanie połączenia sterującego QLab w Pockitle Cue for Mac.",
+            "Zmiana adresów widzów: adresy z łącznikiem i bez niego są teraz różne. Wydane linki i kody QR zachowują zapisany adres, ale adres wpisany ręcznie z innymi łącznikami może już nie działać."
+          ],
+          "fixed": [
+            "Naprawiono przypadki utraty oczekujących zmian w Editorze po opuszczeniu strony.",
+            "Naprawiono problem, w którym łączenie wierszy mogło usuwać blokady wierszy innego współpracownika.",
+            "Naprawiono przypadki nieudanego restartu po odblokowaniu Show chronionego hasłem.",
+            "Naprawiono przypadki powtarzania napisów na żywo lub utraty końca zdania podczas pauzy albo zakończenia występu.",
+            "Naprawiono problem, w którym przycisk rozpoczęcia wdrożenia mógł pozostać nieaktywny po przygotowaniu eksportu.",
+            "Naprawiono przypadki zwolnienia aktywnego adresu widzów po podwyższeniu planu konta, co unieważniało jego kod QR."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [

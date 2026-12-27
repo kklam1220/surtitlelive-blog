@@ -16,6 +16,36 @@
   },
   "weeks": [
     {
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
+      "versions": [
+        {
+          "version": "v261226.01",
+          "releaseDate": "2026-12-27",
+          "product": "Pockitle",
+          "summary": "Cette mise à jour améliore les spectacles en direct, l’Éditeur et les adresses du public.",
+          "new": [],
+          "improved": [
+            "Ajout d’une vérification de disponibilité lors du choix d’une nouvelle adresse du public.",
+            "Amélioration du traitement des sous-titres et traductions en direct, notamment des traductions reçues en plusieurs parties.",
+            "La position du sous-titre actuel reste plus stable dans la projection Live lorsque le texte passe à la ligne.",
+            "Amélioration de l’import Word pour les noms de personnages, dialogues d’ouverture, didascalies et lignes citées.",
+            "Les noms de langues s’affichent dans la langue d’interface choisie dans davantage de sections de Pockitle.",
+            "Amélioration de la reprise de la connexion de contrôle QLab pour Pockitle Cue for Mac.",
+            "Changement d’adresse du public : les adresses avec et sans trait d’union sont désormais distinctes. Les liens et codes QR déjà émis conservent leur adresse enregistrée, mais une adresse saisie avec des traits d’union différents peut ne plus fonctionner."
+          ],
+          "fixed": [
+            "Correction de cas où des modifications en attente dans l’Éditeur pouvaient être perdues en quittant la page.",
+            "Correction d’un problème où la fusion de lignes pouvait supprimer les verrous de ligne d’un autre collaborateur.",
+            "Correction de cas où le redémarrage pouvait échouer après le déverrouillage d’un spectacle protégé par mot de passe.",
+            "Correction de cas où les sous-titres en direct pouvaient se répéter ou perdre une fin de phrase lors de la pause ou de la fin d’un spectacle.",
+            "Correction d’un problème où le démarrage du déploiement pouvait rester désactivé après la préparation d’un export.",
+            "Correction de cas où une adresse du public active pouvait être libérée après une mise à niveau du compte, invalidant son code QR."
+          ]
+        }
+      ]
+    },
+    {
       "startDate": "2026-12-20",
       "endDate": "2026-12-26",
       "versions": [
