@@ -638,12 +638,18 @@ assertFileHasNoMatch(
   "The blog 404 document must not canonicalize unknown URLs to the blog homepage.",
 );
 
+// The Worker requests these files without the public /blog prefix.
+for (const asset of ["fonts/atkinson-regular.woff", "fonts/atkinson-bold.woff", "logo/New_logo.png"]) {
+  const source = fs.readFileSync(path.join(blogRoot, "public", "blog", asset));
+  const emitted = fs.readFileSync(path.join(distDir, asset));
+  assert.ok(source.length && emitted.equals(source), `Invalid Blog origin asset: /${asset}`);
+}
 const redirectsContent = fs.readFileSync(redirectsFile, "utf8");
 const headersContent = fs.readFileSync(headersFile, "utf8");
 for (const requiredRule of [
   "/blog/_astro/* /_astro/:splat 200",
-  "/blog/fonts/* /blog/fonts/:splat 200",
-  "/blog/logo/* /blog/logo/:splat 200",
+  "/blog/fonts/* /fonts/:splat 200",
+  "/blog/logo/* /logo/:splat 200",
   "/blog/:locale/rss.xml /:locale/rss.xml 200",
   "/blog/:locale/:slug/ https://surtitlelive.com/blog/:locale/:slug/ 301",
   "/blog/:locale/:slug https://surtitlelive.com/blog/:locale/:slug/ 301",

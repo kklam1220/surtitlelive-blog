@@ -28,8 +28,8 @@ This only works because the deployment output must include [\_redirects](./publi
 - `/blog/:slug` -> `https://surtitlelive.com/blog/:slug/` (301)
 - `/blog/:locale/:slug` -> `https://surtitlelive.com/blog/:locale/:slug/` (301)
 - `/blog/_astro/*` -> `/_astro/*`
-- `/blog/fonts/*` -> `/blog/fonts/*`
-- `/blog/logo/*` -> `/blog/logo/*`
+- `/blog/fonts/*` -> `/fonts/*`
+- `/blog/logo/*` -> `/logo/*`
 - `/blog/rss.xml` / `/blog/sitemap-*.xml` -> root feed/sitemap outputs
 
 The deployment output must also include [\_headers](./public/_headers), which adds `X-Robots-Tag: noindex, follow` to direct blog-origin HTML responses. Redirects remain the preferred consolidation signal for `/blog/*`, but the header prevents accidental indexing if a stale Pages deployment or CDN rule serves duplicate compatibility HTML instead of redirecting. The root-output direct origin (`https://blog.surtitlelive.com/:slug`) cannot be redirected by Pages because the apex Worker fetches that path to serve the canonical `https://surtitlelive.com/blog/:slug/` URL. The Worker must therefore remove `X-Robots-Tag` from proxied apex `/blog/*` responses while leaving the direct blog-origin response noindexed.
@@ -148,6 +148,7 @@ To ensure images load correctly in production:
 - **Drafts**: If you have unfinished posts, create a `drafts` folder inside `content/` and ensure your sync script excludes it, or use `draft: true` in frontmatter (if configured in content collection).
 - **Static Assets**: Ensure your `.gitignore` in the blog folder does NOT ignore `.jpg` or `.webp` files, otherwise they won't be synced to the deployment repo.
 - **Localized QLab demo**: Blog13 translations can use the reviewed `[[pockitle-station-qlab-demo]]` marker as its own paragraph. The fixed video is inserted after HTML sanitization only for that article; keep the descriptive caption localized and do not allow arbitrary video HTML or sources through the sanitizer. The build contract checks the current Station video and retains binary validation for the historical GIF asset.
+- **Origin assets**: The apex Worker strips `/blog`. Astro moves the generated font and legacy logo directories to the output root so both Worker requests and prefixed Pages rewrites resolve to the same files. Check both origin paths and the public page after deployment.
 - **Base-Aware Fonts/Assets**: This Astro app is deployed with `base: '/blog/'`. Font preloads and `@font-face` rules are emitted from `src/components/BaseHead.astro` and must resolve to `/blog/fonts/...` exactly once in the built output. Never ship `/blog/blog/fonts/...`, bare `/fonts/...`, or unresolved template placeholders.
 - **Canonical Logo**: Shared chrome should use the canonical main-site logo asset. `src/components/Header.astro` must point at `https://surtitlelive.com/logo/New_logo.png`, not `/blog/logo/New_logo.png`, so the visible header does not depend on the blog-origin compatibility rewrite layer.
 - **Header Locale Contract**: The blog header owns its own Astro-native locale selector. It must stay aligned with the same 18 supported locales as the main site, but it must not depend on the main site's Next.js locale router because the blog deployment remains independently hosted on Cloudflare Pages.

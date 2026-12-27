@@ -1,5 +1,6 @@
 // @ts-check
 
+import { renameSync } from 'node:fs';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
@@ -58,5 +59,19 @@ export default defineConfig({
 	site: 'https://surtitlelive.com',
 	base: '/blog/',
 	output: 'static',
-	integrations: [mdx(), sitemap({ filter: shouldEmitSitemapPage })],
+	integrations: [
+		mdx(),
+		sitemap({ filter: shouldEmitSitemapPage }),
+		{
+			name: 'blog-origin-assets',
+			hooks: {
+				'astro:build:done': ({ dir }) => {
+					// The apex Worker strips /blog before fetching static assets.
+					for (const folder of ['fonts', 'logo']) {
+						renameSync(new URL(`blog/${folder}`, dir), new URL(folder, dir));
+					}
+				},
+			},
+		},
+	],
 });
