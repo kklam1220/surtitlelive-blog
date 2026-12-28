@@ -20,6 +20,22 @@
       "endDate": "2027-01-02",
       "versions": [
         {
+          "version": "v261228.01",
+          "releaseDate": "2026-12-28",
+          "product": "Pockitle",
+          "summary": "Bản cập nhật này cải thiện lối vào của khán giả, trình chiếu trực tiếp và hướng dẫn sản phẩm.",
+          "new": [
+            "Thêm trang cho phép khán giả nhập mã Show để tham gia buổi diễn."
+          ],
+          "improved": [
+            "Cập nhật bố cục trình chiếu mặc định của Pockitle Live để hiển thị nhiều hơn phụ đề hiện tại cùng các phụ đề trước đó.",
+            "Cải thiện xử lý phụ đề trực tiếp để giảm tình trạng lời nói bị cắt sớm tại dấu câu.",
+            "Cải thiện cách tải kịch bản trên trang Projects.",
+            "Cập nhật hướng dẫn sản phẩm và ảnh chụp màn hình ở các ngôn ngữ được hỗ trợ."
+          ],
+          "fixed": []
+        },
+        {
           "version": "v261226.01",
           "releaseDate": "2026-12-27",
           "product": "Pockitle",

@@ -20,6 +20,22 @@
       "endDate": "2027-01-02",
       "versions": [
         {
+          "version": "v261228.01",
+          "releaseDate": "2026-12-28",
+          "product": "Pockitle",
+          "summary": "Bu güncelleme izleyici girişini, canlı projeksiyonu ve ürün rehberlerini iyileştirir.",
+          "new": [
+            "İzleyicilerin bir gösteriye katılmak için Show kodu girebileceği bir sayfa eklendi."
+          ],
+          "improved": [
+            "Pockitle Live varsayılan projeksiyon düzeni, önceki altyazıların yanında mevcut altyazının daha fazlasını gösterecek şekilde güncellendi.",
+            "Canlı altyazı işleme iyileştirilerek konuşmanın noktalama işaretlerinde erken kesilme olasılığı azaltıldı.",
+            "Projects sayfasında metinlerin yüklenme şekli iyileştirildi.",
+            "Ürün rehberleri ve ekran görüntüleri desteklenen dillerde güncellendi."
+          ],
+          "fixed": []
+        },
+        {
           "version": "v261226.01",
           "releaseDate": "2026-12-27",
           "product": "Pockitle",

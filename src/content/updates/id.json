@@ -20,6 +20,22 @@
       "endDate": "2027-01-02",
       "versions": [
         {
+          "version": "v261228.01",
+          "releaseDate": "2026-12-28",
+          "product": "Pockitle",
+          "summary": "Pembaruan ini meningkatkan akses penonton, proyeksi langsung, dan panduan produk.",
+          "new": [
+            "Menambahkan halaman tempat penonton memasukkan kode Show untuk bergabung ke pertunjukan."
+          ],
+          "improved": [
+            "Memperbarui tata letak proyeksi default Pockitle Live agar menampilkan lebih banyak caption saat ini bersama caption sebelumnya.",
+            "Meningkatkan penanganan caption langsung agar ucapan tidak mudah terpotong pada tanda baca.",
+            "Meningkatkan cara naskah dimuat di halaman Projects.",
+            "Memperbarui panduan produk dan tangkapan layar dalam bahasa yang didukung."
+          ],
+          "fixed": []
+        },
+        {
           "version": "v261226.01",
           "releaseDate": "2026-12-27",
           "product": "Pockitle",

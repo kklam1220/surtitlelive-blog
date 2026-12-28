@@ -20,6 +20,22 @@
       "endDate": "2027-01-02",
       "versions": [
         {
+          "version": "v261228.01",
+          "releaseDate": "2026-12-28",
+          "product": "Pockitle",
+          "summary": "Ta aktualizacja ulepsza wejście widzów, projekcję na żywo i poradniki produktu.",
+          "new": [
+            "Dodano stronę, na której widzowie mogą wpisać kod Show, aby dołączyć do przedstawienia."
+          ],
+          "improved": [
+            "Zaktualizowano domyślny układ projekcji Pockitle Live, aby pokazywać więcej bieżącego napisu obok poprzednich.",
+            "Ulepszono obsługę napisów na żywo, ograniczając przedwczesne ucinanie wypowiedzi przy interpunkcji.",
+            "Ulepszono ładowanie scenariuszy na stronie Projects.",
+            "Zaktualizowano poradniki produktu i zrzuty ekranu w obsługiwanych językach."
+          ],
+          "fixed": []
+        },
+        {
           "version": "v261226.01",
           "releaseDate": "2026-12-27",
           "product": "Pockitle",

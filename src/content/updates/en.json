@@ -20,6 +20,22 @@
       "endDate": "2027-01-02",
       "versions": [
         {
+          "version": "v261228.01",
+          "releaseDate": "2026-12-28",
+          "product": "Pockitle",
+          "summary": "This update improves audience entry, live projection and product guidance.",
+          "new": [
+            "Added a page where audience members can enter a Show code to join a performance."
+          ],
+          "improved": [
+            "Updated the default Pockitle Live projection layout to show more of the current caption alongside previous captions.",
+            "Improved live caption handling so speech is less likely to be cut short at punctuation.",
+            "Improved how scripts load on the Projects page.",
+            "Updated product guides and screenshots across supported languages."
+          ],
+          "fixed": []
+        },
+        {
           "version": "v261226.01",
           "releaseDate": "2026-12-27",
           "product": "Pockitle",

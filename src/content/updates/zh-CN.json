@@ -20,6 +20,22 @@
       "endDate": "2027-01-02",
       "versions": [
         {
+          "version": "v261228.01",
+          "releaseDate": "2026-12-28",
+          "product": "Pockitle",
+          "summary": "此次更新改善观众入场、现场投影及产品指南。",
+          "new": [
+            "新增页面，让观众输入 Show 代码以加入演出。"
+          ],
+          "improved": [
+            "更新 Pockitle Live 的默认投影布局，在显示先前字幕的同时展示更多当前字幕。",
+            "改善实时字幕处理，减少语音在标点处被过早截断的情况。",
+            "改善 Projects 页面的剧本加载方式。",
+            "更新各支持语言的产品指南及屏幕截图。"
+          ],
+          "fixed": []
+        },
+        {
           "version": "v261226.01",
           "releaseDate": "2026-12-27",
           "product": "Pockitle",

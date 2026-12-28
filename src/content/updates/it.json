@@ -20,6 +20,22 @@
       "endDate": "2027-01-02",
       "versions": [
         {
+          "version": "v261228.01",
+          "releaseDate": "2026-12-28",
+          "product": "Pockitle",
+          "summary": "Questo aggiornamento migliora l’accesso del pubblico, la proiezione dal vivo e le guide del prodotto.",
+          "new": [
+            "Aggiunta una pagina in cui il pubblico può inserire un codice Show per partecipare a uno spettacolo."
+          ],
+          "improved": [
+            "Aggiornato il layout di proiezione predefinito di Pockitle Live per mostrare più testo del sottotitolo corrente insieme ai precedenti.",
+            "Migliorata la gestione dei sottotitoli dal vivo per ridurre le interruzioni premature del parlato alla punteggiatura.",
+            "Migliorato il caricamento dei copioni nella pagina Projects.",
+            "Aggiornate le guide del prodotto e le schermate nelle lingue supportate."
+          ],
+          "fixed": []
+        },
+        {
           "version": "v261226.01",
           "releaseDate": "2026-12-27",
           "product": "Pockitle",

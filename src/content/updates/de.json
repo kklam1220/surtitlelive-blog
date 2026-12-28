@@ -20,6 +20,22 @@
       "endDate": "2027-01-02",
       "versions": [
         {
+          "version": "v261228.01",
+          "releaseDate": "2026-12-28",
+          "product": "Pockitle",
+          "summary": "Dieses Update verbessert den Publikumszugang, die Live-Projektion und die Produktanleitungen.",
+          "new": [
+            "Eine Seite wurde hinzugefügt, auf der Zuschauer einen Show-Code eingeben können, um einer Vorstellung beizutreten."
+          ],
+          "improved": [
+            "Das Standardlayout der Pockitle-Live-Projektion zeigt mehr vom aktuellen Untertitel neben vorherigen Untertiteln.",
+            "Die Verarbeitung von Live-Untertiteln wurde verbessert, damit Sprache seltener an Satzzeichen vorzeitig abgeschnitten wird.",
+            "Das Laden von Skripten auf der Projects-Seite wurde verbessert.",
+            "Produktanleitungen und Screenshots wurden in den unterstützten Sprachen aktualisiert."
+          ],
+          "fixed": []
+        },
+        {
           "version": "v261226.01",
           "releaseDate": "2026-12-27",
           "product": "Pockitle",
