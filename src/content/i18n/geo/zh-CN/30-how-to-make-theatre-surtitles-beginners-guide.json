@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "zh-CN",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "要点总结",
+    "faq": "常见问题",
+    "glossary": "术语表"
+  },
+  "keyTakeaways": [
+    "从清晰的文字、良好的对比和一致的位置开始。",
+    "在演出灯光下，从不同座位测试实际输出。",
+    "PowerPoint 可以是简单的起点；QLab 可以把文字融入演出 cue 的工作流程。",
+    "Pockitle Cue 支持从 DOCX 剧本，经准备和审阅，到投影的整个过程。",
+    "在观众入场前，与操作员排练时间点和空白 cue。"
+  ],
+  "faq": [
+    {
+      "question": "可以免费制作剧场字幕吗？",
+      "answer": "你可以从网页版 PowerPoint 开始，只要有 Microsoft 帐户，Microsoft 就免费提供。请确认可用的放映与连接方式适合你的场地。其他工具可能提供免费版本，但会对特定功能收费。"
+    },
+    {
+      "question": "剧场字幕应该多大？",
+      "answer": "没有通用的尺寸。请在演出灯光下，从观众席后方和两侧测试实际显示的文字。"
+    },
+    {
+      "question": "可以用 QLab 制作剧场字幕吗？",
+      "answer": "可以。QLab 可以使用 Text cue 进行投影，但这些 cue 需要 Video 许可证。设置与导入步骤请参阅我们的 [QLab 字幕指南](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/)。"
+    },
+    {
+      "question": "可以从 Word 剧本开始吗？",
+      "answer": "可以。Pockitle Cue 可以导入 DOCX 剧本，让团队先审阅和准备文字，再在演出时触发字幕。[了解 Pockitle Cue 工作流程](https://surtitlelive.com/features)。"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "剧场字幕",
+      "definition": "预先准备、配合现场演出显示的文字，通常是译文。可以出现在舞台上方或侧面，也可以显示在观众手机上。"
+    },
+    {
+      "term": "Cue",
+      "definition": "预先准备、在演出特定时刻触发的一个步骤。用于字幕时，指一次显示的文字，或一个空白画面。"
+    },
+    {
+      "term": "投影仪",
+      "definition": "将画面投射到银幕、墙面或布景上的设备。由于投影会增加光线，黑色背景在实际表面上不一定呈现黑色。"
+    },
+    {
+      "term": "对比度",
+      "definition": "文字与背景在亮度或颜色上的差异，会影响文字是否容易阅读。"
+    },
+    {
+      "term": "舞台指示",
+      "definition": "剧本中关于动作、场景、声音或说话方式的说明，通常不会作为台词念出。"
+    }
+  ]
+}

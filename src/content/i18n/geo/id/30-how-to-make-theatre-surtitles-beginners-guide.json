@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "id",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "Poin penting",
+    "faq": "Pertanyaan yang sering diajukan",
+    "glossary": "Glosarium"
+  },
+  "keyTakeaways": [
+    "Mulailah dengan teks yang jelas, kontras yang baik, dan posisi yang konsisten.",
+    "Uji keluaran yang sebenarnya dari berbagai kursi dan dengan pencahayaan pertunjukan.",
+    "PowerPoint bisa menjadi titik awal yang sederhana; QLab dapat memadukan teks dengan alur kerja cue pertunjukan.",
+    "Pockitle Cue mendukung proses dari naskah DOCX, melalui persiapan dan peninjauan, hingga proyeksi.",
+    "Latih ketepatan waktu dan cue kosong bersama operator sebelum penonton datang."
+  ],
+  "faq": [
+    {
+      "question": "Bisakah saya membuat surtitle teater secara gratis?",
+      "answer": "Anda dapat memulai dengan PowerPoint untuk web, yang ditawarkan Microsoft secara gratis dengan akun Microsoft. Periksa apakah pilihan presentasi dan koneksi yang tersedia sesuai dengan tempat Anda. Alat lain mungkin menawarkan versi gratis, tetapi mengenakan biaya untuk fitur tertentu."
+    },
+    {
+      "question": "Seberapa besar seharusnya surtitle teater?",
+      "answer": "Tidak ada ukuran yang berlaku universal. Uji teks pada layar yang sebenarnya dari bagian belakang dan samping ruang penonton, dengan pencahayaan pertunjukan."
+    },
+    {
+      "question": "Bisakah saya menggunakan QLab untuk surtitle?",
+      "answer": "Bisa. QLab dapat menggunakan Text cue untuk proyeksi, tetapi cue tersebut memerlukan lisensi Video. Lihat [panduan subtitle QLab](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/) kami untuk langkah pengaturan dan impor."
+    },
+    {
+      "question": "Bisakah saya memulai dari naskah Word?",
+      "answer": "Bisa. Pockitle Cue dapat mengimpor naskah DOCX sehingga tim dapat meninjau dan menyiapkan teks sebelum menjalankannya sebagai cue selama pertunjukan. [Jelajahi alur kerja Pockitle Cue](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Surtitle",
+      "definition": "Teks yang sudah disiapkan, sering kali berupa terjemahan, dan ditampilkan seirama dengan pertunjukan langsung. Teks dapat muncul di atas atau di samping panggung, atau di ponsel penonton."
+    },
+    {
+      "term": "Cue",
+      "definition": "Langkah yang sudah disiapkan dan dijalankan pada saat tertentu dalam pertunjukan. Dalam surtitel, cue adalah teks yang tampil dalam satu waktu atau layar kosong."
+    },
+    {
+      "term": "Proyektor",
+      "definition": "Alat yang memancarkan gambar ke layar, dinding, atau set panggung. Karena alat ini menambahkan cahaya, latar hitam belum tentu tampak hitam pada permukaannya."
+    },
+    {
+      "term": "Kontras",
+      "definition": "Perbedaan kecerahan atau warna antara teks dan latarnya. Kontras memengaruhi kemudahan membaca."
+    },
+    {
+      "term": "Petunjuk panggung",
+      "definition": "Catatan dalam naskah tentang gerak, latar tempat, suara, atau cara pengucapan. Biasanya tidak diucapkan sebagai dialog."
+    }
+  ]
+}

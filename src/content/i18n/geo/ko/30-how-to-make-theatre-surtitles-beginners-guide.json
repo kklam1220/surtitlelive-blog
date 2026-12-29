@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "ko",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "핵심 정리",
+    "faq": "자주 묻는 질문",
+    "glossary": "용어집"
+  },
+  "keyTakeaways": [
+    "또렷한 글자, 좋은 대비, 일관된 위치로 시작하세요.",
+    "실제 출력을 여러 좌석에서, 공연 조명 아래에서 테스트하세요.",
+    "PowerPoint는 간단한 출발점이 될 수 있고, QLab은 텍스트를 공연 큐 작업 흐름에 통합할 수 있습니다.",
+    "Pockitle Cue는 DOCX 대본에서 준비와 검토를 거쳐 프로젝션에 이르는 과정을 지원합니다.",
+    "관객이 오기 전에 오퍼레이터와 함께 타이밍과 빈 큐를 리허설하세요."
+  ],
+  "faq": [
+    {
+      "question": "공연 자막을 무료로 만들 수 있나요?",
+      "answer": "Microsoft 계정이 있으면 Microsoft가 무료로 제공하는 웹용 PowerPoint로 시작할 수 있습니다. 사용할 수 있는 프레젠테이션 및 연결 방식이 공연장에 맞는지 확인하세요. 다른 도구들은 무료 버전을 제공하면서도 특정 기능에는 요금을 받을 수 있습니다."
+    },
+    {
+      "question": "공연 자막은 얼마나 커야 하나요?",
+      "answer": "어디에나 맞는 크기는 없습니다. 공연 조명 아래에서 객석 뒤쪽과 양옆에서 실제 화면의 글자를 테스트하세요."
+    },
+    {
+      "question": "QLab을 공연 자막에 사용할 수 있나요?",
+      "answer": "네. QLab은 Text cue로 텍스트를 투사할 수 있지만, Text cue에는 Video 라이선스가 필요합니다. 설정과 가져오기 단계는 [QLab 자막 가이드](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/)를 참고하세요."
+    },
+    {
+      "question": "Word 대본으로 시작할 수 있나요?",
+      "answer": "네. Pockitle Cue는 DOCX 대본을 가져올 수 있어, 공연 중 큐로 진행하기 전에 팀이 텍스트를 검토하고 준비할 수 있습니다. [Pockitle Cue 작업 흐름 살펴보기](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "공연 자막 (surtitle)",
+      "definition": "공연 진행에 맞춰 보여 주는 미리 준비된 텍스트로, 번역문인 경우가 많습니다. 무대 위쪽이나 옆 화면, 관객의 휴대폰에 표시할 수 있습니다."
+    },
+    {
+      "term": "큐",
+      "definition": "공연의 정해진 순간에 실행하는 준비된 단계입니다. 공연 자막에서는 한 번에 표시되는 텍스트 또는 빈 화면을 뜻합니다."
+    },
+    {
+      "term": "프로젝터",
+      "definition": "스크린, 벽, 무대 세트에 영상을 비추는 장치입니다. 빛을 더하는 방식이므로 검은 배경이 투사면에서는 검게 보이지 않을 수 있습니다."
+    },
+    {
+      "term": "대비",
+      "definition": "글자와 배경 사이의 밝기나 색 차이입니다. 글자를 얼마나 쉽게 읽을 수 있는지에 영향을 줍니다."
+    },
+    {
+      "term": "지문",
+      "definition": "동작, 장소, 소리, 말투 등을 설명하는 대본 속 글입니다. 보통 대사로 소리 내어 말하지 않습니다."
+    }
+  ]
+}

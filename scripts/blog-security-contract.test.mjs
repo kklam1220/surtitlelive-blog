@@ -53,6 +53,28 @@ test("Blog29 renders localized glossary and matching visible FAQ structured data
   }
 });
 
+test("Blog30 renders every localized FAQ, glossary and reviewed illustration", () => {
+  const slug = "30-how-to-make-theatre-surtitles-beginners-guide";
+  for (const locale of ["en", ...locales]) {
+    const geo = JSON.parse(fs.readFileSync(path.join(blogRoot, "src/content/i18n/geo", locale, `${slug}.json`), "utf8"));
+    const html = fs.readFileSync(path.join(blogRoot, "dist", ...(locale === "en" ? [] : [locale]), slug, "index.html"), "utf8");
+    assert.equal(geo.faq.length, 4, locale);
+    assert.equal(geo.glossary.length, 5, locale);
+    const json = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+      .flatMap((m) => { const value = JSON.parse(m[1]); return Array.isArray(value) ? value : [value]; });
+    const faq = json.find((value) => value["@type"] === "FAQPage");
+    assert.ok(faq, `${locale}: missing FAQPage`);
+    assert.deepEqual(faq.mainEntity.map((item) => item.name), geo.faq.map((item) => item.question), locale);
+    const text = sanitizeHtml(html, { allowedTags: [], allowedAttributes: {} });
+    for (const {question, answer} of geo.faq) {
+      assert.ok(text.includes(question), `${locale}: missing visible question`);
+      assert.ok(text.includes(sanitizeHtml(marked.parseInline(answer), {allowedTags: [], allowedAttributes: {}})), `${locale}: missing visible answer`);
+    }
+    for (const {term} of geo.glossary) assert.ok(text.includes(term), `${locale}: missing glossary term`);
+    for (const image of ["cue-splitting", "projection-contrast", "script-to-projection"]) assert.ok(html.includes(`blog-30-${image}`), `${locale}: missing ${image}`);
+  }
+});
+
 test("QLab articles do not recommend the retired browser bridge", () => {
   const retired = /qlab-asm-viewer-sync-beta|127\.0\.0\.1:37621|Start Local Bridge|loopback bridge|Connect local bridge|Allow QLab control|QLab enabled/i;
   const sourceRoot = path.join(blogRoot, "src/content/blog");

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "fr",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "À retenir",
+    "faq": "Questions fréquentes",
+    "glossary": "Glossaire"
+  },
+  "keyTakeaways": [
+    "Commencez par un texte clair, un bon contraste et une position constante.",
+    "Testez l’affichage réel depuis différentes places et avec l’éclairage de la représentation.",
+    "PowerPoint peut être un point de départ simple ; QLab peut intégrer le texte à la conduite du spectacle.",
+    "Pockitle Cue accompagne le travail depuis un texte DOCX jusqu’à la projection, en passant par la préparation et la relecture.",
+    "Répétez le rythme et les tops vides avec l’opérateur avant l’arrivée du public."
+  ],
+  "faq": [
+    {
+      "question": "Puis-je créer des surtitres de théâtre gratuitement ?",
+      "answer": "Vous pouvez commencer avec PowerPoint pour le web, que Microsoft propose gratuitement avec un compte Microsoft. Vérifiez que les options de présentation et de connexion disponibles conviennent à votre salle. D’autres outils peuvent proposer une version gratuite tout en faisant payer certaines fonctionnalités."
+    },
+    {
+      "question": "Quelle taille doivent avoir les surtitres de théâtre ?",
+      "answer": "Il n’existe pas de taille universelle. Testez le texte sur l’affichage réel depuis le fond et les côtés de la salle, avec l’éclairage de la représentation."
+    },
+    {
+      "question": "Puis-je utiliser QLab pour les surtitres ?",
+      "answer": "Oui. QLab peut projeter du texte avec des tops de texte, mais ceux-ci nécessitent une licence vidéo. Consultez notre [guide du surtitrage avec QLab](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/) pour les étapes de configuration et d’import."
+    },
+    {
+      "question": "Puis-je partir d’un texte Word ?",
+      "answer": "Oui. Pockitle Cue peut importer un texte au format DOCX afin que l’équipe le relise et le prépare avant de l’envoyer pendant la représentation. [Découvrir le flux de travail Pockitle Cue](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Surtitre",
+      "definition": "Texte préparé, souvent traduit, affiché au rythme de la représentation. Il peut apparaître au-dessus ou à côté de la scène, ou sur les téléphones du public."
+    },
+    {
+      "term": "Top (cue)",
+      "definition": "Étape préparée que l’on déclenche à un moment précis du spectacle. En surtitrage, il s’agit du texte affiché en une fois ou d’un écran vide."
+    },
+    {
+      "term": "Projecteur",
+      "definition": "Ici, un vidéoprojecteur : appareil qui projette une image sur un écran, un mur ou un décor. Comme il ajoute de la lumière, un fond noir ne paraît pas forcément noir sur la surface."
+    },
+    {
+      "term": "Contraste",
+      "definition": "Différence de luminosité ou de couleur entre le texte et le fond. Elle influe sur la facilité de lecture."
+    },
+    {
+      "term": "Didascalie",
+      "definition": "Indication du texte dramatique sur l’action, le lieu, le son ou la manière de dire une réplique. Elle n’est normalement pas prononcée sur scène."
+    }
+  ]
+}

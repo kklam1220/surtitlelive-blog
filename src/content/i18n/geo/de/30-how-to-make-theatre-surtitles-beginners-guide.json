@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "de",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "Das Wichtigste in Kürze",
+    "faq": "Häufig gestellte Fragen",
+    "glossary": "Glossar"
+  },
+  "keyTakeaways": [
+    "Beginnen Sie mit klarem Text, gutem Kontrast und einer einheitlichen Position.",
+    "Testen Sie die tatsächliche Ausgabe von verschiedenen Plätzen und unter Vorstellungslicht.",
+    "PowerPoint kann ein einfacher Einstieg sein; QLab kann Text in einen Ablauf mit Show-Cues einbinden.",
+    "Pockitle Cue unterstützt den Weg vom DOCX-Skript über Vorbereitung und Prüfung bis zur Projektion.",
+    "Proben Sie Timing und leere Cues mit der bedienenden Person, bevor das Publikum kommt."
+  ],
+  "faq": [
+    {
+      "question": "Kann ich Theaterübertitel kostenlos erstellen?",
+      "answer": "Sie können mit PowerPoint für das Web beginnen, das Microsoft mit einem Microsoft-Konto kostenlos anbietet. Prüfen Sie, ob die verfügbaren Präsentations- und Anschlussmöglichkeiten zu Ihrem Spielort passen. Andere Werkzeuge bieten möglicherweise kostenlose Versionen an, berechnen aber bestimmte Funktionen."
+    },
+    {
+      "question": "Wie groß sollten Theaterübertitel sein?",
+      "answer": "Eine allgemeingültige Größe gibt es nicht. Testen Sie den Text auf der tatsächlichen Anzeige von hinten und von den Seiten des Zuschauerraums, unter Vorstellungslicht."
+    },
+    {
+      "question": "Kann ich QLab für Übertitel verwenden?",
+      "answer": "Ja. QLab kann Text-Cues für die Projektion nutzen, für diese Cues ist jedoch eine Videolizenz erforderlich. Einrichtung und Importschritte finden Sie in unserem [Leitfaden zu QLab-Untertiteln](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/)."
+    },
+    {
+      "question": "Kann ich mit einem Word-Skript beginnen?",
+      "answer": "Ja. Pockitle Cue kann ein DOCX-Skript importieren, sodass das Team den Text prüfen und vorbereiten kann, bevor er in der Vorstellung abgefahren wird. [Den Arbeitsablauf mit Pockitle Cue entdecken](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Übertitel",
+      "definition": "Vorbereiteter, oft übersetzter Text, der passend zur laufenden Aufführung gezeigt wird: über oder neben der Bühne oder auf den Smartphones des Publikums."
+    },
+    {
+      "term": "Cue",
+      "definition": "Ein vorbereiteter Schritt, der an einer bestimmten Stelle der Vorstellung ausgelöst wird. Bei Übertiteln ist das der jeweils angezeigte Text oder ein leeres Bild."
+    },
+    {
+      "term": "Projektor",
+      "definition": "Ein Gerät, das ein Bild auf eine Leinwand, eine Wand oder das Bühnenbild wirft. Da es Licht hinzufügt, wirkt ein schwarzer Hintergrund dort nicht unbedingt schwarz."
+    },
+    {
+      "term": "Kontrast",
+      "definition": "Der Helligkeits- oder Farbunterschied zwischen Text und Hintergrund. Er beeinflusst, wie leicht sich die Wörter lesen lassen."
+    },
+    {
+      "term": "Regieanweisung",
+      "definition": "Ein Hinweis im Stücktext zu Handlung, Ort, Ton oder Sprechweise. Er wird normalerweise nicht als Dialog gesprochen."
+    }
+  ]
+}

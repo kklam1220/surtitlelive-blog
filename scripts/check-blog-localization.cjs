@@ -12,6 +12,7 @@ const {
 } = require("./blog-i18n-utils.cjs");
 
 const MARKDOWN_LINK_PARITY_SLUGS = new Set([
+  "30-how-to-make-theatre-surtitles-beginners-guide",
   "29-the-show-has-ended-the-conversation-hasnt",
   "27-excel-subtitles-to-mac-projection-and-qlab",
   "26-one-script-one-team-pockitle-cue-editor",
@@ -39,6 +40,7 @@ const UNORDERED_MARKDOWN_LINK_PARITY_SLUGS = new Set([
 ]);
 
 const MARKDOWN_IMAGE_PARITY_SLUGS = new Set([
+  "30-how-to-make-theatre-surtitles-beginners-guide",
   "29-the-show-has-ended-the-conversation-hasnt",
   "27-excel-subtitles-to-mac-projection-and-qlab",
   "26-one-script-one-team-pockitle-cue-editor",
@@ -51,6 +53,7 @@ const MARKDOWN_IMAGE_PARITY_SLUGS = new Set([
 ]);
 
 const MARKDOWN_IMAGE_PARITY_COUNTS = new Map([
+  ["30-how-to-make-theatre-surtitles-beginners-guide", 3],
   ["29-the-show-has-ended-the-conversation-hasnt", 1],
   ["27-excel-subtitles-to-mac-projection-and-qlab", 7],
   ["26-one-script-one-team-pockitle-cue-editor", 6],

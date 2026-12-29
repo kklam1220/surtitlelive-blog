@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "pl",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "Najważniejsze wnioski",
+    "faq": "Najczęściej zadawane pytania",
+    "glossary": "Słowniczek"
+  },
+  "keyTakeaways": [
+    "Zacznij od wyraźnego tekstu, dobrego kontrastu i stałego położenia.",
+    "Testuj rzeczywisty obraz z różnych miejsc i w oświetleniu spektaklu.",
+    "PowerPoint może być prostym punktem wyjścia; QLab pozwala włączyć tekst do pracy z cue spektaklu.",
+    "Pockitle Cue wspiera cały proces: od scenariusza w DOCX, przez przygotowanie i sprawdzenie, po projekcję.",
+    "Zanim przyjdzie publiczność, przećwicz z operatorem tempo i puste cue."
+  ],
+  "faq": [
+    {
+      "question": "Czy mogę zrobić napisy teatralne za darmo?",
+      "answer": "Możesz zacząć od programu PowerPoint dla sieci Web, który Microsoft udostępnia bezpłatnie z kontem Microsoft. Sprawdź, czy dostępne opcje prezentacji i połączenia odpowiadają twojej sali. Inne narzędzia mogą mieć wersje bezpłatne, ale pobierać opłaty za określone funkcje."
+    },
+    {
+      "question": "Jak duże powinny być napisy teatralne?",
+      "answer": "Nie ma uniwersalnej wielkości. Przetestuj tekst na rzeczywistym ekranie z tyłu i z boków widowni, w oświetleniu spektaklu."
+    },
+    {
+      "question": "Czy mogę używać QLab do napisów teatralnych?",
+      "answer": "Tak. QLab może wyświetlać tekst za pomocą cue tekstowych, ale wymagają one licencji Video. Kroki konfiguracji i importu znajdziesz w naszym [przewodniku po napisach w QLab](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/)."
+    },
+    {
+      "question": "Czy mogę zacząć od scenariusza w Wordzie?",
+      "answer": "Tak. Pockitle Cue może zaimportować scenariusz w DOCX, aby zespół mógł sprawdzić i przygotować tekst przed uruchamianiem go podczas spektaklu. [Poznaj sposób pracy z Pockitle Cue](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Napisy teatralne (surtitles)",
+      "definition": "Przygotowany tekst, często tłumaczenie, wyświetlany w rytm spektaklu na żywo. Może pojawiać się nad sceną, obok niej lub na telefonach widzów."
+    },
+    {
+      "term": "Cue",
+      "definition": "Przygotowany krok uruchamiany w wybranym momencie spektaklu. W przypadku napisów jest to tekst wyświetlany jednorazowo albo pusty ekran."
+    },
+    {
+      "term": "Projektor",
+      "definition": "Urządzenie rzucające obraz na ekran, ścianę lub scenografię. Ponieważ dodaje światło, czarne tło może nie wyglądać na powierzchni na czarne."
+    },
+    {
+      "term": "Kontrast",
+      "definition": "Różnica jasności lub koloru między tekstem a tłem. Wpływa na to, jak łatwo odczytać słowa."
+    },
+    {
+      "term": "Didaskalia",
+      "definition": "Wskazówki w tekście sztuki dotyczące działań, miejsca, dźwięku lub sposobu mówienia. Zwykle nie są wypowiadane jako dialog."
+    }
+  ]
+}

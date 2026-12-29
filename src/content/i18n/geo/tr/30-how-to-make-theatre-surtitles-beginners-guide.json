@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "tr",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "Öne çıkanlar",
+    "faq": "Sık sorulan sorular",
+    "glossary": "Terimler Sözlüğü"
+  },
+  "keyTakeaways": [
+    "Net bir metin, iyi bir kontrast ve tutarlı bir konumla başlayın.",
+    "Gerçek çıkışı farklı koltuklardan ve temsil ışığı altında deneyin.",
+    "PowerPoint basit bir başlangıç noktası olabilir; QLab metni gösterinin cue akışına dahil edebilir.",
+    "Pockitle Cue, DOCX metninden hazırlık ve gözden geçirmeye, oradan projeksiyona uzanan süreci destekler.",
+    "Seyirci gelmeden önce operatörle zamanlamanın ve boş cue’ların provasını yapın."
+  ],
+  "faq": [
+    {
+      "question": "Tiyatro için ücretsiz üst yazı hazırlayabilir miyim?",
+      "answer": "Microsoft’un bir Microsoft hesabıyla ücretsiz sunduğu Web için PowerPoint ile başlayabilirsiniz. Mevcut sunum ve bağlantı seçeneklerinin mekânınıza uygun olup olmadığını kontrol edin. Başka araçlar ücretsiz sürümler sunabilir, ancak belirli özellikler için ücret alabilir."
+    },
+    {
+      "question": "Tiyatro üst yazıları ne kadar büyük olmalı?",
+      "answer": "Evrensel bir boyut yoktur. Metni gerçek ekranda, salonun arkasından ve yanlarından, temsil ışığı altında deneyin."
+    },
+    {
+      "question": "Üst yazı için QLab kullanabilir miyim?",
+      "answer": "Evet. QLab projeksiyon için metin cue’larını kullanabilir, ancak bu cue’lar Video lisansı gerektirir. Kurulum ve içe aktarma adımları için [QLab altyazı rehberimize](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/) bakın."
+    },
+    {
+      "question": "Bir Word metniyle başlayabilir miyim?",
+      "answer": "Evet. Pockitle Cue bir DOCX metnini içe aktarabilir; böylece ekip, temsil sırasında cue vermeden önce metni gözden geçirip hazırlayabilir. [Pockitle Cue iş akışını keşfedin](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Üst yazı",
+      "definition": "Canlı gösterinin akışına uygun olarak gösterilen, önceden hazırlanmış ve çoğu zaman çeviri olan metin. Sahnenin üstünde, yanında veya seyircilerin telefonlarında yer alabilir."
+    },
+    {
+      "term": "Cue",
+      "definition": "Gösterinin belirli bir anında çalıştırılan, önceden hazırlanmış adım. Üst yazıda, tek seferde gösterilen metni veya boş ekranı ifade eder."
+    },
+    {
+      "term": "Projektör",
+      "definition": "Görüntüyü perdeye, duvara veya dekora yansıtan cihaz. Yüzeye ışık eklediği için siyah bir arka plan orada siyah görünmeyebilir."
+    },
+    {
+      "term": "Kontrast",
+      "definition": "Metin ile arka plan arasındaki parlaklık veya renk farkı. Sözcüklerin ne kadar kolay okunduğunu etkiler."
+    },
+    {
+      "term": "Sahne yönergesi",
+      "definition": "Oyun metninde hareket, mekân, ses veya söyleyiş biçimiyle ilgili not. Genellikle diyalog olarak seslendirilmez."
+    }
+  ]
+}

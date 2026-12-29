@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "en",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "Key takeaways",
+    "faq": "Frequently asked questions",
+    "glossary": "Glossary"
+  },
+  "keyTakeaways": [
+    "Start with clear text, good contrast and a consistent position.",
+    "Test the actual output from different seats and under performance lighting.",
+    "PowerPoint can be a simple starting point; QLab can integrate text with a show-cue workflow.",
+    "Pockitle Cue supports the process from a DOCX script through preparation, review and projection.",
+    "Rehearse timing and clear cues with the operator before the audience arrives."
+  ],
+  "faq": [
+    {
+      "question": "Can I make theatre surtitles for free?",
+      "answer": "You can start with PowerPoint for the web, which Microsoft offers free with a Microsoft account. Check that the available presentation and connection options suit your venue. Other tools may offer free versions but charge for particular features."
+    },
+    {
+      "question": "How big should theatre surtitles be?",
+      "answer": "There is no universal size. Test the text on the actual display from the back and sides of the auditorium, under performance lighting."
+    },
+    {
+      "question": "Can I use QLab for surtitles?",
+      "answer": "Yes. QLab can use Text cues for projection, but those cues require a Video licence. See our [QLab subtitle guide](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/) for setup and import steps."
+    },
+    {
+      "question": "Can I start with a Word script?",
+      "answer": "Yes. Pockitle Cue can import a DOCX script so the team can review and prepare the text before cueing it during the performance. [Explore the Pockitle Cue workflow](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Surtitle",
+      "definition": "Prepared text, often a translation, shown in time with a live performance. It may appear above or beside the stage, or on audience phones."
+    },
+    {
+      "term": "Cue",
+      "definition": "A prepared step that is triggered at a chosen moment in the show. In surtitling, it is the text shown at one time, or a blank screen."
+    },
+    {
+      "term": "Projector",
+      "definition": "A device that casts an image onto a screen, wall or scenery. Because it adds light, a black background may not look black on the surface."
+    },
+    {
+      "term": "Contrast",
+      "definition": "The difference in brightness or colour between the text and its background. It affects how easily the words can be read."
+    },
+    {
+      "term": "Stage direction",
+      "definition": "A note in the script about action, setting, sound or delivery. It is not normally spoken as dialogue."
+    }
+  ]
+}

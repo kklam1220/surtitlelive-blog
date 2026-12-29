@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "it",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "Punti chiave",
+    "faq": "Domande frequenti",
+    "glossary": "Glossario"
+  },
+  "keyTakeaways": [
+    "Parti da un testo chiaro, un buon contrasto e una posizione costante.",
+    "Prova l’uscita reale da posti diversi e con le luci dello spettacolo.",
+    "PowerPoint può essere un punto di partenza semplice; QLab può integrare il testo in un flusso di lavoro basato sulle cue dello spettacolo.",
+    "Pockitle Cue accompagna il processo dal copione DOCX alla proiezione, passando per preparazione e revisione.",
+    "Prova i tempi e le cue vuote con l’operatore prima che arrivi il pubblico."
+  ],
+  "faq": [
+    {
+      "question": "Posso creare sopratitoli teatrali gratis?",
+      "answer": "Puoi iniziare con PowerPoint per il web, che Microsoft offre gratuitamente con un account Microsoft. Verifica che le opzioni di presentazione e di collegamento disponibili siano adatte alla tua sala. Altri strumenti possono offrire versioni gratuite ma far pagare alcune funzionalità."
+    },
+    {
+      "question": "Quanto devono essere grandi i sopratitoli teatrali?",
+      "answer": "Non esiste una dimensione universale. Prova il testo sullo schermo reale dal fondo e dai lati della platea, con le luci dello spettacolo."
+    },
+    {
+      "question": "Posso usare QLab per i sopratitoli?",
+      "answer": "Sì. QLab può usare le cue di testo per la proiezione, ma queste cue richiedono una licenza Video. Consulta la nostra [guida ai sottotitoli in QLab](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/) per i passaggi di configurazione e importazione."
+    },
+    {
+      "question": "Posso partire da un copione Word?",
+      "answer": "Sì. Pockitle Cue può importare un copione DOCX, così il gruppo di lavoro può rivedere e preparare il testo prima di lanciarlo durante lo spettacolo. [Scopri il flusso di lavoro di Pockitle Cue](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Sopratitolo",
+      "definition": "Testo preparato, spesso tradotto, mostrato a tempo con lo spettacolo dal vivo. Può apparire sopra o accanto al palco, oppure sui telefoni del pubblico."
+    },
+    {
+      "term": "Cue",
+      "definition": "Passaggio preparato che viene attivato in un momento preciso dello spettacolo. Nei sopratitoli è il testo mostrato in una sola volta, oppure una schermata vuota."
+    },
+    {
+      "term": "Proiettore",
+      "definition": "Dispositivo che proietta un’immagine su uno schermo, una parete o la scenografia. Poiché aggiunge luce, uno sfondo nero può non apparire nero sulla superficie."
+    },
+    {
+      "term": "Contrasto",
+      "definition": "Differenza di luminosità o di colore tra il testo e lo sfondo. Influisce sulla facilità di lettura delle parole."
+    },
+    {
+      "term": "Didascalia",
+      "definition": "Indicazione del copione su azione, ambientazione, suono o modo di recitare. Di norma non viene pronunciata come battuta."
+    }
+  ]
+}

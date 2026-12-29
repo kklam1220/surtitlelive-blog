@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "locale": "vi",
+  "slug": "30-how-to-make-theatre-surtitles-beginners-guide",
+  "sourceHash": "292a53f8d6687cd09ede582a8c712b0bc64f29262485e3965721970ecddb36b4",
+  "generatedAt": "2026-12-29T02:43:59.731Z",
+  "sectionTitles": {
+    "keyTakeaways": "Những điểm chính",
+    "faq": "Câu hỏi thường gặp",
+    "glossary": "Giải thích thuật ngữ"
+  },
+  "keyTakeaways": [
+    "Bắt đầu với chữ rõ ràng, độ tương phản tốt và vị trí nhất quán.",
+    "Thử đầu ra thực tế từ nhiều chỗ ngồi và dưới ánh sáng của buổi diễn.",
+    "PowerPoint có thể là điểm khởi đầu đơn giản; QLab có thể tích hợp chữ vào quy trình cue của chương trình.",
+    "Pockitle Cue hỗ trợ quy trình từ kịch bản DOCX, qua chuẩn bị và rà soát, đến trình chiếu.",
+    "Tập nhịp chuyển và các cue trống cùng người vận hành trước khi khán giả đến."
+  ],
+  "faq": [
+    {
+      "question": "Tôi có thể làm phụ đề sân khấu miễn phí không?",
+      "answer": "Bạn có thể bắt đầu với PowerPoint cho web, được Microsoft cung cấp miễn phí khi bạn có tài khoản Microsoft. Hãy kiểm tra xem các tùy chọn trình chiếu và kết nối hiện có có phù hợp với địa điểm của bạn không. Những công cụ khác có thể có phiên bản miễn phí nhưng thu phí cho một số tính năng."
+    },
+    {
+      "question": "Phụ đề sân khấu nên lớn cỡ nào?",
+      "answer": "Không có kích thước chung cho mọi trường hợp. Hãy thử chữ trên màn hình thực tế từ phía sau và hai bên khán phòng, dưới ánh sáng của buổi diễn."
+    },
+    {
+      "question": "Tôi có thể dùng QLab để làm phụ đề không?",
+      "answer": "Có. QLab có thể dùng cue Text để trình chiếu, nhưng các cue đó yêu cầu giấy phép Video. Xem [hướng dẫn làm phụ đề bằng QLab](https://surtitlelive.com/blog/13-quick-qlab-subtitles-from-excel-txt/) của chúng tôi để biết các bước thiết lập và nhập dữ liệu."
+    },
+    {
+      "question": "Tôi có thể bắt đầu từ kịch bản Word không?",
+      "answer": "Có. Pockitle Cue có thể nhập kịch bản DOCX để nhóm của bạn rà soát và chuẩn bị phần chữ trước khi gọi cue trong buổi diễn. [Khám phá quy trình Pockitle Cue](https://surtitlelive.com/features)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Phụ đề sân khấu (surtitle)",
+      "definition": "Văn bản chuẩn bị sẵn, thường là bản dịch, được hiển thị theo nhịp buổi diễn trực tiếp. Phụ đề có thể xuất hiện phía trên hoặc bên cạnh sân khấu, hay trên điện thoại của khán giả."
+    },
+    {
+      "term": "Cue",
+      "definition": "Một bước đã chuẩn bị sẵn, được kích hoạt vào thời điểm xác định trong buổi diễn. Với phụ đề, đó là phần chữ hiển thị trong một lần hoặc một màn hình trống."
+    },
+    {
+      "term": "Máy chiếu",
+      "definition": "Thiết bị chiếu hình ảnh lên màn, tường hoặc phông cảnh. Vì máy chiếu thêm ánh sáng, nền đen có thể không hiện thành màu đen trên bề mặt thực tế."
+    },
+    {
+      "term": "Độ tương phản",
+      "definition": "Mức chênh lệch về độ sáng hoặc màu sắc giữa chữ và nền. Yếu tố này ảnh hưởng đến việc chữ dễ đọc hay không."
+    },
+    {
+      "term": "Chỉ dẫn sân khấu",
+      "definition": "Ghi chú trong kịch bản về hành động, bối cảnh, âm thanh hoặc cách nói. Phần này thường không được đọc lên như lời thoại."
+    }
+  ]
+}
